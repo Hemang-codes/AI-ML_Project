@@ -1,0 +1,2501 @@
+degree,cgpa,internship_months,experience_years,company,NISM,CFA_L1,Excel_PowerBI,SQL,Python,ML_AI,AWS_Cloud,tier,job_role,package_lpa
+BCA,5.81,6,5,FinTech_Co_03,0,0,0,0,1,0,0,1,Software Developer,13.91
+BCA,7.8,0,4,FinTech_Co_38,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.95
+BCA,9.29,0,0,FinTech_Co_16,0,0,0,0,0,1,0,2,Operations / KYC Associate,5.14
+B.Com,5.85,2,5,FinTech_Co_02,0,0,1,0,0,0,0,1,Operations / KYC Associate,7.42
+BCA,9.05,0,0,FinTech_Co_31,0,0,0,0,1,1,0,3,AI/ML Analyst,6.63
+B.Com,7.04,3,1,FinTech_Co_28,1,1,1,0,1,0,0,2,Financial Analyst,7.56
+BCA,6.89,0,1,FinTech_Co_07,0,0,1,1,1,0,1,1,AI/ML Analyst,11.55
+BCA,9.7,6,0,FinTech_Co_30,0,1,0,1,0,0,0,2,Operations / KYC Associate,4.33
+BCA,6.36,6,2,FinTech_Co_43,0,0,0,1,1,1,1,3,Software Developer,7.93
+B.Com,8.48,3,1,FinTech_Co_07,1,0,1,0,1,0,1,1,Risk & Compliance Analyst,8.96
+BCA,9.03,3,4,FinTech_Co_36,1,0,0,0,1,1,1,3,Data Analyst,10.92
+B.Com,5.68,6,5,FinTech_Co_29,1,1,0,0,0,0,0,2,Financial Analyst,9.0
+BCA,8.38,0,3,FinTech_Co_24,0,0,0,0,1,1,0,2,AI/ML Analyst,10.31
+B.Com,9.59,6,1,FinTech_Co_39,1,1,1,0,0,0,0,3,Financial Analyst,6.75
+BCA,6.03,6,0,FinTech_Co_04,0,1,0,1,0,0,0,1,Operations / KYC Associate,4.95
+B.Com,9.35,3,2,FinTech_Co_29,0,1,0,0,0,0,0,2,Financial Analyst,8.02
+B.Com,8.06,3,3,FinTech_Co_44,0,1,1,0,0,0,1,3,Financial Analyst,7.5
+BCA,8.15,0,5,FinTech_Co_05,0,0,0,1,0,0,0,1,Operations / KYC Associate,8.06
+B.Com,8.14,2,5,FinTech_Co_29,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,9.2
+BCA,6.78,6,1,FinTech_Co_30,0,0,0,1,0,1,0,2,Operations / KYC Associate,4.58
+BCA,9.52,0,5,FinTech_Co_29,0,0,0,1,0,0,1,2,Data Analyst,13.64
+BCA,9.57,6,5,FinTech_Co_26,0,0,0,0,0,1,1,2,Software Developer,14.58
+BCA,8.19,0,2,FinTech_Co_19,0,0,0,0,1,1,0,2,AI/ML Analyst,10.14
+BCA,8.87,0,2,FinTech_Co_26,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.74
+BCA,8.13,0,2,FinTech_Co_37,1,0,1,0,0,0,0,3,Operations / KYC Associate,4.41
+BCA,7.58,0,0,FinTech_Co_27,1,0,0,0,1,0,1,2,Software Developer,7.59
+BCA,8.34,2,5,FinTech_Co_30,0,1,0,0,1,0,0,2,Software Developer,12.76
+BCA,7.88,0,5,FinTech_Co_30,0,0,1,1,0,1,1,2,Software Developer,15.36
+BCA,8.07,12,5,FinTech_Co_03,0,1,0,1,0,0,1,1,Operations / KYC Associate,11.68
+BCA,8.87,3,4,FinTech_Co_43,0,1,0,1,0,1,1,3,Software Developer,10.73
+B.Com,7.57,0,2,FinTech_Co_07,1,1,1,0,0,0,0,1,Financial Analyst,9.38
+B.Com,5.68,3,3,FinTech_Co_49,0,1,1,0,0,0,0,3,Financial Analyst,6.15
+BCA,6.21,6,1,FinTech_Co_09,0,0,0,0,1,1,1,1,AI/ML Analyst,12.3
+BCA,7.39,3,3,FinTech_Co_41,0,0,0,0,0,0,1,3,Software Developer,8.22
+BCA,8.62,0,0,FinTech_Co_42,1,0,0,1,0,0,1,3,Data Analyst,5.83
+BCA,8.05,6,0,FinTech_Co_13,0,0,0,1,0,0,1,2,Software Developer,8.46
+BCA,8.3,6,5,FinTech_Co_15,0,0,0,1,1,0,1,2,Software Developer,14.84
+BCA,7.56,0,3,FinTech_Co_05,0,0,0,1,1,0,1,1,Software Developer,12.07
+BCA,8.15,0,5,FinTech_Co_29,0,0,1,1,1,0,1,2,Software Developer,12.25
+BCA,6.91,3,4,FinTech_Co_35,0,0,0,0,0,0,0,3,AI/ML Analyst,9.06
+B.Com,7.52,0,0,FinTech_Co_27,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,5.09
+BCA,8.7,6,0,FinTech_Co_27,0,0,0,0,1,1,1,2,AI/ML Analyst,9.56
+B.Com,9.25,2,3,FinTech_Co_08,0,1,1,0,0,0,0,1,Financial Analyst,12.59
+BCA,7.36,12,0,FinTech_Co_32,0,0,1,1,0,0,0,3,Data Analyst,5.19
+BCA,5.69,3,4,FinTech_Co_20,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.0
+B.Com,6.2,0,4,FinTech_Co_10,1,1,1,0,0,1,0,1,Financial Analyst,10.43
+BCA,5.59,0,4,FinTech_Co_13,0,0,0,1,1,0,0,2,Software Developer,8.66
+B.Com,8.31,3,1,FinTech_Co_29,1,0,1,1,0,0,0,2,Data Analyst,7.62
+BCA,6.93,6,4,FinTech_Co_35,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.77
+BCA,7.83,6,4,FinTech_Co_08,0,0,0,1,0,0,0,1,Operations / KYC Associate,8.77
+B.Com,7.62,0,1,FinTech_Co_29,0,1,1,0,0,0,0,2,Financial Analyst,6.05
+BCA,5.85,0,5,FinTech_Co_31,0,0,0,1,0,1,1,3,Software Developer,8.9
+B.Com,7.23,0,2,FinTech_Co_41,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.27
+BCA,6.45,3,0,FinTech_Co_30,0,0,1,0,0,1,0,2,Operations / KYC Associate,3.98
+B.Com,7.3,0,4,FinTech_Co_22,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.18
+B.Com,6.38,2,0,FinTech_Co_21,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.59
+BCA,9.11,3,3,FinTech_Co_12,0,0,0,0,0,1,0,2,Operations / KYC Associate,6.69
+BCA,6.25,12,0,FinTech_Co_11,0,0,0,0,0,1,0,2,Operations / KYC Associate,3.95
+B.Com,9.63,2,5,FinTech_Co_02,0,0,1,0,0,1,0,1,Operations / KYC Associate,10.43
+BCA,7.29,0,1,FinTech_Co_50,0,0,0,1,0,0,1,3,Software Developer,5.5
+BCA,9.14,3,0,FinTech_Co_41,0,0,0,1,0,1,1,3,Software Developer,5.85
+BCA,8.2,3,0,FinTech_Co_02,0,0,0,1,1,1,1,1,Software Developer,9.33
+B.Com,8.66,2,0,FinTech_Co_34,1,0,0,0,0,0,1,3,Risk & Compliance Analyst,4.49
+B.Com,8.8,12,2,FinTech_Co_03,0,1,1,0,0,0,0,1,Financial Analyst,9.86
+B.Com,7.67,6,2,FinTech_Co_16,0,1,0,1,0,0,0,2,Financial Analyst,8.01
+B.Com,7.84,0,3,FinTech_Co_04,0,0,1,0,0,1,1,1,Operations / KYC Associate,8.28
+B.Com,7.71,0,1,FinTech_Co_23,0,0,1,1,0,1,0,2,Data Analyst,7.3
+B.Com,8.03,2,0,FinTech_Co_50,0,1,0,0,0,0,0,3,Financial Analyst,5.47
+B.Com,5.63,6,0,FinTech_Co_20,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,4.18
+B.Com,7.2,0,0,FinTech_Co_25,0,0,1,1,1,0,1,2,Data Analyst,6.93
+B.Com,8.11,3,0,FinTech_Co_30,1,0,1,0,0,1,0,2,Risk & Compliance Analyst,5.88
+BCA,8.07,3,2,FinTech_Co_18,0,0,0,0,1,1,0,2,AI/ML Analyst,10.06
+B.Com,8.91,0,5,FinTech_Co_42,1,0,0,1,0,0,0,3,Risk & Compliance Analyst,7.89
+BCA,8.32,3,5,FinTech_Co_11,0,0,0,1,0,0,0,2,Operations / KYC Associate,7.58
+BCA,9.77,12,3,FinTech_Co_29,0,0,0,1,1,1,0,2,Operations / KYC Associate,8.3
+BCA,6.72,0,4,FinTech_Co_17,0,0,0,1,0,0,1,2,Software Developer,10.06
+B.Com,7.04,2,1,FinTech_Co_26,1,0,1,1,0,0,0,2,Data Analyst,6.64
+B.Com,7.15,2,5,FinTech_Co_23,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.83
+B.Com,7.5,6,0,FinTech_Co_48,0,1,0,0,0,0,1,3,Financial Analyst,4.9
+B.Com,9.09,12,5,FinTech_Co_20,0,0,1,0,0,0,0,2,Operations / KYC Associate,8.69
+BCA,6.51,2,3,FinTech_Co_45,0,1,0,1,0,1,0,3,Financial Analyst,6.63
+B.Com,8.84,6,4,FinTech_Co_02,0,0,0,0,0,0,0,1,Operations / KYC Associate,8.31
+B.Com,7.24,2,5,FinTech_Co_24,0,1,0,0,0,0,0,2,Financial Analyst,9.26
+B.Com,8.09,2,3,FinTech_Co_31,1,1,1,0,0,0,0,3,AI/ML Analyst,9.8
+B.Com,8.22,0,2,FinTech_Co_27,0,0,1,1,1,1,0,2,Data Analyst,8.52
+B.Com,7.1,0,4,FinTech_Co_02,0,0,0,0,0,0,0,1,Operations / KYC Associate,7.23
+BCA,7.7,0,3,FinTech_Co_14,0,0,0,1,1,1,0,2,AI/ML Analyst,11.06
+B.Com,7.28,3,5,FinTech_Co_04,1,0,1,1,0,0,0,1,Data Analyst,14.19
+BCA,5.8,0,2,FinTech_Co_49,0,0,0,1,1,0,0,3,Software Developer,6.04
+B.Com,7.38,12,3,FinTech_Co_13,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.86
+BCA,5.92,0,3,FinTech_Co_36,0,0,0,0,0,1,1,3,Software Developer,7.25
+B.Com,7.24,0,5,FinTech_Co_35,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.85
+B.Com,8.05,2,4,FinTech_Co_44,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,6.91
+BCA,7.99,3,2,FinTech_Co_08,1,0,0,1,0,1,0,1,Operations / KYC Associate,7.28
+BCA,8.35,0,0,FinTech_Co_02,0,1,0,0,1,0,0,1,Financial Analyst,7.09
+BCA,5.91,2,1,FinTech_Co_06,0,0,0,1,0,0,1,1,Software Developer,9.08
+B.Com,8.3,12,4,FinTech_Co_31,1,1,0,0,1,0,0,3,Financial Analyst,10.64
+BCA,6.84,0,2,FinTech_Co_10,0,1,0,0,1,0,0,1,Software Developer,9.52
+B.Com,7.22,2,3,FinTech_Co_44,0,1,0,0,0,0,0,3,Financial Analyst,6.49
+B.Com,9.19,6,2,FinTech_Co_21,0,1,1,0,0,1,1,2,Financial Analyst,9.37
+BCA,5.54,0,1,FinTech_Co_42,0,0,0,1,1,1,1,3,AI/ML Analyst,7.63
+BCA,8.03,2,5,FinTech_Co_10,0,0,1,1,1,0,0,1,Software Developer,17.23
+B.Com,8.07,2,1,FinTech_Co_23,1,1,0,0,0,0,0,2,Financial Analyst,6.98
+B.Com,7.21,2,0,FinTech_Co_03,1,1,1,0,1,0,0,1,Financial Analyst,7.9
+BCA,6.52,0,0,FinTech_Co_32,0,0,0,0,1,1,0,3,AI/ML Analyst,6.02
+BCA,6.51,0,1,FinTech_Co_20,0,0,0,0,1,0,0,2,Software Developer,6.51
+BCA,9.3,2,4,FinTech_Co_10,0,0,1,1,1,1,0,1,AI/ML Analyst,18.14
+B.Com,7.4,0,4,FinTech_Co_29,1,0,1,0,1,0,0,2,Risk & Compliance Analyst,7.83
+B.Com,6.92,6,3,FinTech_Co_41,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.3
+B.Com,7.43,2,0,FinTech_Co_46,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.46
+B.Com,8.38,2,3,FinTech_Co_34,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.95
+B.Com,6.13,6,0,FinTech_Co_37,1,1,0,1,0,0,0,3,Financial Analyst,5.2
+B.Com,7.43,3,1,FinTech_Co_20,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.54
+BCA,8.03,0,4,FinTech_Co_08,0,0,0,1,1,1,0,1,AI/ML Analyst,16.25
+B.Com,9.58,12,4,FinTech_Co_07,1,0,1,0,0,0,0,1,Risk & Compliance Analyst,13.18
+B.Com,6.59,0,1,FinTech_Co_06,1,0,0,0,0,1,0,1,Risk & Compliance Analyst,6.58
+B.Com,7.04,0,3,FinTech_Co_11,1,1,0,0,0,0,0,2,Software Developer,8.83
+BCA,7.13,6,3,FinTech_Co_44,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.26
+B.Com,8.1,2,2,FinTech_Co_18,1,1,1,1,0,0,1,2,Data Analyst,10.29
+B.Com,7.03,2,0,FinTech_Co_42,0,1,1,1,0,1,0,3,Data Analyst,5.77
+BCA,7.79,0,3,FinTech_Co_29,0,1,0,1,0,1,0,2,Operations / KYC Associate,7.41
+B.Com,8.86,2,1,FinTech_Co_25,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.98
+B.Com,8.53,0,3,FinTech_Co_21,1,0,0,1,0,0,0,2,Risk & Compliance Analyst,7.47
+B.Com,7.42,12,4,FinTech_Co_46,0,0,1,0,0,0,0,3,Operations / KYC Associate,6.12
+B.Com,9.22,0,0,FinTech_Co_03,0,0,1,0,1,0,0,1,Operations / KYC Associate,5.76
+B.Com,7.9,6,5,FinTech_Co_18,1,0,1,1,0,0,0,2,Data Analyst,13.86
+BCA,7.82,3,2,FinTech_Co_24,0,0,0,0,1,1,1,2,AI/ML Analyst,10.39
+BCA,5.65,6,0,FinTech_Co_47,0,0,0,0,1,0,0,3,Software Developer,4.64
+BCA,9.74,3,4,FinTech_Co_38,0,0,0,1,0,0,0,3,Operations / KYC Associate,5.85
+B.Com,6.03,3,4,FinTech_Co_10,0,1,0,0,0,1,0,1,AI/ML Analyst,13.81
+B.Com,6.49,2,4,FinTech_Co_27,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.2
+B.Com,5.72,0,4,FinTech_Co_12,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.71
+BCA,8.25,0,1,FinTech_Co_07,0,0,0,0,1,1,0,1,AI/ML Analyst,12.18
+B.Com,6.47,6,2,FinTech_Co_17,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.39
+B.Com,6.27,6,5,FinTech_Co_01,0,0,1,0,0,0,0,1,Operations / KYC Associate,7.11
+BCA,5.88,2,4,FinTech_Co_50,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.22
+B.Com,5.94,0,4,FinTech_Co_26,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.38
+BCA,8.01,2,3,FinTech_Co_15,1,0,0,1,0,0,0,2,Operations / KYC Associate,6.44
+BCA,8.46,3,2,FinTech_Co_33,0,0,0,1,0,1,0,3,Operations / KYC Associate,4.17
+BCA,7.21,2,0,FinTech_Co_37,0,0,0,1,1,0,0,3,Software Developer,5.88
+B.Com,7.56,6,2,FinTech_Co_47,1,0,0,1,0,0,0,3,Risk & Compliance Analyst,4.83
+B.Com,8.45,12,2,FinTech_Co_31,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,6.26
+B.Com,5.57,0,5,FinTech_Co_35,0,0,0,0,0,0,0,3,Software Developer,8.09
+B.Com,6.89,2,2,FinTech_Co_01,1,1,1,1,0,0,0,1,Data Analyst,10.77
+B.Com,9.68,2,5,FinTech_Co_08,0,1,1,0,0,1,1,1,Financial Analyst,15.09
+B.Com,7.99,2,4,FinTech_Co_12,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,8.58
+B.Com,6.59,0,4,FinTech_Co_19,0,0,0,0,0,0,1,2,Operations / KYC Associate,5.63
+BCA,7.74,0,1,FinTech_Co_25,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.31
+B.Com,6.97,6,5,FinTech_Co_32,1,1,0,0,0,0,1,3,Financial Analyst,9.51
+BCA,7.79,2,5,FinTech_Co_12,0,0,0,1,1,1,0,2,AI/ML Analyst,14.96
+B.Com,6.04,2,0,FinTech_Co_13,0,1,1,0,0,0,0,2,Financial Analyst,5.58
+B.Com,6.07,12,3,FinTech_Co_28,1,1,0,0,0,0,0,2,Financial Analyst,8.22
+B.Com,6.12,6,2,FinTech_Co_01,1,1,1,0,0,0,0,1,Financial Analyst,9.29
+BCA,9.54,0,0,FinTech_Co_06,0,0,0,1,0,1,0,1,Operations / KYC Associate,6.34
+BCA,8.65,3,5,FinTech_Co_08,0,0,0,0,1,0,0,1,Software Developer,15.04
+BCA,6.2,2,0,FinTech_Co_04,0,0,1,0,1,1,1,1,AI/ML Analyst,9.15
+BCA,6.31,6,1,FinTech_Co_05,1,0,0,0,0,1,1,1,Software Developer,9.98
+B.Com,8.64,3,3,FinTech_Co_25,0,1,0,0,0,0,0,2,Data Analyst,10.2
+BCA,6.17,3,5,FinTech_Co_22,0,0,1,0,0,0,1,2,Software Developer,11.83
+B.Com,6.51,2,5,FinTech_Co_28,0,1,0,0,0,1,1,2,Financial Analyst,10.59
+B.Com,9.64,6,2,FinTech_Co_39,1,1,0,0,0,0,0,3,Software Developer,8.24
+BCA,6.6,0,3,FinTech_Co_23,0,1,0,1,0,0,0,2,Operations / KYC Associate,5.66
+BCA,8.35,0,1,FinTech_Co_04,0,1,0,1,1,1,0,1,AI/ML Analyst,12.17
+BCA,9.71,2,4,FinTech_Co_04,0,0,0,1,1,1,1,1,AI/ML Analyst,17.91
+BCA,7.11,0,0,FinTech_Co_47,0,0,0,1,0,1,0,3,Operations / KYC Associate,3.56
+BCA,5.58,0,2,FinTech_Co_21,0,0,0,0,0,0,1,2,Software Developer,7.01
+BCA,6.55,6,5,FinTech_Co_37,0,0,1,0,1,1,1,3,AI/ML Analyst,13.32
+BCA,9.07,12,4,FinTech_Co_41,0,1,0,0,1,0,0,3,Software Developer,11.44
+BCA,9.22,2,1,FinTech_Co_02,0,0,0,1,1,0,1,1,Software Developer,11.5
+B.Com,8.8,0,3,FinTech_Co_07,0,1,0,0,1,0,0,1,Financial Analyst,9.78
+BCA,5.99,0,0,FinTech_Co_49,0,0,0,1,0,0,0,3,Data Analyst,4.46
+BCA,8.92,0,2,FinTech_Co_16,0,1,0,1,0,1,0,2,Operations / KYC Associate,6.21
+B.Com,9.45,0,5,FinTech_Co_17,0,0,0,0,1,0,0,2,Operations / KYC Associate,7.74
+BCA,8.08,12,5,FinTech_Co_20,0,0,0,1,1,0,1,2,Software Developer,14.47
+B.Com,9.55,0,4,FinTech_Co_23,0,1,0,0,1,0,0,2,Financial Analyst,11.01
+B.Com,9.06,2,4,FinTech_Co_34,0,0,0,0,0,0,0,3,Operations / KYC Associate,5.21
+BCA,8.37,0,0,FinTech_Co_11,0,1,0,0,1,0,1,2,Software Developer,7.46
+B.Com,7.98,6,3,FinTech_Co_34,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.52
+B.Com,7.0,3,1,FinTech_Co_33,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.8
+B.Com,6.18,12,3,FinTech_Co_26,1,1,0,1,0,0,0,2,Financial Analyst,8.65
+B.Com,8.1,6,3,FinTech_Co_02,0,1,0,0,1,0,0,1,Financial Analyst,9.89
+BCA,6.87,2,3,FinTech_Co_23,0,1,0,0,0,0,0,2,Operations / KYC Associate,4.53
+B.Com,9.23,0,0,FinTech_Co_41,0,0,1,0,0,1,1,3,Operations / KYC Associate,4.33
+BCA,9.77,3,0,FinTech_Co_22,0,0,1,1,0,0,1,2,Software Developer,7.77
+B.Com,8.74,2,1,FinTech_Co_34,1,0,0,0,0,1,0,3,Risk & Compliance Analyst,5.64
+B.Com,5.89,3,3,FinTech_Co_15,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,5.61
+B.Com,6.74,0,0,FinTech_Co_10,0,1,0,0,0,0,0,1,Financial Analyst,6.08
+B.Com,5.97,0,1,FinTech_Co_15,0,0,1,0,0,0,0,2,Operations / KYC Associate,3.24
+BCA,8.3,2,5,FinTech_Co_42,1,0,0,0,1,0,0,3,Software Developer,10.92
+BCA,8.79,3,1,FinTech_Co_29,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.28
+B.Com,9.48,6,3,FinTech_Co_23,0,1,0,0,0,1,0,2,Financial Analyst,9.95
+B.Com,7.38,0,2,FinTech_Co_17,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.33
+BCA,9.38,2,3,FinTech_Co_09,0,0,0,0,1,0,0,1,Software Developer,12.01
+B.Com,9.27,0,2,FinTech_Co_50,0,1,0,0,1,0,0,3,Financial Analyst,6.78
+B.Com,6.86,0,1,FinTech_Co_36,1,1,0,1,0,0,0,3,Data Analyst,5.1
+B.Com,9.24,2,5,FinTech_Co_09,0,0,0,0,0,0,0,1,Operations / KYC Associate,9.06
+BCA,7.12,0,5,FinTech_Co_16,0,0,0,0,1,0,0,2,Software Developer,12.7
+BCA,6.78,0,0,FinTech_Co_36,0,0,0,1,0,1,0,3,Operations / KYC Associate,3.13
+BCA,8.29,2,5,FinTech_Co_48,0,0,0,0,1,0,1,3,Software Developer,9.29
+B.Com,6.91,0,4,FinTech_Co_33,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.75
+B.Com,8.21,0,1,FinTech_Co_31,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,4.81
+BCA,8.12,0,0,FinTech_Co_06,0,1,0,1,1,1,0,1,AI/ML Analyst,12.79
+BCA,7.92,0,5,FinTech_Co_10,0,1,0,1,0,0,0,1,Operations / KYC Associate,10.57
+BCA,7.14,0,1,FinTech_Co_16,0,0,0,1,1,1,0,2,AI/ML Analyst,9.71
+BCA,7.86,3,3,FinTech_Co_04,0,0,0,1,0,1,1,1,Software Developer,12.64
+B.Com,8.06,0,5,FinTech_Co_22,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,9.92
+BCA,7.85,0,2,FinTech_Co_13,0,0,0,0,0,0,1,2,Software Developer,7.65
+B.Com,7.41,2,1,FinTech_Co_16,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,6.08
+BCA,5.56,3,0,FinTech_Co_29,0,0,0,1,0,0,0,2,Operations / KYC Associate,3.48
+B.Com,8.02,6,3,FinTech_Co_06,1,0,0,1,0,0,0,1,Risk & Compliance Analyst,9.85
+BCA,6.22,6,4,FinTech_Co_26,0,0,0,1,1,1,0,2,AI/ML Analyst,14.03
+BCA,8.26,3,3,FinTech_Co_11,1,0,1,1,0,0,1,2,Software Developer,10.86
+BCA,8.77,2,5,FinTech_Co_24,1,0,0,0,1,0,1,2,AI/ML Analyst,14.15
+BCA,7.65,3,2,FinTech_Co_29,0,0,0,0,0,0,1,2,Data Analyst,8.45
+B.Com,7.83,3,3,FinTech_Co_03,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.48
+BCA,9.59,0,4,FinTech_Co_10,1,0,0,0,0,0,0,1,Operations / KYC Associate,9.37
+B.Com,9.14,0,0,FinTech_Co_01,1,1,0,0,0,0,0,1,Risk & Compliance Analyst,8.27
+B.Com,9.43,0,1,FinTech_Co_43,1,0,1,0,0,0,0,3,AI/ML Analyst,7.55
+B.Com,9.0,12,2,FinTech_Co_26,0,1,0,0,0,1,0,2,Financial Analyst,8.73
+B.Com,5.97,2,4,FinTech_Co_12,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.34
+BCA,6.14,3,5,FinTech_Co_14,1,0,0,0,0,0,0,2,Operations / KYC Associate,6.43
+B.Com,7.76,2,5,FinTech_Co_25,0,1,1,0,0,0,0,2,Operations / KYC Associate,7.26
+B.Com,6.56,2,5,FinTech_Co_08,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.47
+B.Com,7.55,0,2,FinTech_Co_43,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.78
+BCA,7.2,0,3,FinTech_Co_04,0,0,0,1,1,0,1,1,Software Developer,11.55
+BCA,7.86,6,2,FinTech_Co_28,0,0,0,0,0,0,1,2,Software Developer,9.0
+BCA,8.71,3,5,FinTech_Co_07,1,0,0,1,1,1,0,1,AI/ML Analyst,20.23
+BCA,8.58,2,4,FinTech_Co_10,0,0,0,1,1,0,0,1,Software Developer,14.67
+B.Com,7.74,6,1,FinTech_Co_36,0,1,1,0,1,0,1,3,Financial Analyst,5.88
+B.Com,9.04,0,1,FinTech_Co_02,0,1,0,0,0,0,0,1,Financial Analyst,8.29
+BCA,7.35,12,2,FinTech_Co_26,0,0,0,0,0,1,0,2,Operations / KYC Associate,4.64
+B.Com,9.36,2,5,FinTech_Co_50,1,0,0,0,0,1,0,3,Risk & Compliance Analyst,8.87
+B.Com,5.81,2,0,FinTech_Co_14,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.15
+B.Com,9.61,2,2,FinTech_Co_16,1,0,1,1,0,0,0,2,Data Analyst,8.45
+BCA,8.32,0,5,FinTech_Co_43,0,0,0,0,0,0,1,3,Software Developer,10.32
+BCA,7.13,0,3,FinTech_Co_42,0,0,1,1,0,1,0,3,Data Analyst,7.15
+B.Com,6.35,3,1,FinTech_Co_17,1,0,1,0,1,0,1,2,Risk & Compliance Analyst,6.72
+BCA,7.56,6,1,FinTech_Co_46,0,1,0,1,0,0,0,3,Operations / KYC Associate,4.18
+BCA,6.34,6,1,FinTech_Co_22,0,0,1,0,1,0,1,2,Software Developer,8.23
+BCA,6.22,0,0,FinTech_Co_04,1,0,1,0,0,1,0,1,Operations / KYC Associate,4.92
+BCA,8.15,2,5,FinTech_Co_19,1,0,1,0,1,0,0,2,Software Developer,14.8
+BCA,7.75,0,5,FinTech_Co_02,0,0,0,1,1,0,0,1,Software Developer,15.56
+B.Com,8.38,0,5,FinTech_Co_39,0,0,1,0,0,1,0,3,Operations / KYC Associate,6.11
+BCA,9.5,3,5,FinTech_Co_09,0,1,0,0,1,1,1,1,AI/ML Analyst,20.92
+B.Com,7.79,2,0,FinTech_Co_19,1,1,1,0,0,0,1,2,Financial Analyst,6.49
+B.Com,8.0,0,4,FinTech_Co_16,0,0,0,1,0,0,0,2,Operations / KYC Associate,6.4
+BCA,5.89,0,2,FinTech_Co_25,0,0,0,0,1,1,0,2,AI/ML Analyst,8.95
+B.Com,8.59,12,2,FinTech_Co_48,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.76
+B.Com,7.22,0,5,FinTech_Co_18,0,0,0,1,1,1,0,2,Operations / KYC Associate,7.83
+B.Com,9.7,2,3,FinTech_Co_23,0,0,0,0,0,0,0,2,Operations / KYC Associate,6.28
+BCA,9.04,2,1,FinTech_Co_21,0,1,0,1,0,0,0,2,Operations / KYC Associate,5.9
+BCA,7.75,0,0,FinTech_Co_11,0,0,0,0,0,0,1,2,Software Developer,6.45
+B.Com,6.03,0,3,FinTech_Co_39,0,1,1,0,0,1,0,3,Data Analyst,5.92
+BCA,9.2,2,3,FinTech_Co_41,0,0,0,0,0,1,1,3,Software Developer,8.56
+BCA,8.94,6,5,FinTech_Co_04,0,0,0,0,0,1,1,1,AI/ML Analyst,16.72
+BCA,6.29,2,0,FinTech_Co_25,0,0,0,0,1,0,0,2,Software Developer,6.42
+BCA,6.77,3,2,FinTech_Co_32,0,0,0,1,0,0,0,3,Operations / KYC Associate,3.29
+B.Com,8.91,12,1,FinTech_Co_30,1,1,0,0,0,1,0,2,Financial Analyst,7.57
+B.Com,6.3,6,2,FinTech_Co_45,1,1,0,0,0,0,0,3,Financial Analyst,5.65
+BCA,9.45,2,3,FinTech_Co_26,0,1,0,1,0,1,1,2,Software Developer,13.3
+BCA,7.33,2,1,FinTech_Co_36,0,1,0,0,0,0,1,3,Software Developer,5.82
+B.Com,5.87,3,4,FinTech_Co_34,0,1,1,0,0,0,0,3,Financial Analyst,6.88
+B.Com,9.01,3,3,FinTech_Co_09,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,10.23
+BCA,7.11,2,2,FinTech_Co_12,0,0,0,0,1,1,1,2,Financial Analyst,8.55
+B.Com,7.76,3,2,FinTech_Co_02,0,1,0,0,0,0,0,1,Financial Analyst,9.38
+BCA,5.98,0,5,FinTech_Co_38,0,0,0,1,1,0,1,3,Software Developer,10.42
+BCA,5.51,2,2,FinTech_Co_05,1,0,0,1,0,1,1,1,Software Developer,11.37
+B.Com,8.24,0,0,FinTech_Co_05,0,0,0,0,0,0,1,1,Operations / KYC Associate,4.55
+B.Com,7.72,0,3,FinTech_Co_22,0,1,0,0,0,0,0,2,Financial Analyst,8.03
+BCA,8.05,0,1,FinTech_Co_05,0,0,0,0,0,1,1,1,Software Developer,10.44
+BCA,8.91,3,2,FinTech_Co_04,0,0,0,1,0,0,0,1,Operations / KYC Associate,6.44
+B.Com,8.28,2,5,FinTech_Co_09,0,0,1,0,0,0,0,1,Operations / KYC Associate,8.73
+BCA,6.25,0,5,FinTech_Co_29,0,1,0,0,1,0,0,2,Software Developer,10.59
+B.Com,7.05,2,2,FinTech_Co_22,0,0,0,0,0,1,0,2,Operations / KYC Associate,5.01
+BCA,9.4,2,0,FinTech_Co_27,1,1,0,1,1,0,1,2,Software Developer,8.69
+B.Com,8.81,0,5,FinTech_Co_10,0,1,1,0,0,0,0,1,Data Analyst,14.45
+B.Com,7.89,3,1,FinTech_Co_16,1,1,0,0,0,0,0,2,Financial Analyst,6.15
+B.Com,6.6,6,3,FinTech_Co_42,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,5.99
+BCA,6.8,6,4,FinTech_Co_42,0,0,0,1,0,0,1,3,Software Developer,8.56
+BCA,8.65,3,0,FinTech_Co_10,0,0,0,0,1,1,0,1,AI/ML Analyst,10.77
+B.Com,9.16,2,5,FinTech_Co_06,0,0,1,0,1,0,0,1,Operations / KYC Associate,9.63
+BCA,8.39,0,3,FinTech_Co_49,0,0,0,0,1,1,0,3,AI/ML Analyst,9.73
+B.Com,8.98,0,4,FinTech_Co_05,0,0,0,0,1,0,0,1,Operations / KYC Associate,8.18
+B.Com,8.8,0,2,FinTech_Co_06,0,1,0,0,0,1,1,1,Financial Analyst,9.19
+BCA,6.14,12,2,FinTech_Co_47,0,0,0,0,0,1,1,3,Software Developer,6.46
+BCA,7.32,0,1,FinTech_Co_25,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.47
+B.Com,6.16,0,4,FinTech_Co_50,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.58
+BCA,6.51,6,2,FinTech_Co_04,0,0,0,1,1,0,0,1,Software Developer,10.65
+BCA,9.24,12,2,FinTech_Co_40,0,0,0,0,0,0,1,3,Software Developer,8.29
+B.Com,7.53,6,5,FinTech_Co_48,0,1,1,0,0,0,0,3,Financial Analyst,9.08
+B.Com,7.8,0,1,FinTech_Co_32,0,1,1,0,0,0,1,3,Financial Analyst,5.38
+BCA,6.27,0,3,FinTech_Co_35,0,1,0,1,0,1,1,3,Software Developer,8.84
+B.Com,6.84,2,2,FinTech_Co_10,0,0,1,1,0,0,0,1,Data Analyst,9.22
+B.Com,6.49,0,0,FinTech_Co_34,0,1,0,1,0,1,1,3,Financial Analyst,5.15
+BCA,6.39,0,0,FinTech_Co_36,0,0,0,1,1,0,1,3,Software Developer,5.49
+B.Com,8.24,2,3,FinTech_Co_06,1,1,1,1,1,0,1,1,Data Analyst,14.33
+B.Com,6.6,12,4,FinTech_Co_43,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,6.63
+BCA,8.22,2,1,FinTech_Co_46,0,0,1,1,1,0,0,3,Software Developer,7.2
+BCA,5.75,3,5,FinTech_Co_16,0,0,0,1,0,1,0,2,Operations / KYC Associate,6.42
+B.Com,6.11,3,0,FinTech_Co_19,0,0,1,0,0,0,0,2,Operations / KYC Associate,3.68
+B.Com,6.68,0,0,FinTech_Co_34,0,0,1,1,0,0,0,3,Data Analyst,4.62
+BCA,8.07,3,3,FinTech_Co_25,0,0,0,0,1,1,1,2,AI/ML Analyst,10.51
+BCA,8.41,0,4,FinTech_Co_31,0,0,0,0,1,1,1,3,AI/ML Analyst,10.31
+BCA,7.4,0,4,FinTech_Co_49,0,0,0,1,1,0,0,3,Software Developer,9.59
+BCA,7.42,3,3,FinTech_Co_41,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.49
+B.Com,8.62,0,0,FinTech_Co_17,0,0,1,1,0,0,0,2,Data Analyst,6.83
+BCA,5.57,12,1,FinTech_Co_47,0,0,0,1,0,1,1,3,Software Developer,6.0
+BCA,6.97,0,0,FinTech_Co_30,0,1,0,1,0,1,1,2,Operations / KYC Associate,4.63
+B.Com,9.02,3,4,FinTech_Co_39,0,0,1,0,1,0,0,3,Data Analyst,8.4
+BCA,8.09,2,5,FinTech_Co_31,0,1,0,1,1,1,1,3,AI/ML Analyst,12.51
+B.Com,6.95,0,0,FinTech_Co_19,0,1,1,0,0,0,0,2,Financial Analyst,5.41
+BCA,9.39,0,1,FinTech_Co_35,0,0,0,1,0,0,1,3,Software Developer,7.24
+BCA,8.82,3,2,FinTech_Co_29,0,0,0,0,1,0,0,2,Software Developer,9.49
+BCA,6.64,6,0,FinTech_Co_01,0,1,1,1,0,1,1,1,Software Developer,10.13
+B.Com,8.27,6,3,FinTech_Co_04,1,0,0,0,0,0,0,1,Operations / KYC Associate,6.7
+B.Com,8.06,2,2,FinTech_Co_28,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,6.99
+BCA,7.23,6,3,FinTech_Co_18,0,0,0,0,0,0,0,2,Software Developer,8.94
+B.Com,7.08,3,3,FinTech_Co_26,1,0,1,0,1,1,1,2,Risk & Compliance Analyst,7.7
+B.Com,6.98,3,3,FinTech_Co_40,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.63
+B.Com,8.15,2,0,FinTech_Co_19,0,1,1,1,1,0,0,2,Data Analyst,7.23
+B.Com,7.4,3,4,FinTech_Co_06,0,0,0,0,0,0,1,1,Operations / KYC Associate,7.94
+B.Com,9.08,6,2,FinTech_Co_01,0,1,0,1,0,0,0,1,Financial Analyst,10.44
+B.Com,8.38,2,1,FinTech_Co_08,0,1,1,0,0,0,0,1,Financial Analyst,8.22
+BCA,5.8,6,4,FinTech_Co_33,0,0,0,1,1,1,1,3,AI/ML Analyst,11.53
+BCA,8.25,3,0,FinTech_Co_43,0,0,0,1,1,1,1,3,AI/ML Analyst,6.13
+B.Com,6.67,0,3,FinTech_Co_21,1,1,0,1,0,1,0,2,Financial Analyst,8.59
+BCA,8.05,0,1,FinTech_Co_24,0,0,0,1,1,1,0,2,AI/ML Analyst,8.22
+BCA,8.42,2,2,FinTech_Co_25,0,0,0,0,0,1,0,2,Operations / KYC Associate,4.98
+BCA,6.49,2,4,FinTech_Co_47,0,0,1,0,0,1,1,3,Software Developer,9.33
+BCA,7.46,6,5,FinTech_Co_43,0,0,0,1,1,0,1,3,Software Developer,9.77
+B.Com,6.32,0,4,FinTech_Co_19,1,1,1,0,0,0,0,2,Financial Analyst,7.92
+BCA,5.73,6,1,FinTech_Co_29,0,0,0,0,0,1,1,2,Software Developer,8.74
+BCA,7.13,6,0,FinTech_Co_10,0,0,1,0,0,1,0,1,Risk & Compliance Analyst,5.95
+B.Com,7.06,0,2,FinTech_Co_12,0,1,1,1,0,0,0,2,Data Analyst,9.25
+B.Com,9.78,6,1,FinTech_Co_33,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.55
+BCA,7.42,12,3,FinTech_Co_07,0,0,0,0,1,0,1,1,Software Developer,12.44
+BCA,6.93,3,2,FinTech_Co_17,0,1,0,1,1,0,0,2,Software Developer,9.41
+BCA,8.0,6,4,FinTech_Co_10,0,1,1,0,1,1,1,1,AI/ML Analyst,20.34
+BCA,5.88,12,1,FinTech_Co_31,1,0,0,0,0,0,0,3,Operations / KYC Associate,3.21
+BCA,9.64,3,4,FinTech_Co_06,1,0,0,1,1,0,0,1,Software Developer,15.23
+BCA,8.23,2,4,FinTech_Co_17,0,0,0,1,1,0,0,2,Software Developer,12.25
+B.Com,8.75,6,4,FinTech_Co_50,0,1,1,0,1,0,0,3,Financial Analyst,9.15
+BCA,6.23,3,0,FinTech_Co_37,1,0,0,1,1,1,1,3,AI/ML Analyst,7.72
+BCA,7.26,3,4,FinTech_Co_18,0,1,0,1,1,0,0,2,Software Developer,11.97
+B.Com,7.32,0,3,FinTech_Co_26,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.51
+B.Com,9.03,6,3,FinTech_Co_49,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,7.2
+B.Com,5.51,0,2,FinTech_Co_16,0,0,0,0,0,1,0,2,Operations / KYC Associate,3.9
+B.Com,6.79,12,5,FinTech_Co_08,1,0,0,0,0,0,1,1,Risk & Compliance Analyst,12.51
+BCA,9.72,2,4,FinTech_Co_24,0,0,0,1,0,1,1,2,Software Developer,12.75
+BCA,7.54,0,4,FinTech_Co_13,1,0,0,1,1,1,1,2,AI/ML Analyst,15.14
+BCA,7.14,2,1,FinTech_Co_29,0,0,1,0,1,0,0,2,AI/ML Analyst,9.1
+BCA,6.02,0,0,FinTech_Co_32,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.54
+BCA,9.69,3,5,FinTech_Co_24,0,0,0,1,1,0,0,2,Software Developer,14.99
+BCA,5.59,12,2,FinTech_Co_16,0,0,1,0,0,0,1,2,Software Developer,8.86
+B.Com,8.67,6,5,FinTech_Co_11,0,0,1,1,0,0,0,2,Data Analyst,13.08
+BCA,8.8,0,4,FinTech_Co_32,0,0,0,0,1,0,0,3,Software Developer,8.37
+B.Com,6.55,0,1,FinTech_Co_06,0,0,1,1,0,0,1,1,Data Analyst,8.3
+B.Com,8.39,6,0,FinTech_Co_35,1,0,0,0,0,0,0,3,Operations / KYC Associate,3.93
+BCA,5.9,12,2,FinTech_Co_33,0,0,0,0,1,1,1,3,AI/ML Analyst,9.58
+B.Com,6.61,2,5,FinTech_Co_18,0,1,0,0,0,0,0,2,Financial Analyst,7.8
+BCA,8.89,2,2,FinTech_Co_37,0,0,0,0,1,1,0,3,AI/ML Analyst,8.47
+B.Com,9.22,2,4,FinTech_Co_13,0,1,0,0,0,0,0,2,Financial Analyst,9.84
+BCA,8.12,6,2,FinTech_Co_10,0,0,0,1,0,0,0,1,Risk & Compliance Analyst,7.86
+B.Com,7.68,3,1,FinTech_Co_37,0,1,0,0,0,0,0,3,Financial Analyst,4.89
+BCA,6.19,0,2,FinTech_Co_26,0,0,0,0,0,1,0,2,AI/ML Analyst,9.33
+BCA,5.77,0,3,FinTech_Co_46,1,0,0,0,1,0,1,3,Software Developer,8.5
+BCA,6.01,6,1,FinTech_Co_17,0,0,0,0,0,1,1,2,Software Developer,6.25
+BCA,6.48,0,5,FinTech_Co_01,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.61
+BCA,6.97,2,0,FinTech_Co_25,0,1,0,0,1,0,0,2,Software Developer,7.06
+B.Com,7.14,3,0,FinTech_Co_34,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.3
+B.Com,6.99,0,4,FinTech_Co_39,0,1,0,0,0,0,0,3,Financial Analyst,6.97
+B.Com,6.53,0,4,FinTech_Co_10,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,10.02
+BCA,7.69,6,3,FinTech_Co_20,1,0,0,1,1,1,0,2,AI/ML Analyst,12.77
+B.Com,9.05,6,5,FinTech_Co_07,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,13.98
+BCA,6.7,6,0,FinTech_Co_16,1,0,0,0,0,1,0,2,Operations / KYC Associate,3.96
+BCA,9.55,6,0,FinTech_Co_37,0,1,0,0,1,0,1,3,Software Developer,6.86
+B.Com,9.26,3,0,FinTech_Co_29,0,1,1,0,0,0,0,2,Financial Analyst,6.0
+B.Com,6.2,6,0,FinTech_Co_12,0,0,1,1,1,0,0,2,Data Analyst,6.98
+BCA,8.88,2,2,FinTech_Co_17,0,0,1,1,1,1,0,2,AI/ML Analyst,11.56
+B.Com,7.97,3,5,FinTech_Co_48,0,0,1,0,0,0,0,3,Operations / KYC Associate,6.18
+BCA,7.94,12,1,FinTech_Co_20,0,0,0,1,1,0,0,2,Software Developer,8.44
+BCA,7.18,0,1,FinTech_Co_26,0,0,0,0,0,1,1,2,Financial Analyst,6.66
+BCA,7.65,2,3,FinTech_Co_48,0,0,0,0,0,1,1,3,Software Developer,8.39
+BCA,7.21,2,2,FinTech_Co_19,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.03
+BCA,7.82,0,0,FinTech_Co_47,0,1,1,1,0,1,1,3,Software Developer,6.07
+B.Com,8.2,0,0,FinTech_Co_12,0,0,0,0,0,1,0,2,Operations / KYC Associate,4.08
+B.Com,8.4,6,4,FinTech_Co_21,0,0,0,0,0,1,0,2,Operations / KYC Associate,7.45
+BCA,7.79,12,4,FinTech_Co_42,0,0,0,0,1,0,1,3,Risk & Compliance Analyst,8.91
+BCA,8.6,2,3,FinTech_Co_34,0,0,0,0,0,1,0,3,Operations / KYC Associate,5.13
+B.Com,6.11,0,0,FinTech_Co_07,0,0,1,0,1,0,0,1,Operations / KYC Associate,4.8
+B.Com,6.41,0,3,FinTech_Co_45,0,0,0,1,1,0,0,3,Operations / KYC Associate,3.74
+BCA,9.02,6,2,FinTech_Co_35,1,0,0,1,1,1,0,3,AI/ML Analyst,11.41
+B.Com,6.89,2,1,FinTech_Co_15,1,1,1,0,0,0,0,2,Financial Analyst,7.05
+BCA,5.6,2,0,FinTech_Co_01,0,0,0,1,0,0,0,1,Operations / KYC Associate,3.91
+B.Com,6.16,2,5,FinTech_Co_26,0,1,0,0,0,0,1,2,Financial Analyst,9.39
+BCA,6.46,2,2,FinTech_Co_35,0,0,0,1,1,1,1,3,AI/ML Analyst,7.83
+B.Com,9.62,2,0,FinTech_Co_25,1,0,0,0,0,1,1,2,Risk & Compliance Analyst,6.08
+BCA,7.96,6,5,FinTech_Co_42,0,0,0,1,1,0,1,3,Software Developer,12.87
+B.Com,9.51,3,4,FinTech_Co_15,0,1,0,1,0,0,1,2,Financial Analyst,10.25
+B.Com,7.97,3,3,FinTech_Co_22,0,1,0,0,0,0,0,2,Financial Analyst,7.52
+BCA,7.56,2,4,FinTech_Co_06,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.61
+B.Com,6.85,3,1,FinTech_Co_15,0,0,1,0,0,0,0,2,Operations / KYC Associate,3.78
+BCA,8.11,3,4,FinTech_Co_24,0,0,0,1,1,0,1,2,Software Developer,12.02
+B.Com,6.1,0,0,FinTech_Co_21,0,1,0,0,0,0,0,2,Financial Analyst,5.36
+BCA,9.36,3,5,FinTech_Co_07,0,0,0,1,0,0,1,1,Operations / KYC Associate,10.36
+B.Com,9.07,0,4,FinTech_Co_29,1,1,1,0,1,0,0,2,Financial Analyst,9.9
+BCA,6.87,6,0,FinTech_Co_32,0,0,1,1,1,0,0,3,Software Developer,6.13
+B.Com,9.6,2,1,FinTech_Co_32,1,0,1,0,0,1,0,3,Risk & Compliance Analyst,5.93
+BCA,9.05,12,5,FinTech_Co_05,0,0,0,0,0,0,0,1,Operations / KYC Associate,11.1
+B.Com,8.37,0,4,FinTech_Co_04,0,1,0,0,0,1,0,1,AI/ML Analyst,15.52
+BCA,6.02,6,3,FinTech_Co_22,0,1,0,0,1,0,1,2,Software Developer,9.62
+BCA,7.56,3,3,FinTech_Co_18,0,0,0,1,0,0,0,2,Financial Analyst,7.86
+BCA,7.68,6,5,FinTech_Co_35,0,1,0,0,0,0,0,3,Operations / KYC Associate,6.13
+B.Com,6.5,2,3,FinTech_Co_17,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,6.77
+BCA,5.84,2,4,FinTech_Co_50,0,0,0,1,0,0,1,3,Software Developer,7.84
+B.Com,8.84,6,4,FinTech_Co_50,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.76
+BCA,6.02,0,5,FinTech_Co_24,0,0,0,1,1,1,1,2,AI/ML Analyst,13.62
+B.Com,8.06,0,4,FinTech_Co_02,1,1,0,0,0,0,0,1,Financial Analyst,12.29
+BCA,9.53,3,0,FinTech_Co_13,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.09
+B.Com,9.27,2,1,FinTech_Co_15,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.97
+B.Com,6.69,0,3,FinTech_Co_05,0,1,1,1,0,0,0,1,Data Analyst,12.13
+BCA,9.16,0,0,FinTech_Co_03,0,0,0,1,1,0,1,1,Software Developer,9.64
+B.Com,5.5,0,5,FinTech_Co_37,0,0,0,0,1,0,0,3,Operations / KYC Associate,3.93
+B.Com,5.58,6,3,FinTech_Co_37,1,1,0,0,0,0,0,3,Financial Analyst,5.38
+BCA,8.09,3,0,FinTech_Co_37,0,0,1,0,0,0,1,3,Software Developer,6.55
+B.Com,7.07,6,4,FinTech_Co_03,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,9.53
+B.Com,7.16,12,5,FinTech_Co_35,1,0,1,0,1,1,0,3,Risk & Compliance Analyst,8.39
+B.Com,7.93,2,5,FinTech_Co_23,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.92
+BCA,6.32,0,3,FinTech_Co_28,0,0,0,0,0,1,1,2,Software Developer,8.77
+B.Com,6.41,0,4,FinTech_Co_30,1,1,1,0,0,0,0,2,Risk & Compliance Analyst,8.39
+BCA,7.58,0,3,FinTech_Co_18,0,0,0,0,1,0,0,2,Software Developer,8.76
+B.Com,8.74,12,2,FinTech_Co_36,0,0,1,0,1,0,0,3,Operations / KYC Associate,4.97
+B.Com,8.16,2,0,FinTech_Co_33,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.02
+B.Com,6.78,0,2,FinTech_Co_26,1,1,0,0,0,0,0,2,Financial Analyst,7.62
+BCA,7.35,2,0,FinTech_Co_48,0,0,0,0,0,1,1,3,Software Developer,5.06
+B.Com,6.23,3,1,FinTech_Co_40,1,1,0,0,0,0,0,3,Financial Analyst,4.76
+B.Com,5.82,3,5,FinTech_Co_17,1,1,0,1,0,0,0,2,Financial Analyst,10.92
+BCA,8.87,0,3,FinTech_Co_40,0,0,0,1,1,1,1,3,AI/ML Analyst,10.98
+B.Com,6.64,12,1,FinTech_Co_07,0,1,0,0,0,1,0,1,Financial Analyst,8.55
+BCA,6.26,2,1,FinTech_Co_08,0,0,0,0,1,1,1,1,AI/ML Analyst,10.38
+BCA,8.47,0,5,FinTech_Co_31,0,0,0,1,1,1,0,3,AI/ML Analyst,12.58
+B.Com,8.16,6,5,FinTech_Co_12,1,1,1,0,0,0,0,2,Financial Analyst,11.33
+BCA,8.22,0,0,FinTech_Co_48,0,0,1,0,0,1,1,3,Software Developer,5.72
+B.Com,6.48,12,2,FinTech_Co_31,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.87
+BCA,6.5,12,4,FinTech_Co_44,0,1,0,1,1,0,0,3,Software Developer,10.27
+BCA,6.45,3,0,FinTech_Co_19,0,0,0,1,1,1,0,2,AI/ML Analyst,8.05
+B.Com,6.25,6,4,FinTech_Co_10,0,0,0,1,1,0,0,1,Operations / KYC Associate,7.92
+BCA,8.32,2,1,FinTech_Co_39,0,0,0,1,0,1,1,3,Software Developer,7.1
+BCA,9.15,12,4,FinTech_Co_12,0,0,0,0,0,0,0,2,Operations / KYC Associate,7.8
+BCA,8.61,2,2,FinTech_Co_20,0,0,0,1,0,0,1,2,Software Developer,9.14
+BCA,8.91,3,0,FinTech_Co_37,0,0,0,1,0,0,0,3,Operations / KYC Associate,3.56
+BCA,7.24,12,5,FinTech_Co_48,1,0,1,0,1,1,0,3,AI/ML Analyst,12.43
+B.Com,8.31,12,2,FinTech_Co_41,1,0,0,0,1,0,0,3,Risk & Compliance Analyst,5.67
+BCA,7.02,6,2,FinTech_Co_07,0,0,0,1,0,1,1,1,Software Developer,10.34
+B.Com,7.76,2,0,FinTech_Co_14,1,0,1,0,1,0,1,2,Risk & Compliance Analyst,5.94
+BCA,7.57,12,5,FinTech_Co_11,0,0,0,0,1,1,1,2,AI/ML Analyst,13.86
+B.Com,6.26,3,2,FinTech_Co_07,1,1,1,0,0,0,0,1,Financial Analyst,7.97
+B.Com,7.16,12,5,FinTech_Co_29,1,1,0,0,0,0,0,2,Data Analyst,13.14
+BCA,9.64,3,3,FinTech_Co_10,0,0,0,0,0,0,1,1,Software Developer,13.27
+BCA,6.57,2,3,FinTech_Co_29,0,0,0,1,1,1,0,2,Financial Analyst,7.97
+BCA,6.08,2,3,FinTech_Co_09,0,0,0,0,0,0,1,1,Software Developer,12.5
+B.Com,7.3,3,4,FinTech_Co_36,0,1,0,0,1,0,0,3,Financial Analyst,6.58
+BCA,8.9,6,2,FinTech_Co_48,0,0,0,1,0,0,1,3,Software Developer,8.6
+B.Com,8.0,2,0,FinTech_Co_10,1,1,1,0,0,0,1,1,Financial Analyst,8.23
+B.Com,8.43,3,0,FinTech_Co_19,1,0,1,0,0,0,1,2,Risk & Compliance Analyst,6.49
+B.Com,6.32,2,4,FinTech_Co_31,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.52
+BCA,8.16,6,0,FinTech_Co_17,0,1,0,1,0,1,0,2,Operations / KYC Associate,4.31
+BCA,6.89,2,3,FinTech_Co_09,0,0,0,1,1,0,1,1,Software Developer,12.35
+B.Com,9.09,0,2,FinTech_Co_45,0,0,1,0,0,0,0,3,AI/ML Analyst,8.73
+B.Com,8.21,0,0,FinTech_Co_33,1,0,0,1,0,0,0,3,Risk & Compliance Analyst,3.73
+BCA,6.36,0,0,FinTech_Co_34,0,0,1,0,1,0,1,3,Software Developer,6.42
+B.Com,5.78,2,1,FinTech_Co_45,0,1,1,1,0,0,0,3,Data Analyst,5.76
+BCA,5.68,0,1,FinTech_Co_24,0,0,0,0,0,0,1,2,Software Developer,6.93
+B.Com,7.1,0,1,FinTech_Co_09,1,0,1,0,0,0,1,1,Risk & Compliance Analyst,6.77
+BCA,6.64,12,2,FinTech_Co_07,0,0,0,1,1,1,0,1,AI/ML Analyst,14.07
+B.Com,8.28,6,3,FinTech_Co_16,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,8.48
+BCA,7.65,2,5,FinTech_Co_19,0,1,0,1,1,1,0,2,AI/ML Analyst,15.88
+B.Com,6.64,12,3,FinTech_Co_39,0,0,0,0,0,1,1,3,Operations / KYC Associate,5.15
+BCA,6.14,0,3,FinTech_Co_06,0,0,0,0,0,0,0,1,Operations / KYC Associate,4.75
+BCA,6.05,3,2,FinTech_Co_50,0,0,0,0,0,1,1,3,Financial Analyst,5.46
+B.Com,9.22,3,2,FinTech_Co_11,0,1,1,0,0,0,0,2,Financial Analyst,7.98
+B.Com,6.55,2,1,FinTech_Co_12,0,0,0,0,0,0,1,2,Operations / KYC Associate,4.18
+BCA,8.3,2,0,FinTech_Co_42,1,0,0,1,0,0,0,3,AI/ML Analyst,6.42
+B.Com,8.99,2,4,FinTech_Co_13,1,0,1,0,0,0,1,2,Risk & Compliance Analyst,10.31
+BCA,8.14,2,4,FinTech_Co_12,0,0,0,1,0,0,0,2,Operations / KYC Associate,6.13
+B.Com,9.2,3,5,FinTech_Co_21,0,0,0,0,0,0,0,2,Operations / KYC Associate,7.44
+BCA,7.19,0,0,FinTech_Co_10,0,0,0,0,0,1,1,1,Software Developer,8.74
+BCA,9.61,0,5,FinTech_Co_20,0,0,1,0,1,0,1,2,Software Developer,13.38
+BCA,6.07,0,1,FinTech_Co_50,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.15
+BCA,5.94,0,5,FinTech_Co_36,1,0,0,0,1,0,1,3,Software Developer,9.99
+BCA,8.33,2,0,FinTech_Co_28,0,0,0,0,1,1,0,2,AI/ML Analyst,8.25
+BCA,9.55,0,0,FinTech_Co_24,0,0,0,0,1,1,1,2,Risk & Compliance Analyst,6.96
+B.Com,8.98,6,4,FinTech_Co_05,0,0,0,0,0,0,0,1,Operations / KYC Associate,8.53
+B.Com,5.83,0,1,FinTech_Co_37,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.27
+B.Com,6.7,0,2,FinTech_Co_12,0,1,0,1,0,0,1,2,Financial Analyst,8.35
+BCA,9.5,3,5,FinTech_Co_35,0,0,0,0,0,0,1,3,Software Developer,10.62
+BCA,6.59,0,4,FinTech_Co_40,0,1,0,0,1,1,1,3,AI/ML Analyst,11.25
+BCA,8.86,3,5,FinTech_Co_02,0,0,0,0,0,0,1,1,Software Developer,14.9
+BCA,9.05,3,5,FinTech_Co_50,0,0,0,0,0,0,1,3,Software Developer,9.7
+B.Com,7.63,0,2,FinTech_Co_41,1,0,1,1,0,0,0,3,Data Analyst,6.8
+B.Com,7.16,0,1,FinTech_Co_45,1,1,0,0,1,0,0,3,Risk & Compliance Analyst,4.45
+BCA,7.44,2,0,FinTech_Co_39,0,0,0,1,1,1,1,3,AI/ML Analyst,6.62
+B.Com,6.48,0,3,FinTech_Co_42,1,1,1,1,0,0,0,3,Data Analyst,7.97
+B.Com,9.32,0,5,FinTech_Co_09,0,1,1,0,1,0,0,1,Financial Analyst,14.17
+BCA,7.44,0,3,FinTech_Co_22,0,1,0,1,1,0,1,2,Software Developer,11.19
+B.Com,9.29,0,1,FinTech_Co_47,0,0,0,0,0,0,1,3,Operations / KYC Associate,4.23
+BCA,5.95,2,3,FinTech_Co_05,0,1,0,0,0,0,0,1,Operations / KYC Associate,6.6
+B.Com,9.75,3,5,FinTech_Co_12,0,1,0,0,0,0,0,2,AI/ML Analyst,15.98
+BCA,7.41,3,2,FinTech_Co_01,1,1,0,1,0,1,1,1,Software Developer,13.45
+BCA,5.71,0,3,FinTech_Co_44,0,0,0,0,0,0,1,3,Software Developer,6.98
+BCA,5.66,0,1,FinTech_Co_22,0,0,0,0,0,1,1,2,Software Developer,7.11
+BCA,8.71,6,1,FinTech_Co_38,0,0,0,0,1,1,0,3,AI/ML Analyst,8.81
+B.Com,8.33,3,2,FinTech_Co_19,1,1,1,0,0,0,1,2,Financial Analyst,9.18
+BCA,8.95,6,3,FinTech_Co_16,1,0,0,0,1,1,0,2,AI/ML Analyst,13.17
+BCA,5.95,2,3,FinTech_Co_31,0,0,1,1,1,0,0,3,Software Developer,7.88
+BCA,5.65,3,0,FinTech_Co_03,1,0,0,0,1,1,1,1,AI/ML Analyst,10.39
+B.Com,7.69,2,4,FinTech_Co_23,1,0,0,0,0,1,0,2,Risk & Compliance Analyst,8.09
+BCA,7.17,2,1,FinTech_Co_42,0,0,0,0,0,0,1,3,Software Developer,5.66
+B.Com,7.49,2,0,FinTech_Co_18,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.97
+BCA,9.76,2,1,FinTech_Co_26,0,0,1,0,0,0,1,2,Software Developer,10.15
+B.Com,9.67,0,0,FinTech_Co_13,0,1,0,0,1,0,0,2,Financial Analyst,6.14
+B.Com,9.55,2,4,FinTech_Co_18,0,0,0,0,0,0,0,2,Operations / KYC Associate,6.54
+BCA,8.87,6,0,FinTech_Co_03,0,0,1,0,1,0,0,1,Software Developer,10.39
+B.Com,7.03,12,1,FinTech_Co_23,1,1,0,1,0,0,0,2,Financial Analyst,7.72
+BCA,7.27,2,3,FinTech_Co_03,0,0,0,1,1,1,0,1,AI/ML Analyst,15.18
+BCA,7.86,2,1,FinTech_Co_25,0,0,0,0,0,0,1,2,Software Developer,8.19
+BCA,9.07,0,5,FinTech_Co_27,0,0,0,0,0,1,1,2,Software Developer,12.98
+B.Com,5.8,3,2,FinTech_Co_44,0,0,1,0,1,0,1,3,Operations / KYC Associate,4.21
+B.Com,7.32,2,2,FinTech_Co_27,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.52
+BCA,5.86,12,5,FinTech_Co_39,0,0,0,0,0,1,0,3,Operations / KYC Associate,5.17
+BCA,7.71,2,2,FinTech_Co_25,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.16
+B.Com,9.37,2,2,FinTech_Co_24,1,1,0,0,0,1,0,2,Financial Analyst,9.6
+BCA,8.86,3,4,FinTech_Co_08,0,0,0,1,0,1,0,1,Operations / KYC Associate,9.1
+BCA,6.48,6,3,FinTech_Co_09,0,0,0,0,0,1,0,1,Operations / KYC Associate,6.56
+BCA,9.7,2,3,FinTech_Co_46,0,0,1,0,0,0,0,3,Risk & Compliance Analyst,6.87
+B.Com,8.37,2,1,FinTech_Co_37,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.82
+B.Com,5.54,12,5,FinTech_Co_30,0,0,0,0,0,1,1,2,Operations / KYC Associate,7.54
+B.Com,6.6,0,0,FinTech_Co_19,0,1,1,0,0,0,0,2,Financial Analyst,5.16
+BCA,6.62,6,1,FinTech_Co_16,0,0,1,1,1,0,0,2,Software Developer,8.95
+BCA,5.8,0,1,FinTech_Co_24,0,1,0,0,1,0,0,2,Software Developer,7.35
+BCA,9.63,6,1,FinTech_Co_44,1,0,0,0,0,0,0,3,Operations / KYC Associate,4.22
+B.Com,7.56,3,1,FinTech_Co_21,0,0,1,1,0,0,0,2,Data Analyst,8.32
+BCA,9.35,2,3,FinTech_Co_36,0,0,0,0,1,1,1,3,AI/ML Analyst,10.66
+BCA,6.89,6,0,FinTech_Co_40,0,0,0,0,1,0,1,3,Software Developer,5.39
+BCA,6.04,0,1,FinTech_Co_39,0,0,0,1,1,0,1,3,Software Developer,6.65
+BCA,7.54,0,3,FinTech_Co_47,0,0,1,1,0,1,1,3,Software Developer,9.06
+B.Com,5.99,3,1,FinTech_Co_06,0,0,1,0,0,0,0,1,Operations / KYC Associate,4.02
+B.Com,7.59,2,2,FinTech_Co_05,1,0,1,0,0,0,0,1,Risk & Compliance Analyst,7.96
+BCA,9.46,3,1,FinTech_Co_14,0,0,0,1,1,1,1,2,AI/ML Analyst,10.97
+B.Com,7.74,0,5,FinTech_Co_45,0,0,1,0,0,1,0,3,Operations / KYC Associate,5.06
+B.Com,8.15,0,5,FinTech_Co_42,0,0,1,0,1,1,0,3,Operations / KYC Associate,6.87
+BCA,6.17,0,1,FinTech_Co_50,1,0,0,1,0,0,0,3,Operations / KYC Associate,3.38
+BCA,5.69,0,4,FinTech_Co_04,0,1,0,1,1,1,0,1,AI/ML Analyst,13.93
+B.Com,5.98,2,2,FinTech_Co_08,1,1,0,0,0,0,0,1,Financial Analyst,8.38
+BCA,8.07,6,0,FinTech_Co_24,0,0,0,0,0,1,1,2,Software Developer,7.46
+B.Com,5.91,12,1,FinTech_Co_11,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.37
+BCA,7.12,6,0,FinTech_Co_17,0,1,0,1,0,1,1,2,Software Developer,8.32
+B.Com,7.87,0,2,FinTech_Co_50,1,1,0,0,0,1,0,3,Financial Analyst,6.87
+BCA,7.17,2,1,FinTech_Co_21,0,0,0,0,0,1,1,2,AI/ML Analyst,8.74
+B.Com,6.2,0,4,FinTech_Co_26,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,6.85
+B.Com,6.68,0,3,FinTech_Co_43,1,1,0,0,0,0,1,3,Financial Analyst,7.07
+B.Com,9.49,2,4,FinTech_Co_48,1,1,1,0,0,0,0,3,Financial Analyst,8.88
+BCA,8.41,0,4,FinTech_Co_44,0,0,0,1,0,1,0,3,Operations / KYC Associate,4.9
+B.Com,7.63,0,3,FinTech_Co_45,0,1,0,0,0,0,0,3,Financial Analyst,6.6
+B.Com,5.55,12,3,FinTech_Co_27,0,0,1,1,0,0,0,2,Data Analyst,8.22
+BCA,9.77,2,5,FinTech_Co_16,0,0,0,1,0,1,1,2,Software Developer,14.03
+BCA,8.39,2,3,FinTech_Co_26,1,0,0,0,0,0,0,2,Operations / KYC Associate,6.71
+B.Com,6.86,0,1,FinTech_Co_33,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.24
+B.Com,9.28,0,0,FinTech_Co_31,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,4.86
+BCA,6.61,6,5,FinTech_Co_48,0,0,1,1,0,1,0,3,Data Analyst,10.01
+BCA,7.84,0,5,FinTech_Co_47,0,0,0,1,0,0,1,3,Software Developer,10.55
+BCA,8.24,2,0,FinTech_Co_06,0,1,1,1,0,0,1,1,Software Developer,9.05
+BCA,6.45,0,5,FinTech_Co_44,1,0,0,1,1,1,0,3,AI/ML Analyst,11.85
+BCA,9.71,2,3,FinTech_Co_08,0,0,0,1,0,0,0,1,Operations / KYC Associate,8.27
+B.Com,8.72,0,4,FinTech_Co_07,0,1,1,0,0,0,0,1,Financial Analyst,12.38
+BCA,7.9,6,2,FinTech_Co_34,0,0,1,1,1,0,1,3,Software Developer,8.45
+B.Com,6.28,6,3,FinTech_Co_44,0,0,1,1,0,0,0,3,Data Analyst,8.62
+B.Com,5.73,6,4,FinTech_Co_14,0,0,1,0,0,0,0,2,AI/ML Analyst,10.44
+B.Com,6.88,0,4,FinTech_Co_16,1,1,0,0,0,0,0,2,Data Analyst,10.37
+BCA,8.74,6,5,FinTech_Co_43,0,1,0,0,1,0,0,3,Software Developer,12.17
+B.Com,6.66,2,1,FinTech_Co_09,0,1,1,1,0,0,1,1,Data Analyst,9.71
+B.Com,7.82,2,1,FinTech_Co_10,0,0,0,0,0,0,0,1,Operations / KYC Associate,4.85
+BCA,8.63,3,5,FinTech_Co_17,0,0,0,0,1,1,0,2,AI/ML Analyst,17.18
+B.Com,5.96,0,5,FinTech_Co_12,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,6.77
+B.Com,8.45,0,0,FinTech_Co_06,1,0,1,1,0,0,0,1,Data Analyst,8.18
+BCA,5.9,3,0,FinTech_Co_19,0,0,0,1,0,1,1,2,Software Developer,7.42
+B.Com,9.65,0,2,FinTech_Co_43,1,1,0,1,0,0,0,3,Financial Analyst,6.93
+B.Com,7.6,3,2,FinTech_Co_41,0,1,0,0,0,0,0,3,Financial Analyst,6.57
+B.Com,6.15,2,2,FinTech_Co_29,0,0,1,0,0,0,0,2,Operations / KYC Associate,3.76
+BCA,6.97,6,2,FinTech_Co_06,0,0,0,1,1,0,1,1,Software Developer,10.32
+BCA,7.28,12,4,FinTech_Co_25,0,0,0,0,0,1,0,2,Operations / KYC Associate,6.63
+BCA,8.76,6,4,FinTech_Co_24,0,0,1,1,1,0,0,2,Software Developer,13.09
+B.Com,8.7,0,0,FinTech_Co_25,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,5.29
+B.Com,8.13,0,1,FinTech_Co_16,0,1,0,0,0,0,0,2,Financial Analyst,6.15
+BCA,5.96,2,5,FinTech_Co_16,0,0,0,0,1,1,1,2,Data Analyst,12.17
+B.Com,6.15,0,1,FinTech_Co_06,1,1,0,0,0,0,0,1,Financial Analyst,8.14
+B.Com,5.9,0,3,FinTech_Co_37,0,0,1,0,0,0,1,3,Operations / KYC Associate,3.93
+BCA,7.98,3,4,FinTech_Co_21,0,0,0,0,0,1,0,2,Operations / KYC Associate,5.67
+BCA,9.27,2,2,FinTech_Co_04,1,0,0,0,0,0,0,1,Operations / KYC Associate,5.88
+B.Com,7.37,12,2,FinTech_Co_34,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.79
+B.Com,6.19,0,3,FinTech_Co_28,0,1,0,0,0,0,0,2,Financial Analyst,7.35
+B.Com,7.9,0,1,FinTech_Co_38,1,0,0,0,1,1,0,3,Risk & Compliance Analyst,5.28
+BCA,8.99,0,2,FinTech_Co_41,0,0,0,1,0,0,1,3,Software Developer,7.63
+BCA,8.69,12,1,FinTech_Co_28,0,0,1,0,0,0,1,2,Software Developer,8.4
+BCA,9.29,6,5,FinTech_Co_17,0,0,0,0,1,1,1,2,AI/ML Analyst,17.34
+BCA,6.69,6,3,FinTech_Co_14,0,0,0,1,1,0,1,2,Software Developer,11.55
+B.Com,6.33,12,1,FinTech_Co_07,1,1,0,0,0,0,0,1,Financial Analyst,6.8
+BCA,9.28,2,5,FinTech_Co_22,0,0,0,0,0,0,0,2,Operations / KYC Associate,7.51
+BCA,8.33,2,1,FinTech_Co_01,0,1,0,0,1,1,1,1,AI/ML Analyst,11.53
+BCA,6.84,2,1,FinTech_Co_29,0,0,0,1,1,1,0,2,AI/ML Analyst,8.08
+BCA,8.69,3,2,FinTech_Co_31,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.15
+BCA,9.01,2,0,FinTech_Co_30,0,0,0,0,1,0,0,2,Software Developer,7.48
+B.Com,8.14,2,4,FinTech_Co_15,1,1,1,0,0,0,0,2,Financial Analyst,10.54
+B.Com,8.46,12,1,FinTech_Co_18,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,7.86
+BCA,7.11,12,1,FinTech_Co_35,1,0,0,0,0,0,1,3,Software Developer,6.8
+B.Com,7.82,6,1,FinTech_Co_50,1,0,0,0,1,0,1,3,Financial Analyst,5.19
+BCA,7.75,6,0,FinTech_Co_30,0,0,0,1,0,0,0,2,Risk & Compliance Analyst,5.25
+BCA,9.15,3,5,FinTech_Co_34,0,0,1,1,0,0,1,3,Software Developer,10.3
+B.Com,9.11,0,3,FinTech_Co_42,1,1,1,1,0,0,0,3,Data Analyst,7.93
+B.Com,9.08,0,2,FinTech_Co_11,0,0,0,1,1,0,0,2,Operations / KYC Associate,6.25
+BCA,5.55,3,0,FinTech_Co_27,0,0,0,0,0,1,0,2,Operations / KYC Associate,3.29
+BCA,8.72,3,5,FinTech_Co_24,1,0,0,0,1,0,0,2,Software Developer,13.91
+BCA,8.76,0,1,FinTech_Co_35,0,1,0,0,1,1,1,3,Risk & Compliance Analyst,5.69
+B.Com,8.42,12,5,FinTech_Co_39,0,1,0,0,0,0,0,3,Financial Analyst,9.94
+BCA,8.75,0,0,FinTech_Co_08,0,1,0,0,0,1,1,1,Software Developer,9.15
+BCA,9.12,0,0,FinTech_Co_18,0,0,0,0,1,1,1,2,AI/ML Analyst,9.76
+BCA,7.52,3,0,FinTech_Co_13,0,0,0,0,0,1,0,2,Operations / KYC Associate,4.11
+B.Com,7.66,0,3,FinTech_Co_45,0,0,1,0,0,1,0,3,Operations / KYC Associate,4.76
+BCA,6.04,0,4,FinTech_Co_24,0,1,1,0,0,1,0,2,Operations / KYC Associate,6.27
+BCA,7.16,2,2,FinTech_Co_23,0,0,1,1,0,0,0,2,Data Analyst,7.93
+B.Com,8.27,6,3,FinTech_Co_12,0,1,1,0,0,0,0,2,Financial Analyst,10.19
+BCA,8.86,2,3,FinTech_Co_49,0,0,0,0,0,0,1,3,Software Developer,8.45
+BCA,6.43,3,4,FinTech_Co_30,0,0,0,1,0,0,1,2,Software Developer,10.47
+B.Com,6.09,3,3,FinTech_Co_31,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.51
+BCA,8.35,0,0,FinTech_Co_28,0,0,0,0,1,0,0,2,Software Developer,7.37
+B.Com,5.51,12,0,FinTech_Co_22,0,1,1,0,0,1,0,2,Financial Analyst,6.37
+B.Com,6.27,0,5,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.26
+BCA,5.63,12,1,FinTech_Co_28,0,0,1,1,0,0,0,2,Data Analyst,6.4
+BCA,6.22,2,3,FinTech_Co_13,0,0,0,0,1,0,0,2,Software Developer,8.07
+BCA,6.28,12,1,FinTech_Co_25,0,0,0,1,1,0,1,2,Software Developer,8.19
+BCA,7.17,0,2,FinTech_Co_44,0,0,0,0,1,0,1,3,Software Developer,7.7
+B.Com,7.23,2,0,FinTech_Co_46,0,1,1,0,0,1,0,3,Financial Analyst,4.92
+BCA,9.26,0,5,FinTech_Co_07,0,0,0,1,0,0,0,1,Operations / KYC Associate,9.27
+B.Com,7.69,0,2,FinTech_Co_45,0,0,1,0,0,1,0,3,Operations / KYC Associate,3.73
+BCA,8.61,3,5,FinTech_Co_06,0,1,0,0,1,0,0,1,Software Developer,18.17
+BCA,5.95,0,4,FinTech_Co_24,0,0,0,0,0,1,0,2,Operations / KYC Associate,5.31
+BCA,6.47,3,0,FinTech_Co_19,0,1,0,1,0,0,1,2,Software Developer,7.45
+B.Com,8.52,0,2,FinTech_Co_19,1,0,0,1,1,1,0,2,Risk & Compliance Analyst,8.52
+BCA,5.73,2,4,FinTech_Co_36,0,0,0,1,1,0,0,3,Software Developer,8.04
+BCA,7.59,6,2,FinTech_Co_09,0,0,0,0,0,0,0,1,Operations / KYC Associate,5.98
+BCA,8.08,2,5,FinTech_Co_48,0,1,0,1,1,1,0,3,AI/ML Analyst,14.52
+BCA,8.09,3,4,FinTech_Co_36,0,1,0,1,0,1,1,3,Software Developer,10.39
+B.Com,5.6,3,4,FinTech_Co_38,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.39
+BCA,6.89,6,0,FinTech_Co_40,0,0,0,0,0,0,1,3,Software Developer,5.84
+B.Com,8.24,2,1,FinTech_Co_29,0,1,0,0,0,0,0,2,Financial Analyst,6.91
+B.Com,6.14,3,5,FinTech_Co_24,0,1,1,0,0,0,0,2,Financial Analyst,9.5
+B.Com,8.49,12,5,FinTech_Co_48,1,1,0,0,0,1,0,3,Financial Analyst,10.32
+B.Com,8.71,3,4,FinTech_Co_05,1,1,1,0,0,0,0,1,Financial Analyst,13.87
+B.Com,9.72,2,4,FinTech_Co_42,1,1,0,0,0,0,0,3,Financial Analyst,9.25
+B.Com,6.4,3,0,FinTech_Co_45,0,0,0,1,0,0,0,3,Operations / KYC Associate,3.19
+BCA,9.05,3,1,FinTech_Co_26,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.97
+B.Com,7.74,3,5,FinTech_Co_14,0,0,0,0,0,1,0,2,Operations / KYC Associate,7.53
+B.Com,7.11,0,3,FinTech_Co_39,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.7
+B.Com,6.03,0,3,FinTech_Co_29,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,5.84
+BCA,8.66,6,1,FinTech_Co_06,0,0,0,0,0,0,1,1,Software Developer,10.73
+BCA,6.51,0,2,FinTech_Co_07,0,0,0,0,0,1,0,1,Operations / KYC Associate,5.05
+B.Com,7.1,3,0,FinTech_Co_37,1,1,0,0,0,0,1,3,Financial Analyst,5.02
+BCA,5.77,2,1,FinTech_Co_18,0,1,0,0,1,0,0,2,Software Developer,7.89
+B.Com,8.95,2,3,FinTech_Co_23,1,1,1,0,0,0,0,2,Financial Analyst,10.49
+B.Com,8.8,0,4,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,5.26
+BCA,8.65,0,3,FinTech_Co_38,0,0,0,1,0,1,1,3,Data Analyst,8.0
+B.Com,6.79,12,4,FinTech_Co_01,0,1,0,1,0,0,0,1,Financial Analyst,11.83
+BCA,6.25,6,0,FinTech_Co_04,0,0,0,0,1,1,0,1,AI/ML Analyst,10.3
+BCA,8.24,3,4,FinTech_Co_44,1,0,1,0,1,1,0,3,AI/ML Analyst,11.7
+B.Com,7.63,2,1,FinTech_Co_47,0,1,0,0,0,0,1,3,Financial Analyst,5.22
+B.Com,6.27,3,4,FinTech_Co_35,1,1,0,0,1,0,0,3,Financial Analyst,8.23
+BCA,8.45,3,2,FinTech_Co_23,0,1,0,1,1,0,1,2,Software Developer,10.3
+B.Com,9.76,3,1,FinTech_Co_27,0,1,1,0,0,0,0,2,Financial Analyst,7.3
+B.Com,8.71,0,0,FinTech_Co_26,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.94
+B.Com,8.68,3,1,FinTech_Co_08,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.09
+BCA,9.59,6,2,FinTech_Co_43,0,0,0,1,0,0,1,3,Software Developer,7.58
+BCA,6.37,12,0,FinTech_Co_16,0,0,0,1,0,1,0,2,Software Developer,7.01
+B.Com,7.93,0,3,FinTech_Co_41,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.12
+BCA,9.71,3,2,FinTech_Co_03,0,0,0,1,1,0,1,1,Software Developer,13.16
+BCA,6.21,3,0,FinTech_Co_32,0,0,0,1,0,0,0,3,Software Developer,5.36
+BCA,8.51,2,4,FinTech_Co_05,0,0,0,0,0,0,0,1,Operations / KYC Associate,7.37
+BCA,8.02,0,1,FinTech_Co_20,0,0,0,1,1,1,0,2,Software Developer,7.33
+BCA,8.02,2,0,FinTech_Co_14,0,0,1,0,0,0,1,2,Software Developer,7.81
+B.Com,8.5,2,1,FinTech_Co_32,1,0,0,0,0,1,0,3,Risk & Compliance Analyst,4.79
+B.Com,9.5,2,4,FinTech_Co_26,0,1,0,0,0,0,0,2,Financial Analyst,10.21
+B.Com,8.87,3,0,FinTech_Co_47,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.39
+BCA,5.74,3,3,FinTech_Co_06,0,0,0,0,0,0,1,1,Software Developer,10.58
+BCA,9.17,3,2,FinTech_Co_36,1,0,0,0,0,0,0,3,Operations / KYC Associate,5.38
+B.Com,6.47,12,0,FinTech_Co_40,0,0,1,0,0,0,1,3,Operations / KYC Associate,4.49
+BCA,7.12,2,4,FinTech_Co_05,0,0,1,0,1,0,1,1,Software Developer,12.08
+B.Com,7.49,0,0,FinTech_Co_13,1,1,0,0,0,0,0,2,Financial Analyst,6.26
+B.Com,7.57,3,1,FinTech_Co_32,1,1,0,0,1,0,0,3,Financial Analyst,5.72
+B.Com,7.37,0,5,FinTech_Co_16,0,0,1,0,0,0,0,2,Operations / KYC Associate,7.21
+BCA,9.53,2,0,FinTech_Co_01,0,0,0,1,0,0,0,1,Operations / KYC Associate,6.23
+BCA,8.54,0,3,FinTech_Co_13,0,0,0,1,0,1,1,2,Software Developer,11.93
+B.Com,8.21,0,0,FinTech_Co_11,0,0,0,0,0,1,0,2,Operations / KYC Associate,4.19
+B.Com,5.71,6,2,FinTech_Co_08,0,1,1,0,0,0,0,1,Financial Analyst,7.78
+B.Com,9.39,0,0,FinTech_Co_25,1,1,0,0,1,0,0,2,Financial Analyst,7.37
+B.Com,9.41,2,5,FinTech_Co_40,0,1,0,0,0,0,0,3,Financial Analyst,9.2
+BCA,8.85,0,1,FinTech_Co_32,1,0,0,1,1,0,1,3,Software Developer,7.27
+BCA,5.53,3,0,FinTech_Co_24,0,0,0,0,0,0,1,2,Software Developer,5.75
+B.Com,5.75,2,3,FinTech_Co_28,0,1,1,0,0,0,0,2,Financial Analyst,7.95
+B.Com,6.47,3,4,FinTech_Co_14,0,1,1,0,0,0,0,2,Financial Analyst,9.89
+BCA,6.06,2,0,FinTech_Co_45,0,1,0,0,1,0,0,3,Software Developer,4.78
+BCA,7.21,0,0,FinTech_Co_03,0,0,0,1,1,0,0,1,Software Developer,8.75
+B.Com,9.47,2,2,FinTech_Co_36,0,1,1,0,0,0,0,3,Financial Analyst,6.64
+B.Com,7.53,0,3,FinTech_Co_27,0,1,0,0,0,0,0,2,Financial Analyst,6.8
+B.Com,5.56,2,5,FinTech_Co_20,0,1,1,0,0,0,0,2,Financial Analyst,9.21
+BCA,6.72,2,4,FinTech_Co_47,0,0,0,0,0,0,1,3,Software Developer,7.67
+BCA,5.69,12,1,FinTech_Co_15,0,0,0,0,1,1,0,2,AI/ML Analyst,7.8
+BCA,5.66,0,0,FinTech_Co_27,0,0,0,1,1,1,0,2,AI/ML Analyst,7.15
+B.Com,6.69,3,5,FinTech_Co_45,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.43
+B.Com,6.69,0,4,FinTech_Co_41,1,0,1,0,0,0,0,3,Software Developer,8.05
+BCA,8.88,2,1,FinTech_Co_28,0,0,0,0,0,1,1,2,Software Developer,7.55
+BCA,9.69,2,5,FinTech_Co_25,0,0,0,1,0,0,0,2,Software Developer,12.84
+B.Com,7.1,12,3,FinTech_Co_42,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.33
+BCA,7.34,0,3,FinTech_Co_44,0,0,0,1,1,1,1,3,Software Developer,8.88
+BCA,9.13,0,4,FinTech_Co_46,0,0,0,1,0,1,0,3,Operations / KYC Associate,6.45
+B.Com,6.65,2,1,FinTech_Co_33,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.06
+BCA,6.17,0,3,FinTech_Co_46,0,0,1,0,1,0,0,3,Software Developer,7.21
+B.Com,9.17,0,4,FinTech_Co_14,1,1,0,0,0,0,0,2,Financial Analyst,9.93
+B.Com,5.7,3,3,FinTech_Co_08,1,1,1,0,0,1,0,1,Financial Analyst,9.55
+B.Com,8.16,0,3,FinTech_Co_48,0,1,0,0,1,1,0,3,Financial Analyst,6.86
+B.Com,7.92,0,5,FinTech_Co_14,0,1,1,0,0,0,0,2,Financial Analyst,11.1
+B.Com,6.99,3,5,FinTech_Co_01,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,9.09
+B.Com,6.86,2,3,FinTech_Co_16,1,0,0,1,0,0,1,2,Software Developer,9.91
+B.Com,8.82,0,2,FinTech_Co_18,1,0,0,0,0,0,1,2,Risk & Compliance Analyst,7.04
+BCA,5.87,0,5,FinTech_Co_07,0,0,0,0,0,0,1,1,Software Developer,13.47
+B.Com,6.52,3,1,FinTech_Co_15,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,4.67
+B.Com,8.65,0,4,FinTech_Co_24,1,0,1,1,0,0,0,2,Data Analyst,11.22
+BCA,7.86,2,4,FinTech_Co_49,1,1,0,1,1,0,0,3,Software Developer,10.33
+BCA,6.05,0,1,FinTech_Co_13,0,0,0,0,0,1,1,2,Software Developer,6.02
+BCA,9.29,3,1,FinTech_Co_09,0,0,0,0,0,1,1,1,Software Developer,9.75
+B.Com,7.19,2,1,FinTech_Co_15,1,0,0,0,0,1,0,2,Risk & Compliance Analyst,5.83
+BCA,9.06,3,1,FinTech_Co_35,0,1,0,0,0,1,0,3,Operations / KYC Associate,4.69
+B.Com,8.89,6,0,FinTech_Co_24,1,1,0,0,0,0,0,2,Financial Analyst,6.76
+B.Com,8.19,3,4,FinTech_Co_33,1,0,1,0,1,0,0,3,Risk & Compliance Analyst,8.09
+B.Com,7.63,0,0,FinTech_Co_16,0,0,1,0,0,0,0,2,Operations / KYC Associate,3.54
+B.Com,9.71,0,3,FinTech_Co_08,1,1,0,1,0,0,0,1,Financial Analyst,10.51
+BCA,6.12,2,3,FinTech_Co_29,0,0,1,1,0,0,1,2,Software Developer,9.63
+BCA,8.62,0,4,FinTech_Co_23,1,0,0,0,1,1,0,2,AI/ML Analyst,12.43
+B.Com,6.32,0,3,FinTech_Co_45,0,1,1,0,0,0,0,3,Financial Analyst,5.72
+B.Com,6.95,6,1,FinTech_Co_31,1,1,0,0,0,0,0,3,Financial Analyst,5.83
+B.Com,6.83,2,0,FinTech_Co_40,0,0,0,0,0,1,1,3,Operations / KYC Associate,3.33
+BCA,9.57,2,1,FinTech_Co_49,0,0,0,0,0,0,1,3,Software Developer,6.54
+B.Com,9.66,3,3,FinTech_Co_14,1,1,1,0,0,0,0,2,Financial Analyst,9.46
+B.Com,6.29,3,5,FinTech_Co_30,0,0,0,0,0,0,1,2,Operations / KYC Associate,6.51
+BCA,5.59,0,0,FinTech_Co_39,0,0,0,0,1,0,1,3,Data Analyst,4.67
+BCA,8.6,6,1,FinTech_Co_27,1,0,1,1,0,0,1,2,Software Developer,8.41
+B.Com,7.3,0,4,FinTech_Co_47,0,1,0,0,0,1,0,3,Financial Analyst,6.22
+BCA,5.88,3,1,FinTech_Co_16,0,0,0,0,1,0,1,2,Software Developer,8.3
+BCA,8.44,6,5,FinTech_Co_06,0,0,0,1,1,0,1,1,Software Developer,15.46
+B.Com,7.84,3,3,FinTech_Co_33,1,1,1,0,0,1,0,3,Financial Analyst,8.1
+BCA,9.72,3,0,FinTech_Co_44,0,0,0,0,0,0,1,3,Software Developer,6.96
+B.Com,6.48,0,4,FinTech_Co_18,1,1,1,0,0,0,0,2,Financial Analyst,9.14
+BCA,7.24,2,0,FinTech_Co_16,0,0,0,1,0,1,0,2,Operations / KYC Associate,3.96
+B.Com,7.83,3,4,FinTech_Co_12,1,1,0,0,0,0,0,2,Financial Analyst,8.5
+B.Com,8.9,2,0,FinTech_Co_20,1,0,1,0,1,0,0,2,Risk & Compliance Analyst,5.51
+B.Com,7.86,6,3,FinTech_Co_45,0,1,0,0,0,1,0,3,Financial Analyst,7.43
+BCA,8.14,2,4,FinTech_Co_40,0,0,1,0,0,0,0,3,Software Developer,9.96
+B.Com,6.47,0,2,FinTech_Co_29,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.16
+BCA,9.14,0,0,FinTech_Co_30,0,0,0,1,0,1,0,2,Operations / KYC Associate,4.57
+B.Com,7.34,2,0,FinTech_Co_26,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.6
+B.Com,6.11,3,1,FinTech_Co_22,0,1,1,0,0,0,0,2,Financial Analyst,5.75
+BCA,8.36,3,4,FinTech_Co_33,0,0,1,0,0,1,0,3,Operations / KYC Associate,6.12
+B.Com,6.43,3,5,FinTech_Co_39,0,0,1,0,1,1,0,3,Operations / KYC Associate,6.13
+B.Com,5.92,6,2,FinTech_Co_47,0,0,1,0,0,0,0,3,AI/ML Analyst,7.34
+BCA,9.21,6,3,FinTech_Co_29,0,0,0,1,1,0,1,2,Software Developer,11.54
+B.Com,7.48,6,1,FinTech_Co_22,0,0,1,1,0,0,0,2,Data Analyst,8.53
+B.Com,8.72,0,2,FinTech_Co_45,1,1,1,0,0,0,0,3,Financial Analyst,7.1
+B.Com,6.75,3,4,FinTech_Co_13,1,0,0,0,1,1,0,2,AI/ML Analyst,14.05
+B.Com,8.88,0,2,FinTech_Co_09,0,0,0,0,1,0,0,1,Operations / KYC Associate,6.21
+BCA,5.98,0,0,FinTech_Co_24,0,0,0,0,0,1,0,2,Operations / KYC Associate,3.52
+BCA,7.03,3,0,FinTech_Co_15,0,0,1,1,0,1,0,2,Data Analyst,7.01
+B.Com,9.71,2,1,FinTech_Co_36,1,0,0,0,1,0,1,3,Risk & Compliance Analyst,5.28
+BCA,8.91,0,4,FinTech_Co_13,0,1,1,0,0,1,0,2,Operations / KYC Associate,8.25
+B.Com,7.64,0,4,FinTech_Co_27,0,1,0,0,0,0,1,2,Software Developer,10.5
+BCA,6.96,0,2,FinTech_Co_44,0,0,0,1,1,1,1,3,AI/ML Analyst,7.6
+B.Com,9.25,12,1,FinTech_Co_37,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.77
+B.Com,7.84,0,4,FinTech_Co_07,0,1,1,0,1,0,0,1,Financial Analyst,12.62
+B.Com,8.76,0,5,FinTech_Co_08,0,1,0,0,0,0,0,1,Financial Analyst,13.04
+B.Com,8.74,2,5,FinTech_Co_37,1,0,0,1,0,1,0,3,Risk & Compliance Analyst,8.82
+B.Com,5.58,2,0,FinTech_Co_41,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.28
+B.Com,6.04,12,2,FinTech_Co_14,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.39
+BCA,8.34,0,3,FinTech_Co_12,1,0,0,0,0,1,1,2,Software Developer,9.61
+B.Com,6.19,2,0,FinTech_Co_36,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.71
+BCA,6.6,3,1,FinTech_Co_40,0,1,0,1,1,1,1,3,AI/ML Analyst,8.08
+B.Com,9.57,12,4,FinTech_Co_17,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,9.35
+BCA,7.91,3,0,FinTech_Co_40,0,0,0,0,0,0,0,3,Financial Analyst,4.45
+BCA,8.73,6,3,FinTech_Co_29,0,0,0,0,1,0,0,2,Software Developer,9.21
+BCA,7.9,0,3,FinTech_Co_27,0,0,0,0,1,1,0,2,AI/ML Analyst,10.91
+B.Com,7.88,2,5,FinTech_Co_01,0,0,0,0,1,0,0,1,Operations / KYC Associate,8.79
+B.Com,5.9,2,1,FinTech_Co_34,1,1,1,0,0,0,0,3,Financial Analyst,4.52
+BCA,6.98,6,0,FinTech_Co_04,0,1,0,1,0,0,0,1,Operations / KYC Associate,5.47
+B.Com,6.71,0,2,FinTech_Co_24,0,0,0,0,0,0,0,2,Data Analyst,6.24
+BCA,7.18,0,0,FinTech_Co_21,0,0,0,1,1,0,0,2,Software Developer,5.99
+B.Com,8.93,2,5,FinTech_Co_33,1,0,0,1,0,0,0,3,AI/ML Analyst,11.41
+BCA,7.1,0,3,FinTech_Co_07,0,0,0,1,0,1,0,1,Financial Analyst,11.43
+BCA,7.44,0,1,FinTech_Co_01,0,0,0,1,0,1,1,1,Software Developer,8.34
+B.Com,7.21,12,1,FinTech_Co_41,1,0,1,0,0,1,0,3,Risk & Compliance Analyst,5.81
+BCA,5.9,2,2,FinTech_Co_03,0,0,0,1,1,1,0,1,AI/ML Analyst,11.32
+B.Com,7.4,3,1,FinTech_Co_44,0,1,1,0,0,0,0,3,Financial Analyst,5.28
+BCA,6.34,3,5,FinTech_Co_15,1,0,0,0,1,0,0,2,Software Developer,12.23
+BCA,6.3,2,5,FinTech_Co_31,0,0,0,0,0,0,1,3,Software Developer,9.37
+B.Com,5.9,0,5,FinTech_Co_16,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.79
+B.Com,7.03,0,1,FinTech_Co_10,1,0,0,0,1,0,0,1,Risk & Compliance Analyst,6.21
+B.Com,8.76,2,1,FinTech_Co_29,1,0,0,1,1,0,0,2,Risk & Compliance Analyst,7.26
+BCA,6.69,3,5,FinTech_Co_06,1,1,0,1,1,0,1,1,Software Developer,17.49
+B.Com,6.84,2,1,FinTech_Co_29,0,1,0,0,0,0,0,2,Financial Analyst,5.83
+BCA,8.26,0,1,FinTech_Co_17,1,1,0,0,0,1,1,2,Software Developer,9.11
+BCA,6.34,2,3,FinTech_Co_22,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.72
+B.Com,9.36,12,0,FinTech_Co_24,0,1,1,0,0,1,0,2,Financial Analyst,7.01
+B.Com,7.74,6,4,FinTech_Co_17,1,1,0,1,0,0,0,2,Financial Analyst,10.32
+BCA,7.42,6,1,FinTech_Co_21,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.42
+BCA,7.9,6,4,FinTech_Co_50,0,0,0,1,1,1,0,3,AI/ML Analyst,11.63
+B.Com,6.21,2,4,FinTech_Co_11,0,0,1,0,1,0,0,2,Operations / KYC Associate,6.17
+B.Com,8.14,6,3,FinTech_Co_07,0,0,0,0,0,0,1,1,Operations / KYC Associate,7.12
+B.Com,7.06,0,1,FinTech_Co_42,0,1,1,0,0,0,0,3,Financial Analyst,5.82
+B.Com,9.36,3,5,FinTech_Co_39,1,1,1,0,0,0,0,3,Financial Analyst,9.84
+B.Com,6.23,3,4,FinTech_Co_05,1,0,1,0,1,1,0,1,Risk & Compliance Analyst,10.69
+BCA,7.68,0,1,FinTech_Co_44,0,0,0,0,1,1,0,3,AI/ML Analyst,6.62
+BCA,8.07,6,2,FinTech_Co_48,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.08
+BCA,5.64,12,5,FinTech_Co_21,0,0,0,0,0,0,0,2,Operations / KYC Associate,6.31
+BCA,7.06,0,2,FinTech_Co_18,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.86
+B.Com,8.65,6,2,FinTech_Co_35,0,0,0,0,0,0,0,3,Risk & Compliance Analyst,6.19
+B.Com,9.03,0,4,FinTech_Co_20,1,1,0,0,0,0,0,2,Financial Analyst,10.48
+B.Com,6.85,3,2,FinTech_Co_15,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.79
+BCA,8.93,2,3,FinTech_Co_05,0,0,0,1,1,0,1,1,Software Developer,13.12
+BCA,9.66,2,3,FinTech_Co_13,0,0,0,1,0,0,1,2,Operations / KYC Associate,6.78
+B.Com,9.18,12,4,FinTech_Co_12,0,0,0,0,1,0,0,2,Operations / KYC Associate,8.7
+B.Com,6.01,6,1,FinTech_Co_21,1,0,1,0,0,0,1,2,Software Developer,8.42
+BCA,8.68,6,0,FinTech_Co_37,0,0,0,1,0,0,1,3,Software Developer,5.75
+BCA,6.87,0,1,FinTech_Co_06,0,0,0,1,1,0,1,1,Software Developer,10.16
+B.Com,9.75,12,1,FinTech_Co_07,0,0,1,0,0,0,1,1,Financial Analyst,10.6
+B.Com,7.59,0,1,FinTech_Co_26,0,1,1,0,0,0,0,2,Risk & Compliance Analyst,5.39
+BCA,6.03,6,1,FinTech_Co_42,1,0,0,1,0,0,0,3,Operations / KYC Associate,3.74
+B.Com,8.62,2,5,FinTech_Co_48,1,0,1,1,0,0,0,3,Data Analyst,9.54
+B.Com,6.89,0,0,FinTech_Co_08,1,1,1,0,0,0,0,1,Financial Analyst,5.83
+B.Com,9.79,3,5,FinTech_Co_09,0,0,1,0,1,0,0,1,Operations / KYC Associate,11.1
+BCA,9.71,0,2,FinTech_Co_27,0,0,1,1,1,1,1,2,AI/ML Analyst,12.6
+BCA,8.32,0,1,FinTech_Co_04,0,0,0,0,0,1,0,1,Operations / KYC Associate,5.64
+BCA,6.06,2,3,FinTech_Co_21,0,0,1,0,1,1,0,2,Financial Analyst,9.82
+BCA,8.45,0,4,FinTech_Co_31,0,0,0,1,1,0,1,3,Data Analyst,9.35
+BCA,5.9,0,4,FinTech_Co_21,0,0,0,1,1,1,0,2,AI/ML Analyst,12.28
+BCA,5.63,0,5,FinTech_Co_40,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.14
+BCA,9.04,2,5,FinTech_Co_25,0,0,0,0,1,1,1,2,AI/ML Analyst,15.36
+B.Com,6.4,0,3,FinTech_Co_39,1,1,1,0,0,1,0,3,Financial Analyst,7.46
+B.Com,7.13,3,1,FinTech_Co_15,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,5.7
+B.Com,9.69,0,0,FinTech_Co_35,1,1,1,0,0,0,0,3,Risk & Compliance Analyst,5.39
+B.Com,6.95,12,2,FinTech_Co_49,0,1,1,0,0,0,0,3,Financial Analyst,6.1
+B.Com,6.77,6,4,FinTech_Co_43,0,1,0,1,0,0,0,3,Financial Analyst,6.59
+B.Com,9.45,0,2,FinTech_Co_41,1,1,0,0,0,0,0,3,Financial Analyst,6.46
+B.Com,5.98,6,0,FinTech_Co_37,1,0,0,1,0,0,0,3,Risk & Compliance Analyst,4.18
+BCA,8.77,6,5,FinTech_Co_42,0,0,1,0,1,0,0,3,Software Developer,10.74
+BCA,9.75,12,4,FinTech_Co_47,0,0,0,1,0,0,1,3,Software Developer,11.1
+B.Com,9.38,3,2,FinTech_Co_28,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.8
+B.Com,8.3,0,5,FinTech_Co_14,0,1,0,1,0,0,0,2,Financial Analyst,11.14
+BCA,6.85,3,0,FinTech_Co_04,0,0,0,1,0,0,0,1,Operations / KYC Associate,4.23
+B.Com,6.59,3,2,FinTech_Co_20,0,1,1,0,0,0,0,2,Financial Analyst,7.15
+B.Com,9.02,3,1,FinTech_Co_34,1,0,0,0,0,0,0,3,AI/ML Analyst,7.32
+BCA,9.28,2,5,FinTech_Co_12,0,1,0,0,1,1,1,2,AI/ML Analyst,14.62
+B.Com,7.76,6,0,FinTech_Co_33,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.32
+BCA,6.55,12,2,FinTech_Co_24,0,0,0,1,0,1,1,2,Software Developer,10.6
+B.Com,5.99,0,1,FinTech_Co_20,0,0,0,0,0,0,0,2,Operations / KYC Associate,2.88
+BCA,5.87,0,1,FinTech_Co_05,0,0,0,1,1,1,1,1,AI/ML Analyst,11.15
+BCA,8.59,0,0,FinTech_Co_38,0,0,0,1,0,0,0,3,Risk & Compliance Analyst,4.65
+BCA,7.31,6,3,FinTech_Co_30,0,0,0,0,0,1,0,2,Operations / KYC Associate,6.79
+B.Com,9.39,3,4,FinTech_Co_24,1,1,1,0,0,0,0,2,Financial Analyst,10.62
+BCA,8.68,3,0,FinTech_Co_43,0,0,0,0,1,1,1,3,AI/ML Analyst,6.95
+B.Com,6.32,2,1,FinTech_Co_40,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.62
+B.Com,8.14,3,1,FinTech_Co_07,0,0,0,0,0,0,0,1,Operations / KYC Associate,5.86
+B.Com,7.37,2,0,FinTech_Co_36,1,1,1,1,0,0,0,3,Data Analyst,5.39
+B.Com,7.98,2,3,FinTech_Co_38,1,0,1,0,1,0,0,3,Risk & Compliance Analyst,6.56
+BCA,8.67,6,4,FinTech_Co_16,0,1,0,0,0,0,0,2,Operations / KYC Associate,6.17
+BCA,8.97,12,2,FinTech_Co_15,0,1,0,0,1,1,0,2,AI/ML Analyst,12.84
+B.Com,9.13,12,0,FinTech_Co_46,0,1,0,0,0,0,0,3,Financial Analyst,6.04
+B.Com,6.59,12,4,FinTech_Co_23,1,1,1,0,0,0,0,2,Financial Analyst,10.82
+BCA,5.63,2,4,FinTech_Co_12,0,1,0,0,0,0,1,2,Software Developer,8.63
+B.Com,8.68,2,5,FinTech_Co_29,1,1,1,0,0,0,1,2,Financial Analyst,12.99
+BCA,5.96,3,1,FinTech_Co_44,1,0,0,0,0,0,0,3,Operations / KYC Associate,2.69
+B.Com,6.85,12,2,FinTech_Co_48,0,0,1,1,0,0,0,3,Data Analyst,6.97
+B.Com,5.52,0,0,FinTech_Co_15,1,0,0,0,0,1,0,2,Risk & Compliance Analyst,4.56
+BCA,8.43,2,1,FinTech_Co_29,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.92
+B.Com,6.22,0,5,FinTech_Co_45,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.51
+BCA,8.32,3,5,FinTech_Co_43,1,1,0,1,0,1,0,3,Operations / KYC Associate,7.63
+B.Com,9.76,2,1,FinTech_Co_49,1,1,0,1,0,1,0,3,Financial Analyst,5.75
+B.Com,5.81,2,3,FinTech_Co_21,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.32
+B.Com,5.83,0,4,FinTech_Co_15,0,1,0,0,0,0,1,2,Financial Analyst,8.18
+BCA,6.96,2,0,FinTech_Co_14,0,0,0,1,0,0,0,2,Operations / KYC Associate,3.46
+B.Com,9.23,6,0,FinTech_Co_42,1,0,1,0,1,0,0,3,Risk & Compliance Analyst,4.71
+B.Com,6.43,0,0,FinTech_Co_44,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.15
+B.Com,7.05,3,1,FinTech_Co_16,1,0,0,1,0,0,0,2,Risk & Compliance Analyst,6.45
+B.Com,5.79,3,3,FinTech_Co_15,1,0,0,0,1,0,0,2,Risk & Compliance Analyst,7.06
+BCA,8.78,6,2,FinTech_Co_42,0,1,0,1,0,1,0,3,Operations / KYC Associate,5.15
+BCA,7.26,0,5,FinTech_Co_04,0,0,1,1,0,0,1,1,Software Developer,12.33
+B.Com,8.76,12,1,FinTech_Co_27,0,1,0,0,0,0,0,2,Financial Analyst,7.87
+BCA,9.39,3,2,FinTech_Co_23,0,0,0,1,0,0,0,2,Operations / KYC Associate,6.09
+B.Com,6.5,12,5,FinTech_Co_29,0,0,1,0,0,0,0,2,Operations / KYC Associate,7.0
+B.Com,8.97,12,5,FinTech_Co_41,0,1,0,0,0,0,0,3,Financial Analyst,10.53
+B.Com,5.75,0,3,FinTech_Co_09,1,0,1,0,0,0,0,1,Risk & Compliance Analyst,8.43
+BCA,9.37,0,4,FinTech_Co_43,0,1,0,0,1,1,0,3,AI/ML Analyst,11.82
+BCA,8.3,0,0,FinTech_Co_43,0,0,0,1,0,1,0,3,Operations / KYC Associate,3.66
+BCA,9.26,2,2,FinTech_Co_07,0,0,0,1,1,0,1,1,Software Developer,12.4
+BCA,5.5,0,1,FinTech_Co_42,0,0,1,1,0,0,1,3,Software Developer,6.24
+BCA,6.23,0,2,FinTech_Co_04,0,1,0,0,0,1,0,1,Operations / KYC Associate,5.25
+BCA,7.18,2,4,FinTech_Co_05,0,0,1,1,1,1,1,1,AI/ML Analyst,17.93
+BCA,7.13,0,0,FinTech_Co_05,1,0,0,0,1,1,1,1,AI/ML Analyst,9.69
+BCA,6.47,0,2,FinTech_Co_11,0,1,1,1,1,0,0,2,Software Developer,9.95
+BCA,7.14,2,4,FinTech_Co_41,1,0,0,1,1,1,1,3,AI/ML Analyst,12.03
+B.Com,6.05,0,1,FinTech_Co_28,0,0,1,1,1,0,0,2,Data Analyst,6.48
+BCA,7.27,2,3,FinTech_Co_16,0,1,0,1,0,0,0,2,Operations / KYC Associate,5.9
+BCA,8.95,2,5,FinTech_Co_41,0,0,0,1,0,1,1,3,Software Developer,10.61
+BCA,7.56,2,1,FinTech_Co_30,1,0,0,1,0,1,1,2,Software Developer,9.66
+BCA,5.58,6,0,FinTech_Co_04,1,0,0,0,0,0,1,1,Software Developer,9.0
+BCA,7.31,2,5,FinTech_Co_02,0,0,0,1,0,1,0,1,Operations / KYC Associate,9.57
+BCA,5.62,2,1,FinTech_Co_46,0,1,0,0,1,0,1,3,Software Developer,6.82
+BCA,9.65,2,1,FinTech_Co_03,0,0,0,0,0,0,1,1,Software Developer,10.45
+BCA,6.05,6,1,FinTech_Co_50,0,0,0,0,0,1,1,3,Software Developer,6.49
+BCA,8.54,6,1,FinTech_Co_21,0,0,0,0,1,1,1,2,AI/ML Analyst,11.14
+BCA,9.68,6,5,FinTech_Co_06,0,1,0,1,0,0,0,1,Operations / KYC Associate,11.51
+BCA,9.05,3,0,FinTech_Co_43,0,0,0,1,0,0,1,3,Software Developer,6.31
+B.Com,8.51,0,4,FinTech_Co_18,0,0,1,0,0,1,1,2,Operations / KYC Associate,8.24
+B.Com,9.11,0,2,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.44
+BCA,9.72,0,3,FinTech_Co_05,0,0,0,0,0,0,1,1,Software Developer,12.03
+BCA,8.17,12,2,FinTech_Co_09,1,0,1,1,1,1,1,1,AI/ML Analyst,13.01
+B.Com,7.9,3,2,FinTech_Co_20,0,0,0,0,1,0,0,2,Operations / KYC Associate,5.12
+BCA,8.2,3,3,FinTech_Co_28,1,0,0,0,0,0,1,2,Software Developer,8.58
+B.Com,7.79,2,5,FinTech_Co_26,0,1,1,0,1,0,0,2,Financial Analyst,10.31
+B.Com,8.23,6,0,FinTech_Co_18,0,0,0,0,0,0,1,2,Operations / KYC Associate,4.12
+B.Com,7.43,0,3,FinTech_Co_19,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.09
+B.Com,6.44,0,0,FinTech_Co_03,0,0,0,1,0,1,0,1,Operations / KYC Associate,4.9
+B.Com,6.02,2,5,FinTech_Co_09,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,10.45
+BCA,5.79,3,2,FinTech_Co_36,0,0,0,0,1,0,1,3,Software Developer,6.85
+B.Com,6.63,2,0,FinTech_Co_31,0,1,1,0,0,0,0,3,Financial Analyst,4.79
+BCA,5.7,6,5,FinTech_Co_49,0,0,0,0,0,1,0,3,Operations / KYC Associate,5.25
+BCA,7.94,0,5,FinTech_Co_17,0,0,0,0,1,0,1,2,Software Developer,9.97
+B.Com,6.72,3,4,FinTech_Co_23,0,1,1,1,0,0,0,2,Data Analyst,10.31
+B.Com,9.05,2,3,FinTech_Co_34,1,1,0,0,0,0,0,3,Financial Analyst,6.41
+BCA,5.82,0,4,FinTech_Co_41,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.26
+B.Com,6.47,6,2,FinTech_Co_41,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.21
+B.Com,8.64,6,3,FinTech_Co_05,0,1,0,0,0,0,0,1,Financial Analyst,10.61
+BCA,8.07,3,2,FinTech_Co_15,0,0,0,0,0,1,1,2,Software Developer,9.54
+BCA,5.78,6,4,FinTech_Co_47,0,0,0,1,0,1,1,3,Software Developer,8.09
+B.Com,9.27,3,5,FinTech_Co_03,0,0,0,1,0,0,0,1,Operations / KYC Associate,10.88
+BCA,9.27,0,2,FinTech_Co_19,0,0,0,1,0,0,1,2,Software Developer,9.9
+B.Com,6.92,3,3,FinTech_Co_28,1,0,1,0,0,0,1,2,Risk & Compliance Analyst,8.0
+B.Com,6.96,2,3,FinTech_Co_03,1,0,0,0,0,0,1,1,Risk & Compliance Analyst,9.38
+B.Com,9.75,0,2,FinTech_Co_38,0,1,0,0,1,0,0,3,Financial Analyst,6.65
+BCA,8.19,0,3,FinTech_Co_04,0,0,0,0,0,1,0,1,Risk & Compliance Analyst,9.05
+BCA,7.78,3,5,FinTech_Co_24,0,0,0,0,0,0,1,2,Software Developer,12.07
+BCA,9.1,3,5,FinTech_Co_31,0,0,0,0,0,0,0,3,Operations / KYC Associate,6.16
+BCA,6.73,0,3,FinTech_Co_45,0,1,0,0,1,0,1,3,Software Developer,7.54
+BCA,7.35,3,2,FinTech_Co_45,1,0,0,0,1,0,1,3,Software Developer,6.78
+B.Com,6.65,12,4,FinTech_Co_11,0,1,0,0,0,0,0,2,Financial Analyst,8.89
+B.Com,8.89,0,3,FinTech_Co_37,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.48
+B.Com,7.97,0,3,FinTech_Co_01,1,1,0,0,0,0,0,1,Financial Analyst,9.71
+B.Com,8.33,6,3,FinTech_Co_09,1,1,1,0,0,1,1,1,Financial Analyst,13.71
+BCA,6.58,0,3,FinTech_Co_17,0,0,0,1,1,1,1,2,AI/ML Analyst,10.58
+B.Com,6.45,3,2,FinTech_Co_01,1,0,1,0,0,0,0,1,Risk & Compliance Analyst,7.61
+BCA,7.6,0,4,FinTech_Co_03,1,0,0,0,0,1,1,1,Software Developer,15.35
+B.Com,8.67,2,4,FinTech_Co_47,0,0,0,0,0,0,1,3,Operations / KYC Associate,6.05
+BCA,7.76,3,0,FinTech_Co_26,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.12
+BCA,5.64,3,3,FinTech_Co_31,0,0,0,1,0,0,1,3,Software Developer,6.96
+B.Com,9.23,6,3,FinTech_Co_26,0,0,0,0,0,1,0,2,Operations / KYC Associate,7.19
+B.Com,5.78,6,0,FinTech_Co_23,1,0,0,0,0,0,0,2,Financial Analyst,4.7
+B.Com,9.61,6,4,FinTech_Co_30,1,1,0,0,0,0,1,2,Financial Analyst,11.19
+B.Com,5.61,3,1,FinTech_Co_10,1,1,0,0,1,1,0,1,Financial Analyst,7.99
+BCA,8.49,0,5,FinTech_Co_08,0,0,0,0,0,1,0,1,Operations / KYC Associate,8.67
+B.Com,5.85,2,1,FinTech_Co_44,0,1,0,1,0,0,0,3,Financial Analyst,4.7
+B.Com,9.42,0,4,FinTech_Co_25,0,0,0,0,1,0,0,2,Operations / KYC Associate,6.89
+BCA,7.5,6,3,FinTech_Co_22,0,0,0,0,1,0,1,2,Software Developer,9.36
+B.Com,6.09,2,1,FinTech_Co_15,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.77
+B.Com,6.97,3,2,FinTech_Co_41,1,1,1,0,0,0,0,3,Financial Analyst,6.16
+B.Com,6.21,0,2,FinTech_Co_10,0,0,1,0,0,1,0,1,Operations / KYC Associate,5.72
+B.Com,6.23,6,0,FinTech_Co_20,0,0,0,0,0,0,0,2,Software Developer,6.16
+B.Com,9.58,6,4,FinTech_Co_41,1,1,0,1,0,0,0,3,Financial Analyst,9.39
+BCA,7.41,2,4,FinTech_Co_47,0,1,0,0,1,1,0,3,AI/ML Analyst,10.9
+B.Com,8.89,6,1,FinTech_Co_23,1,1,0,0,0,0,0,2,Software Developer,8.49
+B.Com,8.25,0,3,FinTech_Co_01,1,0,0,1,0,0,0,1,Risk & Compliance Analyst,10.64
+B.Com,8.41,2,4,FinTech_Co_02,0,1,1,0,0,0,0,1,Financial Analyst,12.83
+B.Com,6.07,6,1,FinTech_Co_19,1,1,0,0,0,0,0,2,Financial Analyst,6.26
+B.Com,6.51,2,1,FinTech_Co_14,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.48
+BCA,8.88,12,5,FinTech_Co_08,0,0,0,1,0,0,1,1,Software Developer,17.34
+B.Com,9.67,0,5,FinTech_Co_38,1,1,1,0,0,0,0,3,Financial Analyst,10.38
+BCA,6.63,0,4,FinTech_Co_12,0,0,0,1,1,1,0,2,AI/ML Analyst,14.09
+BCA,6.67,12,1,FinTech_Co_26,0,0,0,1,0,0,0,2,Software Developer,6.89
+B.Com,7.53,0,0,FinTech_Co_27,0,0,0,0,0,1,0,2,Operations / KYC Associate,4.04
+B.Com,9.73,12,0,FinTech_Co_29,0,1,0,0,0,0,0,2,Financial Analyst,7.62
+B.Com,6.66,12,5,FinTech_Co_15,0,0,1,0,0,0,0,2,Operations / KYC Associate,6.46
+B.Com,7.25,0,4,FinTech_Co_46,0,1,1,0,0,1,0,3,Financial Analyst,7.66
+BCA,9.33,2,3,FinTech_Co_01,0,0,0,1,0,0,0,1,Operations / KYC Associate,7.31
+B.Com,5.51,0,0,FinTech_Co_43,1,0,0,0,1,1,0,3,Risk & Compliance Analyst,4.08
+B.Com,5.67,2,0,FinTech_Co_28,1,1,0,0,0,0,0,2,Financial Analyst,5.06
+B.Com,8.1,0,5,FinTech_Co_03,1,0,1,0,1,0,0,1,Risk & Compliance Analyst,12.44
+B.Com,9.4,0,5,FinTech_Co_18,0,0,0,0,0,1,0,2,Operations / KYC Associate,7.76
+B.Com,6.53,2,4,FinTech_Co_34,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,6.79
+B.Com,7.52,2,5,FinTech_Co_32,1,1,0,0,0,0,1,3,Financial Analyst,9.18
+BCA,7.44,12,2,FinTech_Co_29,0,0,0,1,0,0,1,2,Software Developer,9.63
+BCA,7.53,6,1,FinTech_Co_25,0,0,1,1,1,0,0,2,Software Developer,8.59
+B.Com,8.18,3,0,FinTech_Co_26,0,1,0,0,0,0,0,2,Financial Analyst,6.17
+B.Com,7.52,2,2,FinTech_Co_39,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.96
+B.Com,7.42,6,3,FinTech_Co_08,1,1,0,0,0,1,0,1,Financial Analyst,12.6
+BCA,7.54,2,2,FinTech_Co_19,0,0,0,1,0,0,1,2,Software Developer,7.94
+B.Com,8.04,3,4,FinTech_Co_47,1,1,0,0,1,0,0,3,Financial Analyst,7.22
+BCA,7.81,12,3,FinTech_Co_42,0,0,0,0,0,0,1,3,Software Developer,7.23
+B.Com,9.17,2,3,FinTech_Co_22,1,0,0,0,0,1,0,2,Risk & Compliance Analyst,7.03
+B.Com,5.71,3,5,FinTech_Co_29,0,1,0,1,0,0,0,2,Financial Analyst,9.8
+B.Com,9.08,6,2,FinTech_Co_33,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.75
+B.Com,9.13,12,4,FinTech_Co_38,1,1,0,0,0,0,1,3,Software Developer,12.03
+BCA,6.73,3,0,FinTech_Co_45,0,1,0,1,0,0,1,3,Software Developer,5.32
+BCA,7.49,0,5,FinTech_Co_46,0,0,1,0,1,0,0,3,Software Developer,10.54
+B.Com,7.39,2,2,FinTech_Co_35,0,0,1,0,0,1,0,3,Operations / KYC Associate,4.35
+B.Com,6.44,0,0,FinTech_Co_43,0,1,0,0,0,0,0,3,Financial Analyst,4.2
+BCA,7.21,6,2,FinTech_Co_03,0,0,1,0,1,0,0,1,Software Developer,11.51
+BCA,5.69,0,5,FinTech_Co_19,0,0,0,1,0,1,0,2,Data Analyst,9.36
+BCA,6.69,6,0,FinTech_Co_10,0,0,1,0,1,0,1,1,Software Developer,10.74
+BCA,9.01,0,5,FinTech_Co_27,0,0,0,0,0,1,0,2,Operations / KYC Associate,8.59
+B.Com,6.72,0,2,FinTech_Co_15,1,1,1,0,0,0,1,2,Financial Analyst,7.4
+BCA,9.02,2,3,FinTech_Co_11,0,0,1,1,0,1,1,2,Software Developer,10.59
+B.Com,7.79,3,1,FinTech_Co_47,1,1,1,0,0,0,0,3,Operations / KYC Associate,4.33
+BCA,9.28,0,3,FinTech_Co_26,0,0,0,1,1,0,0,2,Software Developer,10.82
+BCA,7.97,2,5,FinTech_Co_24,1,1,0,1,1,1,1,2,AI/ML Analyst,18.39
+BCA,5.63,2,5,FinTech_Co_13,0,0,0,0,0,1,1,2,AI/ML Analyst,11.81
+BCA,8.4,0,5,FinTech_Co_32,0,0,0,1,1,0,1,3,Software Developer,11.18
+BCA,5.69,0,0,FinTech_Co_37,0,0,1,0,0,0,0,3,Operations / KYC Associate,2.24
+B.Com,7.44,6,4,FinTech_Co_04,1,0,1,0,0,0,0,1,Risk & Compliance Analyst,11.11
+B.Com,9.5,2,5,FinTech_Co_13,1,1,1,0,0,0,1,2,Financial Analyst,12.83
+BCA,6.21,0,3,FinTech_Co_09,0,0,0,0,1,1,1,1,Risk & Compliance Analyst,10.13
+BCA,7.18,6,1,FinTech_Co_49,0,0,0,1,1,0,0,3,Software Developer,5.71
+B.Com,8.64,12,5,FinTech_Co_34,0,1,1,0,0,1,1,3,Financial Analyst,12.1
+BCA,9.29,3,5,FinTech_Co_37,1,0,0,0,1,1,1,3,AI/ML Analyst,11.85
+BCA,8.39,2,5,FinTech_Co_48,0,0,0,1,1,0,1,3,Software Developer,9.9
+B.Com,6.61,6,0,FinTech_Co_07,0,1,0,1,0,0,0,1,Financial Analyst,6.15
+BCA,8.4,12,5,FinTech_Co_01,0,1,0,0,1,0,0,1,Software Developer,17.45
+BCA,6.78,6,3,FinTech_Co_12,0,0,0,1,0,1,1,2,Software Developer,9.27
+B.Com,8.59,2,2,FinTech_Co_21,0,1,0,0,0,0,1,2,Financial Analyst,7.09
+B.Com,9.6,3,4,FinTech_Co_11,0,0,0,0,0,0,0,2,Operations / KYC Associate,7.14
+B.Com,8.6,3,5,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,6.1
+BCA,9.21,0,0,FinTech_Co_44,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.68
+B.Com,5.51,2,3,FinTech_Co_44,1,1,0,0,0,0,0,3,Financial Analyst,5.84
+B.Com,8.59,6,5,FinTech_Co_14,0,0,0,0,0,0,0,2,Operations / KYC Associate,8.57
+B.Com,9.07,3,0,FinTech_Co_34,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.8
+B.Com,5.67,2,2,FinTech_Co_34,0,0,0,1,0,0,0,3,Operations / KYC Associate,3.53
+B.Com,9.25,3,1,FinTech_Co_25,1,1,1,0,1,0,0,2,Financial Analyst,8.27
+B.Com,6.6,0,5,FinTech_Co_04,1,0,0,0,0,0,1,1,Risk & Compliance Analyst,9.68
+BCA,8.36,2,3,FinTech_Co_26,0,0,0,1,1,1,0,2,AI/ML Analyst,12.87
+BCA,8.94,6,0,FinTech_Co_16,1,0,0,0,0,1,0,2,Operations / KYC Associate,4.77
+B.Com,8.35,0,0,FinTech_Co_10,1,1,0,0,0,0,0,1,Financial Analyst,7.47
+B.Com,5.9,0,5,FinTech_Co_45,1,1,0,0,1,0,1,3,Financial Analyst,8.64
+B.Com,8.06,12,0,FinTech_Co_02,0,0,1,0,0,1,0,1,Operations / KYC Associate,5.21
+BCA,7.86,0,1,FinTech_Co_35,1,0,0,0,0,0,0,3,Data Analyst,4.92
+BCA,9.37,0,0,FinTech_Co_19,0,0,0,0,1,1,0,2,AI/ML Analyst,9.36
+BCA,7.24,12,4,FinTech_Co_06,0,0,0,0,0,1,1,1,Software Developer,13.65
+BCA,6.88,3,4,FinTech_Co_19,0,0,0,0,1,1,1,2,AI/ML Analyst,12.35
+BCA,8.72,3,0,FinTech_Co_08,0,0,1,0,1,0,0,1,Software Developer,9.37
+BCA,7.27,6,5,FinTech_Co_14,0,1,0,1,0,0,1,2,Software Developer,12.77
+BCA,8.28,0,4,FinTech_Co_10,0,0,0,1,0,0,0,1,Operations / KYC Associate,8.23
+BCA,8.28,3,3,FinTech_Co_03,0,0,0,1,1,1,0,1,AI/ML Analyst,15.11
+BCA,9.32,2,4,FinTech_Co_38,0,0,0,1,1,1,0,3,AI/ML Analyst,11.96
+B.Com,8.07,6,0,FinTech_Co_29,0,1,0,1,0,0,0,2,Financial Analyst,6.0
+B.Com,7.66,2,5,FinTech_Co_15,0,0,1,0,0,0,0,2,Operations / KYC Associate,7.15
+B.Com,6.1,3,2,FinTech_Co_23,0,1,1,0,0,0,0,2,Financial Analyst,7.41
+B.Com,6.0,2,5,FinTech_Co_23,1,0,0,1,0,0,0,2,Risk & Compliance Analyst,8.05
+BCA,6.16,2,5,FinTech_Co_18,0,0,0,1,1,0,0,2,Software Developer,12.29
+BCA,6.24,6,5,FinTech_Co_46,0,0,0,1,0,1,1,3,Software Developer,10.16
+B.Com,8.24,3,3,FinTech_Co_19,1,0,1,0,1,0,0,2,Risk & Compliance Analyst,8.97
+BCA,8.69,3,1,FinTech_Co_28,0,0,0,0,1,1,1,2,Data Analyst,8.27
+B.Com,7.78,2,0,FinTech_Co_26,1,0,0,0,0,0,0,2,AI/ML Analyst,7.87
+BCA,9.06,2,1,FinTech_Co_10,0,0,0,0,1,0,1,1,Software Developer,10.76
+B.Com,9.76,3,2,FinTech_Co_47,0,1,0,0,1,1,0,3,Financial Analyst,8.07
+BCA,9.03,6,1,FinTech_Co_04,0,0,0,1,1,1,0,1,AI/ML Analyst,12.96
+BCA,8.49,3,0,FinTech_Co_02,0,0,0,1,0,1,1,1,Software Developer,9.91
+B.Com,7.79,12,0,FinTech_Co_03,1,0,1,1,0,0,0,1,Data Analyst,8.88
+BCA,7.43,6,2,FinTech_Co_07,0,0,1,1,1,1,0,1,AI/ML Analyst,15.54
+B.Com,5.86,3,0,FinTech_Co_16,1,1,0,0,0,0,0,2,Financial Analyst,5.61
+B.Com,7.22,3,2,FinTech_Co_31,0,1,0,0,0,0,0,3,AI/ML Analyst,7.98
+B.Com,9.41,12,2,FinTech_Co_10,0,1,1,0,0,0,0,1,Financial Analyst,10.97
+B.Com,8.97,3,0,FinTech_Co_19,0,1,1,0,0,0,0,2,Financial Analyst,7.04
+BCA,6.43,6,4,FinTech_Co_28,0,0,1,1,1,0,1,2,Software Developer,11.2
+BCA,7.51,3,2,FinTech_Co_17,0,0,0,1,1,1,1,2,AI/ML Analyst,9.5
+BCA,9.01,3,0,FinTech_Co_28,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.26
+B.Com,5.79,0,4,FinTech_Co_19,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.45
+BCA,7.17,2,2,FinTech_Co_37,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.4
+B.Com,9.16,12,4,FinTech_Co_23,0,1,1,0,0,0,0,2,Financial Analyst,11.08
+BCA,7.24,3,3,FinTech_Co_20,0,0,0,0,1,0,0,2,Data Analyst,8.58
+BCA,5.83,3,5,FinTech_Co_13,0,0,0,1,1,1,1,2,AI/ML Analyst,15.02
+BCA,7.83,12,3,FinTech_Co_13,0,0,0,0,1,0,0,2,Software Developer,10.12
+B.Com,9.21,3,4,FinTech_Co_43,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,7.7
+BCA,8.04,2,2,FinTech_Co_11,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.75
+BCA,6.47,6,0,FinTech_Co_48,0,0,1,0,0,1,1,3,Software Developer,6.34
+B.Com,7.15,3,1,FinTech_Co_15,1,1,0,0,0,0,0,2,Financial Analyst,6.91
+BCA,7.44,0,0,FinTech_Co_17,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.69
+B.Com,7.99,2,1,FinTech_Co_50,0,0,0,1,1,1,0,3,Operations / KYC Associate,4.31
+BCA,8.77,2,1,FinTech_Co_28,0,0,0,1,0,1,0,2,Risk & Compliance Analyst,7.56
+B.Com,5.93,2,2,FinTech_Co_19,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.34
+B.Com,9.33,2,4,FinTech_Co_04,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,11.3
+BCA,5.55,2,0,FinTech_Co_22,0,0,0,0,0,1,1,2,Software Developer,5.88
+B.Com,7.09,0,4,FinTech_Co_22,0,1,1,0,0,0,0,2,Financial Analyst,8.81
+B.Com,5.62,2,3,FinTech_Co_37,1,1,0,0,1,0,0,3,Financial Analyst,6.4
+B.Com,7.19,0,2,FinTech_Co_39,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.56
+B.Com,7.76,3,2,FinTech_Co_34,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.1
+B.Com,7.7,6,3,FinTech_Co_33,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.8
+B.Com,6.21,3,0,FinTech_Co_44,0,1,1,0,0,0,0,3,Financial Analyst,4.5
+BCA,8.28,2,5,FinTech_Co_42,1,0,0,0,0,1,1,3,Software Developer,9.47
+B.Com,5.69,0,3,FinTech_Co_40,1,0,0,1,0,0,0,3,Risk & Compliance Analyst,5.18
+B.Com,8.78,0,0,FinTech_Co_33,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,4.56
+BCA,9.57,2,1,FinTech_Co_12,0,0,0,0,0,0,1,2,Software Developer,8.36
+BCA,6.96,0,2,FinTech_Co_02,1,0,0,0,0,0,1,1,Software Developer,11.16
+BCA,7.72,2,0,FinTech_Co_28,0,1,0,0,0,0,1,2,Software Developer,8.26
+BCA,7.13,0,4,FinTech_Co_10,0,0,0,1,0,0,0,1,Operations / KYC Associate,7.49
+BCA,5.53,6,4,FinTech_Co_22,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.35
+BCA,7.16,2,2,FinTech_Co_17,0,0,0,1,1,0,1,2,Financial Analyst,7.45
+BCA,8.9,0,3,FinTech_Co_26,0,0,0,1,1,1,1,2,AI/ML Analyst,13.54
+B.Com,8.06,6,5,FinTech_Co_03,1,1,0,0,0,1,1,1,Financial Analyst,15.74
+B.Com,5.94,2,3,FinTech_Co_07,1,1,1,0,0,0,0,1,Financial Analyst,10.5
+BCA,9.14,0,0,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.35
+B.Com,7.78,3,3,FinTech_Co_08,0,0,1,0,0,0,0,1,Operations / KYC Associate,6.86
+B.Com,9.12,3,2,FinTech_Co_20,0,1,0,0,0,0,0,2,Financial Analyst,8.96
+B.Com,7.99,3,0,FinTech_Co_12,1,1,0,0,1,0,0,2,Financial Analyst,6.52
+BCA,7.91,0,1,FinTech_Co_35,1,0,1,1,0,0,0,3,AI/ML Analyst,7.15
+BCA,5.95,2,3,FinTech_Co_17,0,0,0,1,0,1,0,2,Operations / KYC Associate,5.76
+B.Com,6.22,0,3,FinTech_Co_28,1,0,1,0,0,1,0,2,Risk & Compliance Analyst,6.29
+BCA,9.68,0,5,FinTech_Co_41,1,0,0,1,1,1,1,3,AI/ML Analyst,10.21
+B.Com,6.48,6,0,FinTech_Co_10,1,0,0,1,0,0,0,1,Risk & Compliance Analyst,6.76
+B.Com,9.7,3,4,FinTech_Co_22,1,1,1,0,0,1,0,2,Financial Analyst,12.62
+B.Com,7.79,2,3,FinTech_Co_38,1,1,0,0,1,1,0,3,Financial Analyst,7.94
+B.Com,6.08,3,2,FinTech_Co_33,1,0,0,0,0,1,0,3,Risk & Compliance Analyst,4.48
+BCA,5.93,0,3,FinTech_Co_22,0,0,0,1,1,1,1,2,AI/ML Analyst,11.27
+BCA,6.4,6,5,FinTech_Co_44,0,0,1,0,1,1,1,3,Risk & Compliance Analyst,8.2
+BCA,9.48,0,1,FinTech_Co_37,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.02
+B.Com,7.28,0,5,FinTech_Co_13,0,0,1,0,0,0,0,2,Operations / KYC Associate,7.33
+BCA,7.2,2,3,FinTech_Co_27,1,0,0,1,1,1,0,2,AI/ML Analyst,11.14
+B.Com,6.85,3,4,FinTech_Co_15,0,1,0,0,0,1,0,2,Financial Analyst,9.22
+BCA,6.13,3,3,FinTech_Co_22,0,0,0,0,0,0,1,2,Software Developer,9.56
+B.Com,7.6,0,0,FinTech_Co_30,0,0,1,0,0,1,0,2,Operations / KYC Associate,4.32
+B.Com,6.06,2,3,FinTech_Co_43,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.66
+B.Com,9.09,2,4,FinTech_Co_40,0,1,0,0,0,1,0,3,Financial Analyst,8.78
+BCA,7.09,0,0,FinTech_Co_37,0,0,0,1,1,1,1,3,AI/ML Analyst,7.2
+BCA,7.11,6,2,FinTech_Co_34,0,0,1,1,1,1,0,3,AI/ML Analyst,9.34
+BCA,7.54,0,0,FinTech_Co_44,0,0,0,1,0,1,0,3,Software Developer,5.94
+BCA,7.41,2,5,FinTech_Co_34,0,0,0,1,0,0,0,3,Operations / KYC Associate,5.45
+B.Com,9.78,3,1,FinTech_Co_48,1,0,0,0,1,1,0,3,Risk & Compliance Analyst,5.44
+BCA,7.85,0,5,FinTech_Co_35,0,0,0,1,0,0,1,3,Software Developer,10.92
+BCA,5.88,3,0,FinTech_Co_42,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.01
+B.Com,8.11,6,2,FinTech_Co_19,1,1,1,0,0,0,1,2,Financial Analyst,8.99
+B.Com,6.15,0,3,FinTech_Co_08,0,0,0,1,0,0,0,1,Operations / KYC Associate,5.44
+B.Com,5.63,12,0,FinTech_Co_39,1,1,0,0,1,0,1,3,Financial Analyst,4.59
+BCA,9.67,3,5,FinTech_Co_33,0,0,0,1,0,0,1,3,Software Developer,11.47
+B.Com,8.83,0,0,FinTech_Co_44,1,1,1,0,0,1,0,3,Data Analyst,5.49
+B.Com,9.71,2,0,FinTech_Co_28,0,0,0,0,0,0,1,2,Operations / KYC Associate,4.21
+B.Com,7.55,2,0,FinTech_Co_37,0,1,0,1,0,0,0,3,Software Developer,5.74
+BCA,7.79,3,2,FinTech_Co_48,0,0,1,1,1,0,1,3,AI/ML Analyst,8.61
+B.Com,6.22,6,4,FinTech_Co_25,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.92
+BCA,6.56,6,4,FinTech_Co_36,1,0,0,0,0,0,0,3,Operations / KYC Associate,4.82
+BCA,9.11,12,0,FinTech_Co_17,0,1,0,0,1,0,0,2,Software Developer,7.79
+B.Com,7.03,6,2,FinTech_Co_24,1,0,1,1,0,0,0,2,Data Analyst,7.4
+B.Com,9.06,3,2,FinTech_Co_21,0,1,0,0,1,0,0,2,Data Analyst,8.32
+BCA,8.55,2,0,FinTech_Co_02,0,0,0,1,0,0,1,1,Software Developer,8.51
+B.Com,6.26,2,5,FinTech_Co_31,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.49
+B.Com,7.68,0,5,FinTech_Co_44,0,1,1,1,0,0,1,3,Data Analyst,9.94
+BCA,8.41,3,1,FinTech_Co_33,1,0,0,0,1,0,1,3,Software Developer,6.45
+BCA,6.51,2,0,FinTech_Co_30,0,0,0,1,1,1,0,2,Financial Analyst,5.78
+B.Com,9.07,0,1,FinTech_Co_12,1,0,1,0,1,1,0,2,Risk & Compliance Analyst,7.44
+BCA,7.84,0,5,FinTech_Co_44,0,0,0,1,0,0,0,3,Operations / KYC Associate,5.32
+B.Com,6.21,2,5,FinTech_Co_12,1,1,0,0,0,0,1,2,AI/ML Analyst,14.48
+B.Com,8.01,3,0,FinTech_Co_49,0,1,0,0,0,1,0,3,Financial Analyst,4.49
+B.Com,9.8,2,1,FinTech_Co_24,1,1,0,0,0,0,0,2,Financial Analyst,6.94
+BCA,6.15,3,1,FinTech_Co_24,0,0,0,0,0,0,1,2,Software Developer,6.9
+B.Com,9.01,2,0,FinTech_Co_11,1,1,1,0,0,1,1,2,Financial Analyst,7.9
+B.Com,6.39,3,1,FinTech_Co_13,0,0,0,0,0,0,0,2,AI/ML Analyst,8.48
+B.Com,8.86,0,3,FinTech_Co_27,1,1,1,1,1,0,0,2,Data Analyst,12.48
+BCA,8.66,0,5,FinTech_Co_08,0,0,0,1,0,0,1,1,Software Developer,15.42
+BCA,6.79,3,4,FinTech_Co_10,0,0,1,1,0,0,1,1,Software Developer,13.62
+BCA,6.9,2,2,FinTech_Co_08,0,0,0,0,1,1,1,1,AI/ML Analyst,11.6
+BCA,8.91,0,1,FinTech_Co_20,0,0,0,0,0,1,1,2,Software Developer,7.5
+BCA,7.48,2,1,FinTech_Co_08,0,0,0,0,0,0,1,1,Software Developer,9.34
+B.Com,8.64,0,2,FinTech_Co_09,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,7.74
+BCA,6.14,2,1,FinTech_Co_07,0,0,0,0,1,1,0,1,AI/ML Analyst,11.46
+BCA,9.17,2,2,FinTech_Co_14,1,0,0,0,1,0,1,2,Software Developer,8.85
+BCA,8.56,3,0,FinTech_Co_28,0,1,0,0,1,0,0,2,Software Developer,7.77
+B.Com,9.4,6,3,FinTech_Co_02,0,0,0,0,1,0,0,1,Operations / KYC Associate,7.74
+BCA,6.07,0,3,FinTech_Co_43,1,1,0,0,1,1,0,3,Risk & Compliance Analyst,5.76
+BCA,8.05,12,5,FinTech_Co_08,0,1,0,0,1,1,1,1,AI/ML Analyst,21.51
+B.Com,8.08,2,4,FinTech_Co_13,0,1,1,0,0,0,0,2,Financial Analyst,9.13
+BCA,7.02,3,1,FinTech_Co_21,0,0,0,1,1,1,0,2,AI/ML Analyst,8.93
+B.Com,7.47,3,4,FinTech_Co_47,0,1,0,0,0,0,0,3,Financial Analyst,6.77
+B.Com,5.66,3,0,FinTech_Co_28,1,1,0,0,0,0,1,2,Financial Analyst,6.39
+B.Com,8.71,2,3,FinTech_Co_35,1,1,0,0,1,0,0,3,Financial Analyst,7.33
+B.Com,7.86,2,0,FinTech_Co_23,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.09
+B.Com,5.75,0,0,FinTech_Co_46,1,1,0,1,0,0,0,3,Financial Analyst,4.39
+BCA,8.43,0,1,FinTech_Co_15,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.39
+B.Com,7.51,2,0,FinTech_Co_02,1,0,0,0,0,0,0,1,Operations / KYC Associate,4.59
+B.Com,5.65,2,3,FinTech_Co_12,0,1,1,0,0,0,0,2,Financial Analyst,7.19
+BCA,9.67,2,4,FinTech_Co_36,0,0,0,1,1,0,1,3,Software Developer,10.86
+B.Com,9.58,0,3,FinTech_Co_03,0,0,1,0,1,0,0,1,Operations / KYC Associate,7.95
+BCA,7.71,3,1,FinTech_Co_05,1,1,0,0,1,1,0,1,AI/ML Analyst,13.31
+BCA,5.9,6,3,FinTech_Co_03,0,0,0,1,0,0,0,1,Operations / KYC Associate,6.68
+BCA,8.74,12,2,FinTech_Co_47,0,0,0,1,1,0,0,3,Software Developer,8.65
+B.Com,7.62,2,4,FinTech_Co_19,0,0,1,0,0,0,1,2,Operations / KYC Associate,6.82
+B.Com,6.8,3,2,FinTech_Co_02,0,0,1,0,1,0,0,1,Operations / KYC Associate,4.74
+B.Com,7.61,6,2,FinTech_Co_44,1,1,0,0,1,1,0,3,Financial Analyst,7.25
+BCA,7.75,2,5,FinTech_Co_37,0,0,0,0,0,0,0,3,Operations / KYC Associate,5.17
+B.Com,7.92,2,1,FinTech_Co_17,0,1,0,0,0,0,0,2,AI/ML Analyst,8.72
+B.Com,7.4,12,0,FinTech_Co_14,1,1,1,1,0,0,0,2,Operations / KYC Associate,4.61
+B.Com,8.1,2,2,FinTech_Co_28,0,1,0,0,0,0,0,2,Financial Analyst,7.58
+BCA,9.45,2,3,FinTech_Co_27,0,0,0,1,1,0,0,2,Software Developer,9.64
+BCA,7.06,0,0,FinTech_Co_10,0,0,0,1,0,1,0,1,Operations / KYC Associate,4.93
+B.Com,8.62,0,3,FinTech_Co_03,0,0,0,1,0,0,1,1,Operations / KYC Associate,8.48
+B.Com,9.35,6,3,FinTech_Co_36,0,0,1,0,1,0,0,3,Operations / KYC Associate,5.75
+B.Com,7.46,3,0,FinTech_Co_38,1,1,0,0,0,0,0,3,Financial Analyst,5.34
+B.Com,7.41,2,0,FinTech_Co_25,0,0,1,0,0,0,0,2,Operations / KYC Associate,3.66
+BCA,8.09,0,3,FinTech_Co_22,0,0,0,1,1,0,1,2,Software Developer,10.98
+BCA,8.04,3,1,FinTech_Co_48,0,0,0,1,0,0,1,3,Software Developer,5.97
+BCA,8.97,3,4,FinTech_Co_39,0,0,0,0,1,1,0,3,AI/ML Analyst,12.17
+BCA,7.55,0,5,FinTech_Co_47,0,0,0,1,1,0,0,3,Software Developer,10.68
+B.Com,9.78,6,4,FinTech_Co_30,0,0,0,0,0,1,0,2,Operations / KYC Associate,8.21
+B.Com,5.76,0,1,FinTech_Co_21,0,1,0,0,0,1,0,2,Financial Analyst,5.57
+B.Com,5.51,2,5,FinTech_Co_30,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,7.19
+BCA,8.25,3,0,FinTech_Co_28,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.14
+B.Com,6.78,0,5,FinTech_Co_31,1,1,0,0,1,0,0,3,Financial Analyst,9.19
+BCA,6.53,6,3,FinTech_Co_26,1,0,0,1,0,1,1,2,Software Developer,10.67
+BCA,6.84,3,4,FinTech_Co_43,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.21
+B.Com,6.6,6,5,FinTech_Co_22,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.57
+B.Com,5.63,0,3,FinTech_Co_21,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,6.5
+B.Com,9.68,0,1,FinTech_Co_01,0,0,0,0,1,0,0,1,Operations / KYC Associate,6.66
+BCA,6.45,0,5,FinTech_Co_37,0,0,0,1,0,0,1,3,Software Developer,8.44
+B.Com,8.66,2,3,FinTech_Co_13,0,1,0,0,0,0,0,2,Financial Analyst,7.27
+BCA,8.78,3,1,FinTech_Co_21,0,0,1,1,1,0,1,2,Risk & Compliance Analyst,6.99
+B.Com,9.5,6,0,FinTech_Co_46,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.2
+BCA,5.63,3,1,FinTech_Co_09,0,0,0,0,0,0,1,1,Software Developer,8.17
+BCA,9.25,12,1,FinTech_Co_17,0,0,0,0,1,0,0,2,Software Developer,10.59
+B.Com,7.77,3,4,FinTech_Co_47,0,1,1,0,0,0,0,3,Financial Analyst,6.82
+BCA,8.22,2,3,FinTech_Co_21,0,1,0,1,1,1,0,2,AI/ML Analyst,12.52
+BCA,8.27,0,5,FinTech_Co_31,0,0,0,1,1,0,0,3,Software Developer,11.47
+B.Com,9.03,3,4,FinTech_Co_39,1,0,1,0,1,0,0,3,Risk & Compliance Analyst,8.65
+BCA,6.93,0,2,FinTech_Co_22,0,1,0,1,1,1,1,2,AI/ML Analyst,10.87
+B.Com,8.65,0,1,FinTech_Co_12,1,1,0,0,0,0,0,2,AI/ML Analyst,9.35
+BCA,7.77,2,2,FinTech_Co_06,0,1,0,0,0,0,0,1,AI/ML Analyst,11.02
+B.Com,8.91,6,4,FinTech_Co_16,0,1,0,0,0,1,0,2,Financial Analyst,10.28
+B.Com,9.76,0,3,FinTech_Co_26,1,1,1,0,1,0,1,2,Financial Analyst,10.98
+BCA,6.36,6,4,FinTech_Co_05,0,0,0,0,0,1,0,1,Operations / KYC Associate,7.81
+BCA,9.78,6,3,FinTech_Co_09,0,0,0,1,0,1,0,1,Operations / KYC Associate,8.78
+BCA,5.89,2,3,FinTech_Co_46,0,0,0,0,1,0,0,3,Software Developer,6.86
+BCA,5.51,0,0,FinTech_Co_40,1,0,0,1,1,0,1,3,Software Developer,5.14
+BCA,5.69,0,1,FinTech_Co_14,0,0,0,1,1,0,0,2,Software Developer,7.08
+B.Com,6.97,3,4,FinTech_Co_44,1,0,0,0,0,0,1,3,Risk & Compliance Analyst,7.13
+BCA,8.22,3,3,FinTech_Co_42,0,0,1,1,0,0,0,3,Data Analyst,8.2
+B.Com,5.8,6,4,FinTech_Co_30,0,1,0,0,0,0,0,2,Financial Analyst,7.34
+B.Com,5.52,3,4,FinTech_Co_26,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.61
+BCA,9.53,0,3,FinTech_Co_45,0,0,0,1,0,0,0,3,Operations / KYC Associate,5.01
+B.Com,9.03,0,5,FinTech_Co_29,1,0,0,1,0,0,0,2,Risk & Compliance Analyst,11.13
+B.Com,8.98,3,2,FinTech_Co_19,1,0,1,0,0,1,0,2,Risk & Compliance Analyst,7.82
+B.Com,9.3,0,1,FinTech_Co_47,0,0,1,0,1,0,0,3,Operations / KYC Associate,3.9
+B.Com,8.51,2,1,FinTech_Co_08,1,0,0,0,1,0,0,1,Risk & Compliance Analyst,7.77
+BCA,5.95,2,5,FinTech_Co_23,1,0,0,0,0,1,0,2,Operations / KYC Associate,6.7
+B.Com,7.22,0,0,FinTech_Co_42,0,1,1,0,0,1,0,3,Financial Analyst,5.03
+BCA,8.61,0,5,FinTech_Co_35,0,0,0,1,1,0,1,3,Software Developer,10.59
+BCA,6.71,2,0,FinTech_Co_31,0,0,0,0,0,0,1,3,Software Developer,4.97
+B.Com,8.46,0,0,FinTech_Co_35,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,3.99
+BCA,5.61,0,5,FinTech_Co_32,0,0,0,0,1,1,0,3,AI/ML Analyst,10.16
+BCA,6.82,3,1,FinTech_Co_05,0,0,0,1,1,0,1,1,Software Developer,9.14
+BCA,7.86,6,2,FinTech_Co_16,0,0,0,1,0,1,1,2,Software Developer,10.41
+B.Com,8.22,0,1,FinTech_Co_17,1,1,1,0,0,0,0,2,Financial Analyst,6.66
+BCA,7.98,6,1,FinTech_Co_32,0,0,0,0,1,1,0,3,AI/ML Analyst,7.88
+BCA,8.5,2,1,FinTech_Co_38,0,1,0,0,0,0,0,3,Operations / KYC Associate,3.97
+BCA,5.53,2,5,FinTech_Co_32,0,0,0,1,0,0,0,3,Data Analyst,8.34
+B.Com,5.93,6,5,FinTech_Co_20,0,0,1,0,0,0,0,2,Operations / KYC Associate,6.8
+BCA,9.24,3,5,FinTech_Co_48,1,0,0,1,0,0,0,3,Operations / KYC Associate,7.59
+B.Com,8.43,6,1,FinTech_Co_02,1,0,1,1,0,0,0,1,Data Analyst,10.42
+B.Com,5.99,0,2,FinTech_Co_20,0,1,1,0,1,0,0,2,Financial Analyst,6.38
+B.Com,9.12,0,0,FinTech_Co_47,0,1,1,0,1,1,0,3,Financial Analyst,5.3
+B.Com,6.54,6,4,FinTech_Co_18,0,1,0,0,0,0,0,2,Financial Analyst,7.97
+B.Com,7.56,2,0,FinTech_Co_01,0,0,0,0,0,0,0,1,Operations / KYC Associate,4.72
+B.Com,6.12,0,0,FinTech_Co_29,0,1,0,0,0,0,0,2,Financial Analyst,4.97
+BCA,8.55,3,4,FinTech_Co_29,0,0,0,1,1,1,1,2,AI/ML Analyst,15.54
+B.Com,8.37,6,1,FinTech_Co_19,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,7.16
+BCA,6.41,6,2,FinTech_Co_44,0,1,0,0,1,1,0,3,AI/ML Analyst,7.97
+BCA,9.21,2,2,FinTech_Co_40,0,1,1,0,0,1,0,3,Operations / KYC Associate,5.4
+B.Com,7.23,6,0,FinTech_Co_06,1,0,1,0,0,0,1,1,Risk & Compliance Analyst,7.12
+BCA,6.76,0,4,FinTech_Co_44,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.43
+BCA,6.16,0,3,FinTech_Co_39,0,0,0,1,1,1,0,3,AI/ML Analyst,8.6
+BCA,6.64,3,1,FinTech_Co_50,0,0,0,1,0,1,1,3,Software Developer,7.09
+BCA,5.59,0,0,FinTech_Co_46,0,0,0,0,1,0,0,3,Software Developer,4.8
+B.Com,8.01,2,2,FinTech_Co_08,0,0,1,0,0,0,0,1,Operations / KYC Associate,6.36
+BCA,9.12,3,5,FinTech_Co_24,1,0,0,0,0,0,0,2,Operations / KYC Associate,7.6
+B.Com,7.86,2,5,FinTech_Co_20,0,0,0,0,0,0,1,2,Operations / KYC Associate,7.56
+BCA,6.44,0,4,FinTech_Co_14,0,1,1,0,0,0,1,2,Financial Analyst,8.28
+BCA,5.64,0,4,FinTech_Co_05,0,0,0,1,1,0,0,1,Software Developer,12.38
+B.Com,6.42,2,0,FinTech_Co_41,1,0,0,1,0,0,0,3,Risk & Compliance Analyst,4.2
+BCA,7.29,2,3,FinTech_Co_40,0,0,0,0,0,1,1,3,Software Developer,7.7
+BCA,8.77,6,2,FinTech_Co_34,0,1,1,0,1,1,0,3,AI/ML Analyst,9.98
+BCA,6.31,6,0,FinTech_Co_16,0,0,1,1,0,0,0,2,Data Analyst,6.32
+B.Com,8.6,2,3,FinTech_Co_45,0,0,0,1,0,1,0,3,Operations / KYC Associate,5.37
+BCA,9.23,6,4,FinTech_Co_07,0,0,0,0,1,0,0,1,Software Developer,14.63
+B.Com,7.45,0,5,FinTech_Co_16,0,0,0,0,0,1,1,2,Operations / KYC Associate,7.32
+BCA,9.03,0,1,FinTech_Co_07,0,0,0,1,1,0,0,1,Software Developer,10.4
+B.Com,7.89,6,5,FinTech_Co_27,0,0,0,0,1,0,0,2,Operations / KYC Associate,7.62
+B.Com,8.24,2,2,FinTech_Co_14,0,1,1,0,0,0,1,2,AI/ML Analyst,9.98
+BCA,7.76,12,2,FinTech_Co_14,0,0,0,0,0,0,1,2,Software Developer,9.09
+BCA,7.49,2,5,FinTech_Co_44,0,0,0,1,1,0,0,3,Software Developer,10.32
+B.Com,6.51,6,5,FinTech_Co_33,1,0,1,0,0,1,1,3,Risk & Compliance Analyst,8.52
+B.Com,6.8,2,3,FinTech_Co_33,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.12
+BCA,6.75,2,0,FinTech_Co_44,1,0,0,1,1,0,0,3,Software Developer,6.06
+B.Com,7.92,2,4,FinTech_Co_20,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.6
+BCA,6.02,3,3,FinTech_Co_47,0,0,0,1,1,0,0,3,Software Developer,7.37
+BCA,9.44,2,1,FinTech_Co_36,0,1,0,0,0,0,0,3,Operations / KYC Associate,4.18
+BCA,8.6,12,5,FinTech_Co_07,0,0,0,0,1,0,1,1,Software Developer,17.27
+BCA,7.23,0,1,FinTech_Co_32,0,0,0,1,1,1,0,3,AI/ML Analyst,7.54
+B.Com,6.18,0,1,FinTech_Co_48,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.87
+BCA,9.29,2,3,FinTech_Co_03,0,0,0,0,1,0,0,1,Risk & Compliance Analyst,10.01
+B.Com,9.04,3,4,FinTech_Co_39,1,0,1,0,0,0,0,3,Software Developer,10.83
+BCA,8.6,6,2,FinTech_Co_29,0,0,0,0,1,1,1,2,AI/ML Analyst,11.62
+B.Com,6.67,2,0,FinTech_Co_24,1,0,1,0,0,0,0,2,Financial Analyst,5.22
+BCA,7.23,3,2,FinTech_Co_22,0,0,0,0,1,0,0,2,Software Developer,8.01
+B.Com,5.94,2,4,FinTech_Co_06,0,1,0,0,1,0,0,1,Financial Analyst,10.75
+B.Com,6.31,3,2,FinTech_Co_48,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.86
+BCA,8.87,6,5,FinTech_Co_24,0,0,0,1,1,0,1,2,Software Developer,12.72
+BCA,8.57,0,5,FinTech_Co_40,0,0,0,1,1,0,1,3,Software Developer,11.03
+BCA,8.05,2,3,FinTech_Co_23,0,0,0,1,1,1,0,2,AI/ML Analyst,13.08
+BCA,9.35,12,1,FinTech_Co_38,0,0,1,1,0,0,0,3,Data Analyst,7.82
+B.Com,8.01,6,4,FinTech_Co_10,1,1,0,0,0,0,1,1,Financial Analyst,12.64
+BCA,7.51,3,4,FinTech_Co_16,0,0,0,0,0,0,1,2,Financial Analyst,9.63
+B.Com,6.96,2,2,FinTech_Co_11,0,1,1,0,0,0,0,2,Software Developer,8.59
+B.Com,9.54,0,3,FinTech_Co_32,0,1,0,0,0,0,0,3,AI/ML Analyst,8.53
+BCA,5.86,2,2,FinTech_Co_45,0,0,0,1,1,0,1,3,Financial Analyst,5.76
+B.Com,9.5,6,2,FinTech_Co_06,0,0,0,1,1,0,0,1,Operations / KYC Associate,7.69
+B.Com,9.05,3,4,FinTech_Co_24,0,0,0,0,0,0,0,2,Operations / KYC Associate,7.19
+B.Com,6.06,0,2,FinTech_Co_33,1,0,1,0,0,1,1,3,Risk & Compliance Analyst,5.49
+B.Com,7.93,0,1,FinTech_Co_12,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.45
+BCA,9.23,0,2,FinTech_Co_27,0,0,0,1,0,0,1,2,Software Developer,8.35
+BCA,7.96,0,1,FinTech_Co_38,0,0,0,1,1,0,0,3,Software Developer,6.48
+BCA,9.4,0,4,FinTech_Co_18,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.78
+BCA,9.55,2,3,FinTech_Co_45,0,0,0,0,1,0,1,3,Software Developer,8.6
+B.Com,7.32,0,5,FinTech_Co_39,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,7.13
+B.Com,7.12,0,1,FinTech_Co_13,0,0,1,1,0,0,0,2,Data Analyst,6.36
+BCA,9.53,2,3,FinTech_Co_40,0,0,0,0,1,1,0,3,AI/ML Analyst,11.04
+BCA,8.4,0,3,FinTech_Co_30,0,0,0,1,1,1,0,2,AI/ML Analyst,13.36
+BCA,6.0,0,1,FinTech_Co_49,0,1,0,0,0,0,0,3,Operations / KYC Associate,2.73
+B.Com,5.68,2,4,FinTech_Co_41,0,0,1,1,0,0,1,3,Operations / KYC Associate,4.89
+BCA,7.93,0,0,FinTech_Co_13,1,0,0,1,1,0,1,2,Software Developer,8.34
+BCA,9.5,2,3,FinTech_Co_34,1,0,1,1,1,0,0,3,Software Developer,9.7
+BCA,9.13,0,3,FinTech_Co_36,0,0,0,1,0,0,1,3,Software Developer,7.69
+B.Com,8.41,6,4,FinTech_Co_30,0,1,0,0,0,0,0,2,Financial Analyst,9.57
+B.Com,6.1,12,4,FinTech_Co_25,0,1,1,0,1,0,1,2,Financial Analyst,9.65
+B.Com,6.59,3,2,FinTech_Co_02,0,0,1,0,0,1,0,1,Operations / KYC Associate,6.65
+B.Com,9.26,2,4,FinTech_Co_36,1,1,1,0,0,0,1,3,Financial Analyst,9.79
+B.Com,6.29,6,3,FinTech_Co_18,0,0,0,0,1,0,0,2,Operations / KYC Associate,5.05
+B.Com,6.7,3,1,FinTech_Co_05,1,1,1,0,0,0,0,1,Financial Analyst,8.33
+B.Com,6.06,0,0,FinTech_Co_19,1,0,1,0,0,0,1,2,AI/ML Analyst,6.96
+B.Com,8.41,2,2,FinTech_Co_42,0,1,0,0,0,0,0,3,Operations / KYC Associate,4.13
+BCA,9.56,6,1,FinTech_Co_18,0,0,1,1,1,1,1,2,Operations / KYC Associate,7.89
+BCA,6.66,2,0,FinTech_Co_32,0,0,0,0,0,0,1,3,Software Developer,5.23
+B.Com,7.54,0,0,FinTech_Co_21,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.66
+B.Com,8.23,3,0,FinTech_Co_10,1,1,1,0,0,0,0,1,Financial Analyst,8.22
+BCA,9.8,6,5,FinTech_Co_37,0,0,0,1,0,0,1,3,Software Developer,12.94
+B.Com,5.95,0,1,FinTech_Co_49,0,1,1,0,0,0,1,3,Financial Analyst,4.26
+B.Com,7.64,2,2,FinTech_Co_22,1,1,1,0,0,0,0,2,Financial Analyst,7.78
+B.Com,7.16,0,2,FinTech_Co_13,0,1,1,1,0,0,0,2,Data Analyst,9.3
+BCA,9.22,3,0,FinTech_Co_17,1,0,0,1,0,0,0,2,Operations / KYC Associate,5.36
+BCA,7.55,0,1,FinTech_Co_09,0,0,0,1,1,0,1,1,Software Developer,11.02
+BCA,5.98,2,5,FinTech_Co_24,0,0,0,0,1,0,0,2,Software Developer,10.74
+BCA,8.23,6,0,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.21
+BCA,8.81,2,4,FinTech_Co_14,1,0,0,1,0,1,0,2,Operations / KYC Associate,7.36
+B.Com,5.51,3,2,FinTech_Co_46,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.05
+BCA,9.19,2,3,FinTech_Co_08,0,0,0,1,0,0,0,1,Operations / KYC Associate,8.41
+B.Com,6.3,0,0,FinTech_Co_37,0,1,1,0,0,0,0,3,Financial Analyst,4.55
+B.Com,7.87,3,4,FinTech_Co_19,0,1,1,0,0,0,0,2,Financial Analyst,9.56
+BCA,7.29,0,2,FinTech_Co_28,0,0,0,1,1,1,0,2,AI/ML Analyst,10.77
+BCA,8.59,2,5,FinTech_Co_46,0,0,1,0,0,0,1,3,Software Developer,10.84
+B.Com,7.1,0,1,FinTech_Co_41,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,5.03
+B.Com,9.24,3,2,FinTech_Co_30,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.84
+B.Com,8.64,12,1,FinTech_Co_07,0,0,0,0,0,1,1,1,Operations / KYC Associate,6.6
+BCA,8.29,12,1,FinTech_Co_26,0,0,1,1,0,1,1,2,Software Developer,9.76
+BCA,8.92,2,5,FinTech_Co_40,0,1,0,1,0,0,0,3,Operations / KYC Associate,6.01
+BCA,8.74,0,5,FinTech_Co_46,0,0,1,0,1,1,0,3,AI/ML Analyst,12.84
+BCA,5.65,2,0,FinTech_Co_46,0,0,0,0,1,1,0,3,AI/ML Analyst,6.35
+BCA,7.2,6,0,FinTech_Co_11,1,0,0,0,0,1,1,2,Software Developer,6.66
+B.Com,9.5,0,2,FinTech_Co_14,0,1,0,1,0,0,0,2,Financial Analyst,7.97
+BCA,6.04,12,5,FinTech_Co_21,0,0,1,0,0,0,0,2,Operations / KYC Associate,6.91
+B.Com,8.67,2,4,FinTech_Co_08,1,0,1,0,1,0,0,1,Risk & Compliance Analyst,12.08
+B.Com,9.69,12,2,FinTech_Co_03,1,0,1,0,0,0,0,1,Risk & Compliance Analyst,10.17
+B.Com,5.72,6,3,FinTech_Co_28,0,1,0,0,1,0,0,2,Financial Analyst,6.94
+BCA,8.43,6,1,FinTech_Co_29,0,0,0,0,1,1,1,2,Financial Analyst,7.61
+BCA,7.51,2,1,FinTech_Co_23,0,1,0,0,1,0,0,2,Software Developer,6.82
+BCA,7.99,0,0,FinTech_Co_18,0,1,0,1,0,0,1,2,Software Developer,7.28
+B.Com,5.87,2,4,FinTech_Co_35,0,0,1,0,0,1,0,3,Operations / KYC Associate,4.51
+B.Com,5.68,2,5,FinTech_Co_13,0,1,1,0,0,0,0,2,Financial Analyst,9.09
+B.Com,8.37,0,5,FinTech_Co_12,1,1,1,0,0,1,0,2,Financial Analyst,11.44
+B.Com,9.04,2,0,FinTech_Co_47,1,1,0,0,0,0,0,3,AI/ML Analyst,6.26
+B.Com,8.86,2,3,FinTech_Co_50,0,1,1,0,0,0,0,3,Financial Analyst,7.18
+B.Com,7.84,3,2,FinTech_Co_05,1,1,1,0,0,1,1,1,Financial Analyst,11.73
+BCA,5.93,3,2,FinTech_Co_39,0,0,0,1,1,1,0,3,AI/ML Analyst,8.92
+BCA,8.46,0,4,FinTech_Co_11,1,0,0,0,1,0,0,2,Software Developer,13.68
+BCA,6.54,12,0,FinTech_Co_11,0,0,0,0,0,0,0,2,Financial Analyst,6.17
+BCA,9.42,0,0,FinTech_Co_47,0,0,0,0,1,0,0,3,Software Developer,5.41
+B.Com,9.1,2,3,FinTech_Co_42,1,1,1,0,0,0,0,3,Financial Analyst,7.63
+B.Com,8.55,2,2,FinTech_Co_47,0,1,1,0,0,0,1,3,Financial Analyst,6.81
+BCA,9.58,6,0,FinTech_Co_31,1,0,0,1,1,0,1,3,Software Developer,7.06
+B.Com,5.64,0,5,FinTech_Co_31,0,1,1,0,1,0,0,3,Financial Analyst,7.85
+BCA,8.67,2,4,FinTech_Co_13,0,0,0,1,0,1,1,2,Software Developer,14.62
+BCA,6.92,3,2,FinTech_Co_14,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.31
+BCA,9.4,0,3,FinTech_Co_49,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.58
+B.Com,6.65,3,4,FinTech_Co_45,1,0,0,0,0,0,1,3,Risk & Compliance Analyst,7.42
+BCA,8.62,12,1,FinTech_Co_42,0,1,0,0,1,1,1,3,AI/ML Analyst,8.5
+BCA,9.27,12,5,FinTech_Co_25,0,0,0,0,1,0,0,2,Financial Analyst,12.39
+BCA,5.68,0,3,FinTech_Co_33,0,0,0,0,1,0,1,3,Software Developer,7.72
+B.Com,7.21,0,4,FinTech_Co_33,1,0,0,0,1,0,0,3,Risk & Compliance Analyst,6.88
+B.Com,8.78,2,0,FinTech_Co_15,0,1,0,1,1,0,0,2,Financial Analyst,6.84
+BCA,7.46,2,1,FinTech_Co_16,0,0,0,0,1,0,0,2,Software Developer,8.03
+B.Com,6.65,0,3,FinTech_Co_44,1,1,1,0,0,0,0,3,Financial Analyst,6.2
+B.Com,6.45,0,0,FinTech_Co_38,0,1,0,1,0,0,0,3,Financial Analyst,4.24
+B.Com,6.07,12,5,FinTech_Co_06,1,0,0,1,0,0,0,1,Risk & Compliance Analyst,12.09
+B.Com,9.19,12,1,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.67
+B.Com,7.97,0,2,FinTech_Co_25,1,1,1,0,0,0,0,2,Financial Analyst,8.82
+B.Com,5.83,2,0,FinTech_Co_15,0,0,0,0,0,1,0,2,Operations / KYC Associate,3.37
+B.Com,7.15,2,4,FinTech_Co_04,1,0,0,0,0,0,1,1,AI/ML Analyst,15.59
+B.Com,7.08,0,3,FinTech_Co_04,0,0,0,0,0,1,0,1,Operations / KYC Associate,5.49
+B.Com,6.28,3,1,FinTech_Co_30,0,1,1,0,1,0,0,2,Financial Analyst,5.86
+B.Com,7.37,3,0,FinTech_Co_34,0,1,0,1,0,0,0,3,Financial Analyst,4.69
+BCA,6.93,6,2,FinTech_Co_27,0,0,0,1,1,0,0,2,Software Developer,9.37
+BCA,6.97,3,3,FinTech_Co_31,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.63
+B.Com,8.68,2,3,FinTech_Co_32,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.96
+BCA,6.46,3,0,FinTech_Co_44,0,0,0,1,1,1,1,3,AI/ML Analyst,6.7
+BCA,8.26,0,2,FinTech_Co_39,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.15
+B.Com,7.95,3,5,FinTech_Co_09,0,0,1,0,0,0,0,1,Operations / KYC Associate,9.18
+B.Com,7.94,2,5,FinTech_Co_41,0,1,0,0,0,0,1,3,AI/ML Analyst,12.2
+B.Com,8.35,0,1,FinTech_Co_08,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,6.8
+BCA,7.86,0,0,FinTech_Co_14,0,0,0,1,1,0,1,2,Software Developer,7.74
+BCA,9.28,0,1,FinTech_Co_33,1,0,0,1,0,0,0,3,Operations / KYC Associate,3.61
+B.Com,8.4,12,5,FinTech_Co_23,0,0,1,0,0,0,0,2,Operations / KYC Associate,8.2
+B.Com,7.85,0,3,FinTech_Co_21,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.16
+B.Com,9.07,0,1,FinTech_Co_12,0,1,1,0,0,0,1,2,Financial Analyst,7.34
+BCA,8.11,2,2,FinTech_Co_02,1,0,0,1,0,1,1,1,Software Developer,10.39
+BCA,6.75,3,4,FinTech_Co_13,0,0,0,0,1,0,1,2,Software Developer,11.31
+BCA,6.39,0,5,FinTech_Co_04,0,0,0,0,0,0,0,1,Operations / KYC Associate,5.97
+BCA,6.16,12,5,FinTech_Co_20,0,0,0,0,0,1,1,2,Software Developer,12.35
+B.Com,9.37,6,2,FinTech_Co_50,0,1,0,0,0,0,0,3,Financial Analyst,6.78
+B.Com,8.55,3,1,FinTech_Co_48,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.03
+B.Com,9.53,3,0,FinTech_Co_14,0,1,1,0,0,0,0,2,Financial Analyst,7.38
+B.Com,8.09,0,3,FinTech_Co_30,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.2
+BCA,7.54,2,4,FinTech_Co_29,0,0,0,1,0,0,0,2,Operations / KYC Associate,6.42
+BCA,5.76,6,0,FinTech_Co_08,1,0,1,1,0,0,0,1,Data Analyst,7.75
+B.Com,8.39,0,0,FinTech_Co_12,0,1,0,0,0,0,0,2,AI/ML Analyst,8.41
+B.Com,8.0,0,2,FinTech_Co_41,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,6.21
+BCA,9.76,3,1,FinTech_Co_38,0,0,0,0,1,0,0,3,Software Developer,7.05
+B.Com,6.53,0,5,FinTech_Co_26,1,0,0,0,1,0,0,2,Risk & Compliance Analyst,9.14
+BCA,7.78,12,5,FinTech_Co_50,0,0,1,0,0,0,1,3,Software Developer,12.35
+B.Com,8.3,0,2,FinTech_Co_02,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,8.93
+B.Com,8.27,6,1,FinTech_Co_40,0,1,0,0,1,0,0,3,Financial Analyst,5.71
+B.Com,7.91,2,2,FinTech_Co_14,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.11
+B.Com,8.84,6,5,FinTech_Co_06,1,1,1,0,0,0,0,1,Financial Analyst,15.39
+B.Com,6.38,2,0,FinTech_Co_42,0,1,1,1,1,0,0,3,Data Analyst,5.96
+B.Com,8.62,2,3,FinTech_Co_40,0,0,1,1,0,0,0,3,AI/ML Analyst,10.27
+B.Com,8.16,6,1,FinTech_Co_31,1,1,0,0,0,0,0,3,Financial Analyst,5.98
+BCA,9.35,2,4,FinTech_Co_17,1,1,1,1,0,1,1,2,Software Developer,14.73
+BCA,9.14,2,4,FinTech_Co_25,0,0,0,1,0,0,0,2,Operations / KYC Associate,7.33
+BCA,6.86,2,0,FinTech_Co_32,1,0,0,0,0,1,1,3,Software Developer,5.94
+BCA,6.69,3,2,FinTech_Co_12,1,0,0,1,1,1,0,2,Risk & Compliance Analyst,7.14
+BCA,9.72,2,2,FinTech_Co_49,0,0,0,0,0,0,0,3,AI/ML Analyst,8.35
+B.Com,7.77,12,5,FinTech_Co_13,0,1,0,0,1,0,0,2,Financial Analyst,13.2
+B.Com,9.4,0,0,FinTech_Co_19,0,1,1,0,0,0,0,2,Software Developer,7.93
+BCA,6.2,2,5,FinTech_Co_44,1,0,0,1,0,0,1,3,AI/ML Analyst,10.93
+B.Com,8.26,6,5,FinTech_Co_48,0,1,1,0,0,0,0,3,Financial Analyst,9.06
+BCA,8.98,3,4,FinTech_Co_25,0,0,0,0,0,0,0,2,Operations / KYC Associate,7.21
+BCA,9.57,6,5,FinTech_Co_31,0,1,0,1,1,1,0,3,AI/ML Analyst,13.28
+B.Com,6.95,12,5,FinTech_Co_37,1,0,1,0,0,0,1,3,Risk & Compliance Analyst,7.66
+B.Com,8.62,2,4,FinTech_Co_25,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.63
+B.Com,7.82,0,2,FinTech_Co_16,0,0,1,0,0,0,0,2,Financial Analyst,6.05
+BCA,5.76,0,1,FinTech_Co_38,0,0,0,0,1,0,1,3,Software Developer,5.12
+B.Com,8.47,3,3,FinTech_Co_43,0,1,0,0,0,0,0,3,Financial Analyst,6.26
+BCA,8.47,6,5,FinTech_Co_49,0,0,0,1,0,1,1,3,Software Developer,12.71
+BCA,9.5,0,1,FinTech_Co_23,0,0,0,1,1,1,0,2,AI/ML Analyst,10.16
+BCA,7.64,0,4,FinTech_Co_14,0,0,0,1,1,1,0,2,AI/ML Analyst,12.81
+B.Com,6.49,0,1,FinTech_Co_06,0,1,0,0,0,0,0,1,Financial Analyst,6.18
+B.Com,5.69,6,3,FinTech_Co_25,0,0,1,0,1,0,0,2,Operations / KYC Associate,5.26
+BCA,7.29,2,1,FinTech_Co_23,0,0,0,1,0,1,1,2,Software Developer,7.0
+B.Com,6.8,2,1,FinTech_Co_43,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,4.53
+B.Com,8.77,2,1,FinTech_Co_12,0,1,0,0,0,0,0,2,Financial Analyst,7.92
+B.Com,7.02,6,1,FinTech_Co_13,1,1,1,0,0,0,0,2,Financial Analyst,7.4
+BCA,9.58,3,0,FinTech_Co_36,0,0,0,1,1,1,1,3,Data Analyst,6.42
+BCA,9.64,3,5,FinTech_Co_39,0,0,0,0,0,1,1,3,Software Developer,12.01
+B.Com,8.17,0,4,FinTech_Co_34,1,1,1,0,0,0,0,3,Operations / KYC Associate,5.85
+BCA,9.49,2,3,FinTech_Co_06,1,0,0,0,1,1,1,1,AI/ML Analyst,15.39
+B.Com,8.77,3,4,FinTech_Co_38,1,0,1,0,1,0,1,3,Risk & Compliance Analyst,9.61
+B.Com,7.85,12,0,FinTech_Co_50,1,0,0,0,0,0,1,3,Risk & Compliance Analyst,4.5
+B.Com,6.28,0,0,FinTech_Co_40,0,1,0,0,0,0,0,3,Financial Analyst,3.98
+B.Com,7.47,0,0,FinTech_Co_08,1,0,1,0,1,0,1,1,Risk & Compliance Analyst,7.42
+BCA,7.91,0,5,FinTech_Co_08,0,0,0,0,0,0,0,1,Operations / KYC Associate,7.3
+BCA,9.22,2,0,FinTech_Co_40,0,0,0,0,1,0,1,3,Software Developer,6.61
+BCA,7.57,6,1,FinTech_Co_33,1,0,0,1,0,1,1,3,Risk & Compliance Analyst,5.6
+B.Com,9.36,0,4,FinTech_Co_34,1,1,1,0,0,0,0,3,Financial Analyst,9.29
+B.Com,8.4,2,2,FinTech_Co_44,1,0,0,0,0,0,1,3,Risk & Compliance Analyst,6.13
+B.Com,6.09,2,3,FinTech_Co_15,0,1,1,0,0,0,0,2,Financial Analyst,7.4
+BCA,9.78,0,0,FinTech_Co_36,0,0,0,0,1,0,0,3,Software Developer,6.93
+B.Com,7.77,2,4,FinTech_Co_35,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.92
+BCA,7.18,0,0,FinTech_Co_46,0,0,0,0,1,0,1,3,Software Developer,6.15
+BCA,8.33,2,5,FinTech_Co_22,0,0,0,1,0,0,0,2,Operations / KYC Associate,8.2
+BCA,5.97,3,0,FinTech_Co_23,0,0,0,1,0,0,0,2,Operations / KYC Associate,3.88
+BCA,8.24,2,0,FinTech_Co_40,1,0,0,0,0,1,1,3,Software Developer,6.33
+BCA,7.64,0,0,FinTech_Co_45,0,1,0,0,1,1,1,3,Software Developer,5.84
+BCA,7.25,12,0,FinTech_Co_22,0,0,0,0,0,0,1,2,Software Developer,8.32
+B.Com,9.6,3,3,FinTech_Co_05,1,1,0,0,0,1,0,1,Financial Analyst,11.92
+B.Com,7.75,6,4,FinTech_Co_31,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,6.84
+BCA,6.44,0,5,FinTech_Co_13,0,0,1,0,0,0,1,2,Software Developer,11.27
+BCA,7.47,0,0,FinTech_Co_28,0,0,1,1,0,0,0,2,Data Analyst,5.84
+B.Com,9.45,0,0,FinTech_Co_20,0,0,0,0,0,1,0,2,Operations / KYC Associate,4.77
+BCA,6.26,0,0,FinTech_Co_33,0,0,0,1,1,1,1,3,AI/ML Analyst,6.37
+BCA,6.42,2,0,FinTech_Co_16,0,0,0,0,0,1,1,2,Software Developer,6.44
+B.Com,5.56,12,1,FinTech_Co_29,0,1,1,0,0,0,1,2,Financial Analyst,7.3
+BCA,5.56,2,1,FinTech_Co_23,0,0,0,1,1,0,0,2,Operations / KYC Associate,4.13
+BCA,9.07,0,2,FinTech_Co_24,1,0,0,1,0,0,0,2,Operations / KYC Associate,5.97
+BCA,8.65,3,0,FinTech_Co_34,0,1,0,1,0,0,1,3,Software Developer,6.5
+B.Com,7.03,0,2,FinTech_Co_07,0,0,0,0,1,0,0,1,Operations / KYC Associate,5.61
+B.Com,8.5,3,3,FinTech_Co_38,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.49
+B.Com,7.2,3,2,FinTech_Co_37,0,0,0,0,1,1,0,3,Operations / KYC Associate,4.31
+BCA,9.6,6,4,FinTech_Co_04,0,1,0,0,1,1,1,1,AI/ML Analyst,19.67
+BCA,9.66,12,1,FinTech_Co_34,0,0,0,0,1,1,0,3,AI/ML Analyst,8.61
+B.Com,7.19,0,1,FinTech_Co_42,0,1,0,0,0,0,0,3,Financial Analyst,5.07
+BCA,9.17,2,0,FinTech_Co_22,0,0,0,1,0,0,1,2,Software Developer,7.14
+BCA,8.82,12,0,FinTech_Co_05,0,0,0,1,0,1,1,1,Risk & Compliance Analyst,7.88
+BCA,6.83,6,3,FinTech_Co_50,1,0,0,0,1,0,1,3,Software Developer,7.9
+BCA,6.5,2,5,FinTech_Co_42,1,1,0,1,0,1,0,3,Operations / KYC Associate,6.25
+BCA,7.47,12,3,FinTech_Co_23,0,0,0,1,1,1,1,2,AI/ML Analyst,14.43
+B.Com,8.86,0,4,FinTech_Co_15,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,9.07
+BCA,9.63,12,0,FinTech_Co_31,1,1,1,0,0,0,1,3,Software Developer,6.76
+B.Com,8.78,0,0,FinTech_Co_09,1,0,0,0,0,1,0,1,Risk & Compliance Analyst,7.3
+BCA,9.18,2,3,FinTech_Co_43,0,0,0,1,0,0,1,3,AI/ML Analyst,9.75
+B.Com,8.09,6,3,FinTech_Co_25,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.28
+BCA,9.09,0,3,FinTech_Co_25,0,0,0,0,0,1,0,2,Operations / KYC Associate,5.49
+B.Com,8.87,2,1,FinTech_Co_49,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.4
+BCA,7.12,2,2,FinTech_Co_21,1,0,0,1,0,1,0,2,Operations / KYC Associate,4.97
+B.Com,7.87,12,2,FinTech_Co_09,0,1,0,0,0,1,1,1,Financial Analyst,10.63
+BCA,8.96,6,0,FinTech_Co_48,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.57
+B.Com,5.7,3,1,FinTech_Co_38,0,1,0,0,0,0,0,3,Financial Analyst,4.81
+BCA,8.97,3,3,FinTech_Co_22,0,0,1,0,1,1,0,2,AI/ML Analyst,12.39
+B.Com,6.26,6,0,FinTech_Co_43,0,0,0,0,1,0,0,3,Operations / KYC Associate,2.97
+B.Com,7.71,2,1,FinTech_Co_23,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,5.68
+BCA,8.98,2,4,FinTech_Co_49,0,0,0,0,0,0,1,3,Operations / KYC Associate,5.94
+BCA,6.59,3,5,FinTech_Co_04,0,0,0,0,1,1,0,1,Financial Analyst,12.16
+B.Com,6.56,2,1,FinTech_Co_29,1,0,0,1,0,0,0,2,Risk & Compliance Analyst,5.58
+BCA,7.23,0,0,FinTech_Co_15,0,0,0,0,0,1,1,2,Software Developer,6.52
+B.Com,9.35,0,2,FinTech_Co_01,0,1,1,0,1,0,0,1,Financial Analyst,9.21
+B.Com,5.5,0,3,FinTech_Co_30,1,1,0,0,1,0,0,2,Financial Analyst,6.86
+B.Com,9.38,6,5,FinTech_Co_29,0,1,0,0,0,0,0,2,Financial Analyst,12.16
+BCA,6.16,2,4,FinTech_Co_20,0,0,1,1,0,1,1,2,Software Developer,10.99
+B.Com,9.76,3,5,FinTech_Co_33,0,0,0,0,0,0,1,3,Operations / KYC Associate,6.63
+B.Com,9.61,2,5,FinTech_Co_41,1,0,1,0,1,0,0,3,Financial Analyst,9.03
+BCA,7.63,0,1,FinTech_Co_44,0,0,0,1,0,1,0,3,Operations / KYC Associate,3.32
+BCA,7.7,2,0,FinTech_Co_36,0,0,0,0,1,0,0,3,AI/ML Analyst,6.07
+BCA,7.57,6,0,FinTech_Co_22,0,0,0,0,1,0,0,2,Software Developer,7.42
+BCA,8.23,3,5,FinTech_Co_13,0,1,0,1,1,0,0,2,Software Developer,12.93
+B.Com,5.89,12,3,FinTech_Co_07,0,0,1,0,0,0,0,1,Operations / KYC Associate,6.87
+B.Com,5.64,3,0,FinTech_Co_08,1,1,1,1,0,1,0,1,Data Analyst,7.93
+B.Com,5.75,3,5,FinTech_Co_28,0,0,0,0,0,0,1,2,Operations / KYC Associate,6.14
+B.Com,7.41,3,0,FinTech_Co_45,0,1,1,0,0,0,0,3,Financial Analyst,4.72
+BCA,6.68,12,3,FinTech_Co_43,0,0,0,1,1,0,1,3,Software Developer,7.85
+B.Com,8.17,6,4,FinTech_Co_09,0,0,0,0,0,0,0,1,Operations / KYC Associate,7.71
+B.Com,9.77,0,5,FinTech_Co_25,1,0,1,0,0,1,1,2,Risk & Compliance Analyst,13.71
+BCA,7.16,2,2,FinTech_Co_16,0,0,0,0,0,1,1,2,Software Developer,9.87
+B.Com,7.97,3,2,FinTech_Co_10,1,0,1,0,0,0,0,1,Risk & Compliance Analyst,8.95
+B.Com,7.29,3,5,FinTech_Co_11,0,1,1,0,0,0,0,2,Financial Analyst,10.26
+B.Com,9.14,0,1,FinTech_Co_31,1,1,1,0,1,0,0,3,Financial Analyst,6.66
+B.Com,9.38,6,4,FinTech_Co_12,0,0,0,0,0,0,0,2,Operations / KYC Associate,7.34
+B.Com,9.27,12,1,FinTech_Co_31,1,1,1,1,0,0,0,3,Data Analyst,7.63
+B.Com,9.69,0,2,FinTech_Co_14,1,0,1,1,1,0,0,2,Data Analyst,10.2
+BCA,5.62,6,3,FinTech_Co_44,0,0,0,1,1,0,0,3,Software Developer,7.61
+BCA,9.11,0,5,FinTech_Co_32,1,0,1,0,1,0,0,3,Operations / KYC Associate,7.17
+B.Com,8.73,0,0,FinTech_Co_50,0,1,1,0,0,1,0,3,Financial Analyst,4.89
+B.Com,6.48,0,2,FinTech_Co_17,1,1,0,1,0,0,0,2,Financial Analyst,6.94
+BCA,9.61,0,4,FinTech_Co_35,0,0,0,1,0,0,1,3,Software Developer,10.57
+B.Com,6.14,6,2,FinTech_Co_01,1,0,1,0,1,0,1,1,AI/ML Analyst,13.0
+B.Com,8.42,0,4,FinTech_Co_29,0,0,0,0,0,0,0,2,Operations / KYC Associate,6.2
+B.Com,6.47,0,4,FinTech_Co_04,0,0,0,0,0,0,0,1,Operations / KYC Associate,5.84
+BCA,7.35,0,5,FinTech_Co_23,0,1,0,1,0,0,0,2,Operations / KYC Associate,6.6
+B.Com,8.59,0,4,FinTech_Co_28,0,0,1,0,1,0,0,2,AI/ML Analyst,13.0
+BCA,7.92,0,1,FinTech_Co_16,0,0,0,0,1,0,0,2,Software Developer,6.93
+B.Com,7.34,3,3,FinTech_Co_12,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,6.45
+BCA,6.9,0,2,FinTech_Co_21,0,0,0,1,0,1,1,2,Operations / KYC Associate,5.85
+BCA,9.11,6,3,FinTech_Co_45,0,0,0,0,0,1,0,3,Operations / KYC Associate,5.3
+B.Com,6.12,6,0,FinTech_Co_17,0,0,1,1,1,0,0,2,Data Analyst,6.1
+BCA,7.35,0,2,FinTech_Co_40,1,0,0,1,1,1,0,3,AI/ML Analyst,9.97
+B.Com,9.39,6,3,FinTech_Co_13,0,1,0,0,0,0,0,2,Financial Analyst,9.77
+BCA,9.14,0,3,FinTech_Co_32,1,0,0,0,1,1,0,3,AI/ML Analyst,10.0
+B.Com,7.22,0,5,FinTech_Co_37,0,1,0,0,0,0,1,3,Financial Analyst,8.49
+B.Com,8.78,0,5,FinTech_Co_50,0,1,1,0,0,0,0,3,Financial Analyst,8.91
+BCA,9.04,2,0,FinTech_Co_15,1,1,0,1,1,0,1,2,Software Developer,8.12
+B.Com,9.32,2,4,FinTech_Co_12,0,1,1,1,0,0,0,2,Data Analyst,12.24
+B.Com,7.84,6,2,FinTech_Co_49,1,0,0,0,0,1,1,3,Risk & Compliance Analyst,6.04
+BCA,6.38,2,5,FinTech_Co_15,0,0,0,1,1,0,1,2,Software Developer,12.25
+B.Com,6.6,3,2,FinTech_Co_34,1,1,1,0,0,0,0,3,Financial Analyst,6.61
+B.Com,6.77,0,0,FinTech_Co_06,1,1,1,0,0,0,0,1,Financial Analyst,7.7
+BCA,8.05,6,5,FinTech_Co_17,0,0,0,0,0,1,0,2,Operations / KYC Associate,7.35
+BCA,5.64,0,5,FinTech_Co_48,0,0,0,0,0,0,1,3,Software Developer,8.77
+B.Com,8.23,0,4,FinTech_Co_49,0,0,1,0,0,0,0,3,Data Analyst,7.38
+B.Com,7.07,0,2,FinTech_Co_20,1,0,1,0,0,0,0,2,AI/ML Analyst,10.18
+BCA,6.77,0,2,FinTech_Co_09,0,0,0,0,1,0,0,1,Software Developer,9.8
+BCA,9.28,2,2,FinTech_Co_05,0,0,0,1,1,1,0,1,AI/ML Analyst,14.48
+B.Com,7.48,6,4,FinTech_Co_23,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.86
+BCA,5.91,0,5,FinTech_Co_33,0,1,0,1,1,0,0,3,Software Developer,11.14
+B.Com,9.06,3,0,FinTech_Co_38,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.32
+B.Com,5.7,3,2,FinTech_Co_14,1,1,0,0,0,0,0,2,Financial Analyst,7.13
+B.Com,8.63,6,3,FinTech_Co_17,1,0,1,0,0,0,1,2,Risk & Compliance Analyst,8.18
+B.Com,8.83,0,4,FinTech_Co_19,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,9.44
+B.Com,7.02,2,1,FinTech_Co_33,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.65
+BCA,9.05,12,0,FinTech_Co_01,0,1,1,0,0,0,0,1,Operations / KYC Associate,6.67
+BCA,7.72,3,3,FinTech_Co_13,0,0,0,1,0,1,0,2,Operations / KYC Associate,5.94
+BCA,7.49,2,2,FinTech_Co_46,0,0,0,0,1,0,0,3,Software Developer,6.93
+BCA,5.7,0,1,FinTech_Co_27,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.2
+B.Com,6.75,0,0,FinTech_Co_06,1,1,1,0,0,0,0,1,Financial Analyst,8.2
+B.Com,9.5,3,4,FinTech_Co_06,0,1,1,1,0,0,0,1,Data Analyst,13.68
+B.Com,7.18,3,1,FinTech_Co_33,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.38
+B.Com,7.85,0,5,FinTech_Co_30,0,0,0,0,0,0,0,2,Operations / KYC Associate,6.54
+BCA,7.79,3,1,FinTech_Co_46,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.38
+B.Com,8.04,3,3,FinTech_Co_35,0,1,1,1,0,0,0,3,Data Analyst,8.05
+B.Com,5.76,2,0,FinTech_Co_23,1,1,1,1,0,0,0,2,Data Analyst,7.01
+BCA,7.06,3,3,FinTech_Co_10,1,0,0,1,0,0,1,1,Software Developer,9.65
+BCA,8.61,6,3,FinTech_Co_19,0,0,0,0,0,0,1,2,Operations / KYC Associate,6.13
+BCA,6.36,2,2,FinTech_Co_28,0,0,0,0,0,1,1,2,Software Developer,7.1
+BCA,6.38,6,4,FinTech_Co_23,0,0,0,1,1,0,1,2,Software Developer,10.15
+B.Com,5.54,0,1,FinTech_Co_04,0,0,0,1,1,1,0,1,Operations / KYC Associate,6.11
+B.Com,7.38,0,0,FinTech_Co_20,0,1,1,0,0,0,0,2,Financial Analyst,6.03
+BCA,9.3,0,5,FinTech_Co_19,0,0,0,1,1,0,0,2,Software Developer,14.4
+B.Com,5.72,0,4,FinTech_Co_42,0,0,0,0,0,1,1,3,Operations / KYC Associate,4.44
+B.Com,6.32,0,4,FinTech_Co_27,0,1,0,0,0,0,0,2,Software Developer,10.21
+B.Com,6.83,0,0,FinTech_Co_34,0,0,1,0,1,0,0,3,Operations / KYC Associate,2.74
+BCA,8.65,6,4,FinTech_Co_04,0,0,1,0,1,1,0,1,AI/ML Analyst,19.04
+B.Com,8.25,0,2,FinTech_Co_38,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.63
+BCA,7.29,3,4,FinTech_Co_07,1,0,0,1,1,0,1,1,Software Developer,14.14
+B.Com,8.76,0,2,FinTech_Co_48,1,1,0,0,1,0,0,3,Financial Analyst,7.07
+B.Com,8.12,12,1,FinTech_Co_07,1,0,1,0,0,0,0,1,Risk & Compliance Analyst,8.67
+B.Com,9.35,3,1,FinTech_Co_50,1,0,1,0,0,0,1,3,Risk & Compliance Analyst,5.96
+BCA,9.02,0,3,FinTech_Co_26,0,0,0,1,0,1,1,2,Software Developer,9.79
+B.Com,6.59,6,2,FinTech_Co_26,0,0,0,0,1,0,0,2,Operations / KYC Associate,4.81
+BCA,6.67,2,5,FinTech_Co_19,0,1,0,1,0,0,0,2,Operations / KYC Associate,7.48
+BCA,6.04,6,1,FinTech_Co_09,1,0,0,1,1,0,1,1,Software Developer,9.65
+BCA,6.95,2,4,FinTech_Co_20,0,0,0,1,1,0,1,2,Software Developer,12.4
+B.Com,9.8,3,0,FinTech_Co_42,0,1,1,0,0,0,0,3,AI/ML Analyst,6.89
+B.Com,7.24,6,0,FinTech_Co_45,1,1,1,0,0,0,1,3,Financial Analyst,5.48
+B.Com,6.45,2,2,FinTech_Co_50,1,1,0,0,0,0,0,3,Financial Analyst,6.35
+B.Com,8.78,0,5,FinTech_Co_16,1,1,1,1,0,0,0,2,Data Analyst,12.51
+BCA,7.83,6,3,FinTech_Co_17,0,0,0,1,0,1,0,2,Operations / KYC Associate,7.02
+BCA,6.14,2,4,FinTech_Co_22,0,0,0,1,0,1,0,2,Operations / KYC Associate,6.81
+BCA,7.14,2,2,FinTech_Co_13,0,1,0,0,0,0,0,2,Operations / KYC Associate,4.82
+B.Com,7.28,0,0,FinTech_Co_12,1,1,0,0,0,1,0,2,AI/ML Analyst,7.9
+BCA,8.74,2,2,FinTech_Co_10,1,0,0,0,1,1,1,1,Operations / KYC Associate,7.8
+B.Com,5.59,12,4,FinTech_Co_01,0,1,1,0,0,0,0,1,Financial Analyst,12.21
+BCA,6.66,0,5,FinTech_Co_32,0,0,0,0,1,1,0,3,AI/ML Analyst,12.2
+B.Com,7.73,2,5,FinTech_Co_30,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,10.72
+B.Com,6.66,3,1,FinTech_Co_08,1,1,0,0,0,1,1,1,Financial Analyst,8.64
+BCA,8.2,6,4,FinTech_Co_21,0,0,0,1,1,1,1,2,AI/ML Analyst,15.78
+BCA,7.57,2,1,FinTech_Co_22,1,0,0,0,1,1,1,2,AI/ML Analyst,9.82
+BCA,7.06,2,1,FinTech_Co_18,0,0,0,1,0,0,0,2,Operations / KYC Associate,3.92
+BCA,9.58,12,1,FinTech_Co_02,0,1,0,1,1,1,0,1,Software Developer,13.52
+B.Com,8.22,3,2,FinTech_Co_48,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,6.23
+BCA,6.06,0,0,FinTech_Co_44,0,0,0,0,1,0,0,3,Software Developer,4.52
+BCA,7.91,0,5,FinTech_Co_09,0,0,0,1,0,0,1,1,Software Developer,14.0
+BCA,8.86,2,2,FinTech_Co_03,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.37
+B.Com,8.55,0,0,FinTech_Co_26,1,1,1,0,0,0,0,2,Risk & Compliance Analyst,6.44
+B.Com,6.24,0,5,FinTech_Co_21,0,1,1,0,0,1,1,2,Financial Analyst,9.58
+BCA,9.68,6,4,FinTech_Co_30,0,1,0,1,0,0,0,2,Financial Analyst,11.17
+B.Com,7.43,0,5,FinTech_Co_28,0,1,0,0,0,0,0,2,Financial Analyst,9.14
+BCA,6.18,3,5,FinTech_Co_36,0,1,0,0,1,0,1,3,Software Developer,10.49
+B.Com,6.27,0,5,FinTech_Co_26,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.34
+B.Com,5.92,6,3,FinTech_Co_34,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.92
+B.Com,8.96,3,4,FinTech_Co_08,0,0,1,0,0,0,0,1,Operations / KYC Associate,8.67
+B.Com,6.02,0,2,FinTech_Co_10,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,6.2
+BCA,6.04,2,2,FinTech_Co_48,0,0,0,1,0,0,1,3,Software Developer,6.65
+BCA,9.16,0,0,FinTech_Co_43,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.08
+BCA,6.98,6,2,FinTech_Co_50,0,0,0,0,1,0,1,3,Software Developer,6.89
+B.Com,5.63,6,1,FinTech_Co_14,0,1,1,0,0,0,0,2,Financial Analyst,6.23
+BCA,5.72,2,5,FinTech_Co_40,0,0,0,0,0,0,0,3,AI/ML Analyst,8.37
+BCA,6.11,2,2,FinTech_Co_15,0,1,0,0,1,0,1,2,Software Developer,6.78
+BCA,6.42,2,0,FinTech_Co_17,0,0,0,1,0,0,1,2,Software Developer,5.36
+B.Com,8.36,3,0,FinTech_Co_18,0,0,1,1,0,0,1,2,Data Analyst,7.94
+B.Com,6.18,2,1,FinTech_Co_32,0,0,1,0,0,0,1,3,Operations / KYC Associate,3.42
+B.Com,6.01,0,0,FinTech_Co_38,0,0,0,0,0,0,1,3,Operations / KYC Associate,2.54
+BCA,8.79,2,3,FinTech_Co_23,1,0,0,1,0,1,0,2,Operations / KYC Associate,7.69
+BCA,8.39,0,5,FinTech_Co_46,0,1,0,0,1,0,0,3,Software Developer,10.11
+BCA,7.37,3,5,FinTech_Co_23,0,0,1,0,0,0,0,2,Financial Analyst,10.06
+B.Com,7.86,0,5,FinTech_Co_35,1,1,1,0,0,0,0,3,Financial Analyst,9.06
+B.Com,6.84,3,4,FinTech_Co_39,0,1,1,1,0,0,0,3,Data Analyst,8.17
+BCA,7.57,0,2,FinTech_Co_15,0,0,0,0,0,0,1,2,Software Developer,8.47
+B.Com,7.68,0,3,FinTech_Co_24,1,0,1,0,1,0,0,2,Risk & Compliance Analyst,8.43
+B.Com,7.17,3,2,FinTech_Co_28,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.36
+B.Com,9.4,12,3,FinTech_Co_16,0,0,0,1,0,1,0,2,Operations / KYC Associate,7.5
+B.Com,5.57,6,2,FinTech_Co_16,1,1,0,0,0,0,0,2,Financial Analyst,6.58
+BCA,8.86,0,1,FinTech_Co_40,0,0,0,1,0,1,0,3,Operations / KYC Associate,3.5
+B.Com,6.03,0,0,FinTech_Co_39,0,1,1,0,0,0,0,3,Financial Analyst,4.38
+B.Com,8.93,6,0,FinTech_Co_06,1,0,1,0,1,0,0,1,AI/ML Analyst,10.21
+B.Com,8.15,2,1,FinTech_Co_02,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,7.63
+B.Com,9.13,0,3,FinTech_Co_13,0,1,1,1,0,1,0,2,Data Analyst,10.66
+BCA,5.92,6,4,FinTech_Co_44,0,0,0,1,1,1,0,3,AI/ML Analyst,10.46
+BCA,7.9,6,3,FinTech_Co_47,0,0,0,1,0,1,1,3,Software Developer,9.37
+B.Com,7.65,12,0,FinTech_Co_09,0,0,1,0,0,0,0,1,Operations / KYC Associate,5.16
+B.Com,8.54,12,4,FinTech_Co_34,0,0,0,0,0,1,0,3,Operations / KYC Associate,6.47
+B.Com,7.8,6,2,FinTech_Co_17,0,1,0,0,1,1,0,2,Financial Analyst,8.43
+B.Com,7.83,0,4,FinTech_Co_27,1,1,1,0,0,0,0,2,Financial Analyst,9.7
+B.Com,7.35,0,3,FinTech_Co_29,0,1,0,1,1,0,1,2,Financial Analyst,8.33
+B.Com,6.83,3,1,FinTech_Co_37,1,1,1,0,0,0,0,3,Financial Analyst,5.8
+BCA,7.57,2,2,FinTech_Co_43,1,1,0,0,0,0,0,3,Operations / KYC Associate,4.65
+B.Com,6.01,2,3,FinTech_Co_22,1,0,0,0,1,0,0,2,Risk & Compliance Analyst,6.79
+BCA,9.63,2,2,FinTech_Co_24,0,0,0,1,1,1,1,2,AI/ML Analyst,11.0
+BCA,8.57,2,4,FinTech_Co_07,1,0,0,0,0,0,0,1,Operations / KYC Associate,8.04
+B.Com,9.6,3,0,FinTech_Co_34,1,1,0,0,1,0,0,3,Financial Analyst,5.79
+BCA,6.47,0,3,FinTech_Co_48,0,0,0,1,1,1,1,3,AI/ML Analyst,10.02
+BCA,9.28,0,1,FinTech_Co_12,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.41
+BCA,8.98,2,4,FinTech_Co_23,0,0,0,1,0,0,0,2,Operations / KYC Associate,6.76
+BCA,8.41,3,3,FinTech_Co_15,0,0,0,1,0,0,1,2,Software Developer,10.09
+BCA,8.19,0,1,FinTech_Co_33,1,0,0,0,0,0,0,3,Operations / KYC Associate,3.72
+BCA,6.86,2,3,FinTech_Co_13,0,0,0,0,1,0,0,2,Software Developer,8.1
+B.Com,9.01,3,4,FinTech_Co_23,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,8.76
+BCA,7.66,2,3,FinTech_Co_38,0,0,0,1,1,0,1,3,Software Developer,8.3
+BCA,5.8,0,2,FinTech_Co_32,0,1,1,1,1,0,1,3,Software Developer,6.81
+BCA,6.85,2,4,FinTech_Co_45,0,0,0,0,1,1,1,3,AI/ML Analyst,10.45
+B.Com,9.52,0,3,FinTech_Co_50,0,0,0,1,0,0,1,3,Operations / KYC Associate,5.42
+BCA,9.16,12,0,FinTech_Co_35,0,0,0,0,1,1,1,3,AI/ML Analyst,8.19
+B.Com,9.72,0,3,FinTech_Co_01,0,1,1,1,0,0,0,1,Data Analyst,12.08
+BCA,8.2,3,2,FinTech_Co_47,0,0,0,0,0,0,1,3,Software Developer,7.24
+B.Com,6.56,0,1,FinTech_Co_45,1,1,1,1,0,0,0,3,Data Analyst,5.7
+B.Com,6.2,2,1,FinTech_Co_05,0,1,1,1,0,0,0,1,Data Analyst,8.23
+BCA,6.3,3,1,FinTech_Co_13,0,0,0,1,0,0,1,2,AI/ML Analyst,8.84
+BCA,5.59,0,0,FinTech_Co_05,0,0,0,1,1,0,0,1,Software Developer,7.71
+B.Com,7.18,2,2,FinTech_Co_32,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,5.2
+BCA,6.32,0,4,FinTech_Co_21,1,0,0,0,1,0,1,2,Software Developer,10.44
+B.Com,7.27,2,1,FinTech_Co_24,1,1,1,1,1,1,0,2,Data Analyst,7.62
+B.Com,9.52,3,2,FinTech_Co_18,0,1,1,1,0,0,0,2,Data Analyst,10.64
+B.Com,7.35,2,3,FinTech_Co_21,0,0,1,0,1,0,0,2,Operations / KYC Associate,6.23
+B.Com,9.28,6,0,FinTech_Co_10,1,1,0,0,0,1,0,1,Financial Analyst,9.23
+B.Com,8.1,3,2,FinTech_Co_24,1,0,1,0,1,0,0,2,Risk & Compliance Analyst,6.54
+BCA,6.56,2,2,FinTech_Co_40,0,0,1,0,0,1,1,3,Software Developer,6.82
+B.Com,7.03,0,4,FinTech_Co_47,0,1,0,0,1,0,0,3,Financial Analyst,7.04
+B.Com,5.86,2,2,FinTech_Co_21,0,0,1,0,0,1,0,2,Operations / KYC Associate,3.85
+BCA,6.93,6,4,FinTech_Co_25,0,0,0,1,1,0,1,2,Software Developer,12.38
+B.Com,8.41,0,0,FinTech_Co_23,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.29
+BCA,5.81,6,0,FinTech_Co_22,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.7
+BCA,6.38,0,3,FinTech_Co_04,1,0,0,0,0,1,0,1,Operations / KYC Associate,5.88
+BCA,7.14,6,4,FinTech_Co_34,1,0,0,0,0,0,1,3,Software Developer,9.22
+B.Com,9.72,0,4,FinTech_Co_06,0,1,0,0,0,0,0,1,Financial Analyst,13.51
+B.Com,8.87,6,1,FinTech_Co_28,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.14
+B.Com,8.65,2,1,FinTech_Co_31,0,1,1,0,0,0,0,3,Financial Analyst,5.56
+BCA,6.0,0,3,FinTech_Co_35,1,0,0,1,1,1,0,3,AI/ML Analyst,7.91
+B.Com,8.86,0,0,FinTech_Co_39,0,0,1,0,0,1,0,3,Operations / KYC Associate,4.17
+BCA,8.88,2,5,FinTech_Co_42,0,0,0,1,0,0,0,3,Operations / KYC Associate,6.43
+B.Com,8.08,12,1,FinTech_Co_23,0,1,0,0,0,0,0,2,Financial Analyst,6.7
+BCA,9.76,0,2,FinTech_Co_06,1,0,0,0,0,1,0,1,Operations / KYC Associate,7.91
+B.Com,6.9,0,0,FinTech_Co_16,0,0,1,0,0,0,0,2,Operations / KYC Associate,3.64
+B.Com,9.55,3,5,FinTech_Co_02,1,1,0,0,0,0,0,1,Financial Analyst,14.81
+B.Com,9.43,2,2,FinTech_Co_24,0,1,1,0,0,0,0,2,Financial Analyst,8.2
+BCA,5.55,2,4,FinTech_Co_17,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.07
+BCA,7.44,3,0,FinTech_Co_45,1,1,0,1,1,0,1,3,Software Developer,6.5
+B.Com,9.7,0,3,FinTech_Co_01,0,1,0,0,1,1,0,1,AI/ML Analyst,17.88
+B.Com,5.94,12,4,FinTech_Co_06,1,0,0,1,0,0,0,1,Risk & Compliance Analyst,10.72
+BCA,7.86,2,4,FinTech_Co_05,0,1,1,0,0,1,0,1,Operations / KYC Associate,9.39
+BCA,9.71,0,2,FinTech_Co_45,0,0,0,1,0,1,1,3,Software Developer,8.22
+BCA,7.89,3,4,FinTech_Co_50,0,0,0,0,1,0,0,3,Software Developer,9.56
+B.Com,6.32,3,1,FinTech_Co_29,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.62
+BCA,8.0,2,0,FinTech_Co_12,0,0,1,1,0,0,1,2,Software Developer,6.97
+B.Com,6.38,3,1,FinTech_Co_39,0,1,0,0,1,0,1,3,Financial Analyst,4.96
+BCA,7.73,0,2,FinTech_Co_47,0,1,0,1,0,1,1,3,Software Developer,8.12
+B.Com,5.82,2,5,FinTech_Co_03,1,1,0,0,0,0,0,1,Financial Analyst,10.56
+BCA,8.1,6,2,FinTech_Co_48,0,0,0,1,1,0,1,3,Operations / KYC Associate,5.15
+BCA,7.72,0,0,FinTech_Co_01,0,0,0,1,1,1,1,1,AI/ML Analyst,11.64
+BCA,8.68,2,4,FinTech_Co_27,0,1,0,1,1,1,0,2,AI/ML Analyst,14.87
+BCA,8.21,6,3,FinTech_Co_48,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.79
+BCA,7.86,12,2,FinTech_Co_24,0,0,0,1,1,0,0,2,Software Developer,10.75
+B.Com,8.47,2,0,FinTech_Co_44,0,1,1,0,0,0,0,3,Data Analyst,5.84
+BCA,6.12,2,3,FinTech_Co_19,0,1,0,1,0,1,0,2,Operations / KYC Associate,6.17
+BCA,8.06,3,4,FinTech_Co_08,0,0,0,1,0,1,0,1,Operations / KYC Associate,7.17
+BCA,6.24,12,5,FinTech_Co_44,1,0,0,0,0,0,1,3,Software Developer,10.48
+B.Com,9.48,6,2,FinTech_Co_47,1,1,0,0,1,0,0,3,Financial Analyst,7.91
+BCA,5.79,0,5,FinTech_Co_02,0,1,0,0,1,0,0,1,Software Developer,15.34
+B.Com,7.35,2,0,FinTech_Co_30,0,0,1,1,0,0,0,2,Operations / KYC Associate,3.71
+BCA,8.49,2,5,FinTech_Co_30,0,0,0,1,0,1,0,2,Operations / KYC Associate,8.97
+BCA,7.47,6,5,FinTech_Co_49,0,0,0,0,1,1,0,3,AI/ML Analyst,13.58
+B.Com,5.9,3,0,FinTech_Co_39,0,1,0,0,0,0,0,3,Financial Analyst,3.45
+BCA,7.88,3,0,FinTech_Co_45,0,0,0,1,0,1,0,3,Operations / KYC Associate,3.79
+B.Com,8.26,12,2,FinTech_Co_32,0,0,1,0,0,0,0,3,Operations / KYC Associate,5.14
+B.Com,8.53,0,5,FinTech_Co_01,1,1,1,0,0,0,1,1,Operations / KYC Associate,10.97
+BCA,7.11,0,3,FinTech_Co_38,1,0,0,1,1,0,0,3,Software Developer,7.82
+B.Com,7.92,2,0,FinTech_Co_13,0,1,1,0,0,1,0,2,Financial Analyst,6.75
+BCA,7.44,2,4,FinTech_Co_11,0,0,0,1,1,0,0,2,Operations / KYC Associate,6.34
+BCA,8.39,0,5,FinTech_Co_10,0,0,1,0,1,1,0,1,AI/ML Analyst,18.44
+B.Com,8.01,0,0,FinTech_Co_48,1,0,0,0,0,0,1,3,Risk & Compliance Analyst,4.75
+B.Com,7.76,3,3,FinTech_Co_26,1,0,0,1,1,0,0,2,Software Developer,12.01
+B.Com,6.57,6,2,FinTech_Co_20,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,6.84
+B.Com,5.51,2,5,FinTech_Co_17,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,8.19
+BCA,6.25,2,0,FinTech_Co_17,0,0,0,0,1,0,1,2,Software Developer,6.26
+BCA,6.0,0,0,FinTech_Co_04,0,0,0,1,0,0,1,1,Software Developer,7.13
+B.Com,7.43,6,4,FinTech_Co_05,1,0,1,0,0,1,0,1,Risk & Compliance Analyst,12.37
+BCA,8.13,6,4,FinTech_Co_23,0,1,0,0,0,0,1,2,Software Developer,11.62
+BCA,6.42,3,5,FinTech_Co_46,0,0,0,1,1,0,0,3,Software Developer,10.47
+BCA,9.54,0,0,FinTech_Co_10,1,1,0,1,1,1,1,1,AI/ML Analyst,12.08
+BCA,5.53,0,5,FinTech_Co_46,0,0,1,0,1,0,0,3,Software Developer,8.4
+B.Com,8.82,0,0,FinTech_Co_28,0,0,1,0,0,0,1,2,Operations / KYC Associate,4.82
+B.Com,8.19,3,4,FinTech_Co_33,1,0,1,0,0,1,0,3,Risk & Compliance Analyst,7.69
+BCA,7.11,6,3,FinTech_Co_43,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.16
+B.Com,5.72,6,1,FinTech_Co_26,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,6.28
+B.Com,8.2,2,1,FinTech_Co_50,1,1,1,0,0,1,0,3,Financial Analyst,5.96
+B.Com,7.16,6,0,FinTech_Co_48,1,1,1,0,0,0,1,3,Financial Analyst,5.85
+BCA,9.53,12,4,FinTech_Co_29,0,0,0,0,0,1,0,2,Operations / KYC Associate,8.84
+BCA,7.83,0,2,FinTech_Co_27,0,0,0,0,1,1,0,2,AI/ML Analyst,9.17
+BCA,9.54,2,2,FinTech_Co_18,0,0,0,0,1,0,1,2,Software Developer,9.0
+B.Com,6.45,12,1,FinTech_Co_40,1,1,1,0,0,0,1,3,Financial Analyst,6.01
+BCA,8.62,2,3,FinTech_Co_10,0,1,1,0,1,1,0,1,AI/ML Analyst,14.77
+BCA,8.15,12,1,FinTech_Co_42,0,0,0,0,0,1,1,3,Software Developer,8.15
+B.Com,8.68,12,0,FinTech_Co_05,1,0,1,0,0,1,1,1,Risk & Compliance Analyst,8.49
+BCA,6.42,3,3,FinTech_Co_10,0,0,0,1,0,1,0,1,Operations / KYC Associate,7.21
+BCA,8.36,6,2,FinTech_Co_50,0,0,0,0,0,1,1,3,Software Developer,8.08
+B.Com,7.64,3,4,FinTech_Co_21,1,1,0,0,0,0,0,2,Financial Analyst,9.67
+B.Com,8.69,3,4,FinTech_Co_24,0,0,1,0,0,0,0,2,AI/ML Analyst,13.1
+B.Com,6.91,2,0,FinTech_Co_38,1,1,1,1,1,0,0,3,Data Analyst,6.5
+BCA,9.33,0,1,FinTech_Co_03,0,1,0,1,0,0,1,1,Software Developer,10.19
+BCA,5.86,2,0,FinTech_Co_40,0,0,0,1,1,0,0,3,Software Developer,5.94
+BCA,8.97,3,4,FinTech_Co_31,0,0,1,1,1,0,1,3,Software Developer,9.58
+B.Com,9.2,0,2,FinTech_Co_41,1,0,0,0,1,0,1,3,Risk & Compliance Analyst,6.8
+B.Com,9.01,0,4,FinTech_Co_37,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.66
+BCA,7.7,0,3,FinTech_Co_02,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.0
+BCA,7.39,3,5,FinTech_Co_02,0,0,1,1,0,0,1,1,Software Developer,16.03
+B.Com,9.78,12,4,FinTech_Co_39,1,1,0,0,1,0,0,3,Software Developer,10.85
+B.Com,6.49,12,4,FinTech_Co_49,0,1,1,0,0,0,0,3,Financial Analyst,7.71
+B.Com,7.85,2,5,FinTech_Co_42,1,1,0,0,0,0,0,3,Financial Analyst,7.75
+B.Com,8.38,6,3,FinTech_Co_44,1,1,1,0,0,0,0,3,Financial Analyst,7.2
+BCA,8.51,3,1,FinTech_Co_34,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.86
+B.Com,6.38,2,4,FinTech_Co_42,0,1,0,0,0,0,0,3,Financial Analyst,6.65
+BCA,8.31,3,0,FinTech_Co_20,0,0,1,0,1,1,1,2,AI/ML Analyst,8.63
+BCA,9.02,0,4,FinTech_Co_33,0,0,0,0,0,0,1,3,Software Developer,10.19
+BCA,5.72,12,0,FinTech_Co_04,1,0,0,1,0,1,1,1,Software Developer,8.35
+B.Com,9.42,2,3,FinTech_Co_45,0,0,0,1,0,0,1,3,Operations / KYC Associate,5.58
+B.Com,5.63,2,4,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.56
+B.Com,7.03,3,3,FinTech_Co_11,0,0,1,0,0,1,0,2,Operations / KYC Associate,6.1
+B.Com,5.57,2,3,FinTech_Co_42,0,0,1,0,0,0,1,3,Software Developer,7.23
+BCA,5.83,0,1,FinTech_Co_47,0,1,0,1,1,1,0,3,AI/ML Analyst,7.29
+B.Com,9.42,3,4,FinTech_Co_05,1,0,1,0,0,1,0,1,Risk & Compliance Analyst,10.68
+B.Com,7.03,0,0,FinTech_Co_25,0,0,1,0,0,0,0,2,Operations / KYC Associate,3.89
+BCA,7.33,3,0,FinTech_Co_49,1,0,0,1,0,1,0,3,Operations / KYC Associate,3.68
+B.Com,6.43,2,4,FinTech_Co_37,0,1,0,0,0,0,0,3,Financial Analyst,6.72
+BCA,8.07,3,5,FinTech_Co_34,0,1,0,0,0,1,0,3,Data Analyst,9.13
+BCA,8.06,3,1,FinTech_Co_09,1,0,0,0,0,1,0,1,Operations / KYC Associate,5.78
+BCA,7.1,2,1,FinTech_Co_06,0,0,0,0,1,1,0,1,AI/ML Analyst,12.25
+BCA,6.93,3,1,FinTech_Co_18,0,0,0,1,1,1,1,2,AI/ML Analyst,8.27
+BCA,9.31,3,0,FinTech_Co_14,0,0,0,1,1,1,0,2,Data Analyst,6.91
+BCA,7.15,6,3,FinTech_Co_19,0,0,0,1,0,0,1,2,Software Developer,11.15
+BCA,7.62,3,5,FinTech_Co_14,0,0,0,1,1,0,1,2,Software Developer,13.79
+BCA,6.72,6,1,FinTech_Co_40,0,1,0,0,1,1,1,3,AI/ML Analyst,7.76
+B.Com,8.88,0,0,FinTech_Co_17,1,1,0,0,0,0,0,2,Financial Analyst,6.97
+B.Com,7.21,2,0,FinTech_Co_35,1,0,1,0,1,0,0,3,Risk & Compliance Analyst,4.73
+B.Com,7.71,12,3,FinTech_Co_29,0,0,1,0,0,0,1,2,Operations / KYC Associate,7.0
+B.Com,6.59,2,4,FinTech_Co_42,1,1,0,0,1,0,0,3,Financial Analyst,7.72
+BCA,9.75,0,4,FinTech_Co_17,0,0,0,0,0,0,1,2,Software Developer,12.14
+B.Com,6.75,2,1,FinTech_Co_43,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.47
+BCA,8.81,0,1,FinTech_Co_08,0,1,0,1,0,0,0,1,Operations / KYC Associate,7.53
+B.Com,7.34,0,5,FinTech_Co_01,1,0,0,0,1,0,0,1,Risk & Compliance Analyst,11.05
+B.Com,6.39,12,3,FinTech_Co_45,1,1,1,0,0,0,0,3,Financial Analyst,7.22
+B.Com,8.94,2,1,FinTech_Co_36,1,0,0,1,0,1,1,3,Risk & Compliance Analyst,5.43
+BCA,6.93,0,3,FinTech_Co_07,0,0,0,0,0,1,0,1,Operations / KYC Associate,6.19
+B.Com,9.22,12,0,FinTech_Co_46,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.87
+BCA,9.44,12,1,FinTech_Co_05,0,0,0,1,0,1,0,1,Operations / KYC Associate,8.24
+BCA,9.2,2,0,FinTech_Co_24,0,0,0,0,0,0,1,2,Software Developer,7.02
+B.Com,5.65,0,2,FinTech_Co_28,0,1,0,0,0,0,0,2,Financial Analyst,5.99
+B.Com,8.89,6,3,FinTech_Co_43,1,0,0,0,0,0,1,3,AI/ML Analyst,9.14
+B.Com,7.27,3,2,FinTech_Co_17,1,1,0,0,0,0,0,2,Financial Analyst,6.8
+BCA,9.26,3,1,FinTech_Co_37,0,0,0,0,0,1,1,3,Software Developer,7.18
+B.Com,8.24,6,0,FinTech_Co_20,1,0,1,0,0,1,0,2,Risk & Compliance Analyst,5.95
+BCA,9.08,3,1,FinTech_Co_03,1,0,1,1,1,1,0,1,AI/ML Analyst,12.3
+BCA,7.65,0,2,FinTech_Co_37,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.14
+B.Com,7.8,3,1,FinTech_Co_26,0,1,0,1,0,0,0,2,Financial Analyst,6.77
+B.Com,6.12,2,5,FinTech_Co_15,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.24
+BCA,8.87,6,4,FinTech_Co_48,0,0,1,0,0,0,1,3,Software Developer,8.33
+BCA,7.3,3,2,FinTech_Co_08,0,1,1,1,1,0,0,1,Software Developer,11.24
+BCA,7.65,0,1,FinTech_Co_13,0,0,0,0,1,0,1,2,Software Developer,6.8
+B.Com,8.88,2,0,FinTech_Co_48,0,1,1,0,0,0,0,3,Financial Analyst,4.48
+BCA,8.08,2,1,FinTech_Co_03,0,0,0,1,1,1,1,1,AI/ML Analyst,13.48
+B.Com,6.36,2,0,FinTech_Co_01,0,0,0,0,0,0,0,1,AI/ML Analyst,8.54
+BCA,8.04,3,4,FinTech_Co_09,0,0,0,0,0,0,0,1,Operations / KYC Associate,7.31
+BCA,7.25,2,1,FinTech_Co_31,0,1,0,1,1,0,1,3,Software Developer,6.84
+B.Com,7.52,6,4,FinTech_Co_41,0,1,0,0,0,0,0,3,Financial Analyst,6.8
+BCA,5.62,0,2,FinTech_Co_26,0,0,0,0,1,1,1,2,AI/ML Analyst,9.86
+B.Com,6.4,3,0,FinTech_Co_17,0,1,1,0,0,0,1,2,Financial Analyst,5.81
+B.Com,6.71,6,5,FinTech_Co_34,1,0,0,1,0,0,0,3,Risk & Compliance Analyst,7.15
+BCA,8.57,3,2,FinTech_Co_09,0,0,0,0,1,0,1,1,Software Developer,10.95
+B.Com,5.55,2,0,FinTech_Co_13,0,1,1,1,0,0,0,2,Data Analyst,5.45
+B.Com,7.26,12,4,FinTech_Co_05,0,1,1,0,1,0,0,1,Financial Analyst,12.52
+BCA,9.47,0,3,FinTech_Co_41,1,0,1,1,0,0,0,3,Operations / KYC Associate,5.91
+B.Com,5.98,0,1,FinTech_Co_13,0,1,0,0,0,0,1,2,Software Developer,6.83
+B.Com,7.72,2,4,FinTech_Co_01,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,9.93
+B.Com,8.88,0,0,FinTech_Co_25,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.75
+BCA,9.55,12,0,FinTech_Co_47,0,0,0,1,0,1,0,3,Operations / KYC Associate,4.67
+B.Com,8.71,0,0,FinTech_Co_04,0,1,0,0,0,0,0,1,Financial Analyst,7.84
+BCA,8.6,6,0,FinTech_Co_36,0,0,0,1,1,0,1,3,Software Developer,6.84
+BCA,9.05,6,1,FinTech_Co_10,0,0,0,1,0,1,0,1,Operations / KYC Associate,7.51
+B.Com,7.42,0,2,FinTech_Co_28,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.05
+B.Com,8.97,3,5,FinTech_Co_06,0,0,0,0,0,0,0,1,Operations / KYC Associate,8.76
+B.Com,5.53,0,3,FinTech_Co_27,1,1,0,0,0,0,0,2,Financial Analyst,7.46
+BCA,9.48,2,1,FinTech_Co_12,0,0,0,0,0,0,1,2,Software Developer,8.79
+B.Com,7.41,0,0,FinTech_Co_48,1,1,1,1,0,0,0,3,Data Analyst,5.4
+B.Com,7.88,12,1,FinTech_Co_03,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.2
+B.Com,6.6,12,4,FinTech_Co_46,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.92
+B.Com,8.69,0,5,FinTech_Co_33,1,0,1,0,0,0,1,3,Risk & Compliance Analyst,9.05
+B.Com,5.83,0,0,FinTech_Co_10,1,1,0,0,0,1,0,1,Data Analyst,7.4
+BCA,9.25,6,3,FinTech_Co_31,0,0,0,0,0,1,1,3,Software Developer,8.08
+BCA,9.06,0,0,FinTech_Co_15,0,1,0,0,1,1,0,2,AI/ML Analyst,8.62
+B.Com,6.43,6,5,FinTech_Co_07,0,0,0,0,0,0,1,1,Financial Analyst,13.69
+B.Com,8.98,3,3,FinTech_Co_36,1,1,0,0,0,0,0,3,Financial Analyst,7.64
+B.Com,8.88,2,5,FinTech_Co_14,1,1,1,0,0,0,0,2,Financial Analyst,14.13
+B.Com,8.22,6,3,FinTech_Co_48,1,1,0,0,1,0,0,3,Financial Analyst,6.85
+BCA,7.11,2,2,FinTech_Co_14,1,0,0,1,0,1,1,2,Software Developer,10.0
+B.Com,6.67,12,2,FinTech_Co_03,0,0,1,0,0,1,0,1,Operations / KYC Associate,5.51
+BCA,6.5,12,1,FinTech_Co_49,0,0,0,1,0,1,0,3,Operations / KYC Associate,4.06
+BCA,6.87,0,1,FinTech_Co_46,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.45
+B.Com,9.39,0,3,FinTech_Co_50,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,7.33
+BCA,5.83,12,0,FinTech_Co_03,0,1,0,0,0,0,1,1,Software Developer,7.95
+BCA,9.06,12,4,FinTech_Co_22,0,0,0,1,0,0,1,2,Operations / KYC Associate,9.23
+BCA,7.0,0,4,FinTech_Co_19,0,0,1,0,0,1,0,2,Operations / KYC Associate,5.97
+BCA,7.74,6,0,FinTech_Co_35,0,1,0,1,0,1,0,3,Risk & Compliance Analyst,4.85
+B.Com,8.92,2,0,FinTech_Co_12,0,1,0,1,0,0,0,2,Financial Analyst,6.24
+B.Com,9.3,0,2,FinTech_Co_05,0,1,1,0,0,0,0,1,Financial Analyst,9.09
+BCA,6.98,6,4,FinTech_Co_10,1,1,0,0,0,1,0,1,Operations / KYC Associate,10.03
+B.Com,7.49,0,3,FinTech_Co_41,1,1,0,0,0,1,0,3,Financial Analyst,7.07
+B.Com,7.28,12,5,FinTech_Co_33,0,1,0,0,0,0,0,3,Software Developer,11.2
+B.Com,5.56,0,1,FinTech_Co_13,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.33
+B.Com,6.77,3,5,FinTech_Co_35,1,1,1,0,1,0,0,3,Financial Analyst,8.44
+B.Com,7.47,0,2,FinTech_Co_32,0,1,0,0,0,1,0,3,Financial Analyst,6.52
+BCA,7.27,2,4,FinTech_Co_11,0,0,0,1,1,0,0,2,Software Developer,11.33
+B.Com,8.6,3,0,FinTech_Co_48,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.06
+B.Com,7.15,0,4,FinTech_Co_38,1,1,0,0,0,0,0,3,Financial Analyst,7.56
+B.Com,7.6,2,3,FinTech_Co_24,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.12
+B.Com,7.35,2,2,FinTech_Co_35,0,1,1,0,1,0,0,3,Financial Analyst,7.16
+BCA,8.68,0,0,FinTech_Co_19,0,1,0,1,0,0,1,2,AI/ML Analyst,9.36
+BCA,9.21,6,5,FinTech_Co_06,1,1,0,0,0,0,0,1,Operations / KYC Associate,11.06
+BCA,7.79,2,3,FinTech_Co_40,0,0,0,1,1,1,0,3,AI/ML Analyst,10.83
+BCA,8.89,3,5,FinTech_Co_45,0,0,0,1,0,0,0,3,Operations / KYC Associate,5.7
+B.Com,6.78,2,1,FinTech_Co_44,0,0,1,1,0,0,0,3,Data Analyst,5.33
+BCA,7.83,2,2,FinTech_Co_42,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.75
+B.Com,6.98,0,3,FinTech_Co_35,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,6.4
+B.Com,7.28,2,3,FinTech_Co_04,0,0,1,0,0,0,0,1,Operations / KYC Associate,6.07
+B.Com,8.65,2,5,FinTech_Co_33,1,0,0,0,1,1,0,3,Risk & Compliance Analyst,7.64
+B.Com,9.29,3,0,FinTech_Co_13,1,1,0,0,1,0,0,2,Financial Analyst,6.18
+B.Com,6.02,6,1,FinTech_Co_36,1,1,0,0,0,0,0,3,Financial Analyst,5.47
+BCA,8.23,2,5,FinTech_Co_43,0,0,0,1,1,1,0,3,AI/ML Analyst,11.98
+BCA,8.0,0,3,FinTech_Co_19,0,0,0,0,1,0,1,2,Software Developer,9.84
+BCA,6.01,0,2,FinTech_Co_43,0,0,0,0,0,1,1,3,Operations / KYC Associate,3.9
+BCA,6.41,0,3,FinTech_Co_12,0,0,0,1,0,1,1,2,Software Developer,9.45
+B.Com,6.84,0,4,FinTech_Co_11,1,0,1,0,1,0,0,2,Risk & Compliance Analyst,8.52
+BCA,6.22,2,2,FinTech_Co_06,0,0,1,0,0,1,1,1,Software Developer,11.0
+B.Com,6.55,0,2,FinTech_Co_12,0,1,1,0,1,0,0,2,Financial Analyst,6.98
+BCA,6.65,0,3,FinTech_Co_27,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.85
+B.Com,6.94,0,0,FinTech_Co_41,0,0,1,0,1,0,1,3,Risk & Compliance Analyst,4.48
+B.Com,8.72,0,2,FinTech_Co_25,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.23
+BCA,7.96,0,4,FinTech_Co_42,0,0,0,1,0,1,1,3,Software Developer,8.93
+B.Com,9.74,0,5,FinTech_Co_03,1,1,0,0,0,0,0,1,Financial Analyst,10.93
+B.Com,7.28,2,0,FinTech_Co_03,0,0,0,0,0,0,0,1,Operations / KYC Associate,4.55
+BCA,8.74,2,0,FinTech_Co_20,0,0,0,1,0,1,0,2,Operations / KYC Associate,5.09
+B.Com,9.25,0,0,FinTech_Co_28,1,0,0,0,0,1,0,2,Risk & Compliance Analyst,6.02
+BCA,8.42,2,2,FinTech_Co_23,1,0,1,0,0,1,1,2,Software Developer,10.28
+BCA,7.27,2,0,FinTech_Co_48,1,1,0,0,0,1,1,3,Software Developer,5.92
+BCA,8.74,0,3,FinTech_Co_03,0,0,0,0,0,0,0,1,Operations / KYC Associate,7.12
+B.Com,6.38,0,0,FinTech_Co_42,1,1,0,0,0,1,0,3,Financial Analyst,4.98
+B.Com,6.91,2,4,FinTech_Co_24,1,1,0,0,0,0,0,2,Financial Analyst,8.99
+B.Com,7.85,3,1,FinTech_Co_43,1,0,1,1,0,0,0,3,Data Analyst,7.67
+BCA,7.97,0,4,FinTech_Co_40,0,0,0,0,0,0,1,3,Software Developer,7.61
+B.Com,5.6,0,2,FinTech_Co_06,0,1,0,0,0,0,0,1,Financial Analyst,7.39
+BCA,9.56,6,0,FinTech_Co_20,0,1,0,1,0,1,0,2,Operations / KYC Associate,5.08
+BCA,8.5,0,0,FinTech_Co_11,0,0,0,0,0,1,0,2,Operations / KYC Associate,4.5
+B.Com,7.63,0,3,FinTech_Co_32,0,1,1,0,0,0,0,3,Financial Analyst,5.88
+BCA,9.51,6,5,FinTech_Co_27,1,0,0,0,0,1,0,2,AI/ML Analyst,14.34
+B.Com,7.39,6,0,FinTech_Co_21,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.26
+B.Com,9.72,2,4,FinTech_Co_44,0,0,0,0,0,0,0,3,Operations / KYC Associate,5.86
+B.Com,7.7,2,2,FinTech_Co_48,1,1,1,0,0,1,0,3,Financial Analyst,6.5
+B.Com,5.99,0,1,FinTech_Co_50,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.54
+B.Com,8.79,0,0,FinTech_Co_13,1,1,0,0,0,0,0,2,Data Analyst,6.75
+BCA,8.42,3,1,FinTech_Co_22,1,0,0,0,0,0,0,2,Operations / KYC Associate,4.77
+BCA,8.82,0,0,FinTech_Co_35,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.66
+BCA,9.59,2,2,FinTech_Co_47,0,0,0,1,1,1,1,3,Data Analyst,8.58
+B.Com,8.84,12,5,FinTech_Co_22,0,1,1,0,0,0,1,2,Risk & Compliance Analyst,11.6
+B.Com,8.13,12,4,FinTech_Co_28,0,1,1,0,0,0,0,2,Financial Analyst,12.32
+B.Com,9.19,0,2,FinTech_Co_21,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.4
+BCA,8.39,3,1,FinTech_Co_46,0,0,0,0,0,1,1,3,Software Developer,6.26
+B.Com,7.25,2,0,FinTech_Co_18,0,1,0,1,0,0,0,2,Financial Analyst,5.94
+BCA,9.31,6,1,FinTech_Co_31,0,0,1,0,1,1,0,3,AI/ML Analyst,8.94
+BCA,6.45,0,4,FinTech_Co_46,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.76
+B.Com,8.57,0,2,FinTech_Co_37,0,0,1,0,1,0,0,3,Operations / KYC Associate,4.29
+B.Com,9.29,0,1,FinTech_Co_21,1,1,0,0,0,0,0,2,Financial Analyst,7.32
+BCA,8.64,2,1,FinTech_Co_14,0,0,0,1,1,0,0,2,Software Developer,8.11
+B.Com,8.5,2,4,FinTech_Co_25,1,1,0,1,0,1,0,2,Financial Analyst,12.24
+BCA,8.74,6,0,FinTech_Co_27,1,0,1,0,0,0,1,2,Software Developer,8.52
+B.Com,7.5,3,1,FinTech_Co_40,1,1,1,0,0,0,0,3,Financial Analyst,5.47
+B.Com,9.26,0,4,FinTech_Co_23,1,0,0,1,0,0,0,2,Risk & Compliance Analyst,9.65
+BCA,6.37,2,0,FinTech_Co_31,1,0,0,0,1,1,1,3,AI/ML Analyst,7.51
+B.Com,6.05,0,5,FinTech_Co_47,1,1,0,0,1,0,0,3,Financial Analyst,7.14
+BCA,6.73,6,0,FinTech_Co_29,0,0,0,0,1,0,1,2,Software Developer,6.37
+B.Com,7.79,12,5,FinTech_Co_47,1,1,1,0,0,0,0,3,Financial Analyst,9.95
+BCA,7.7,12,2,FinTech_Co_30,0,0,0,0,1,1,1,2,AI/ML Analyst,11.41
+BCA,9.03,6,4,FinTech_Co_26,0,0,0,1,1,1,0,2,AI/ML Analyst,14.5
+B.Com,7.24,0,0,FinTech_Co_20,0,1,0,0,0,0,1,2,Financial Analyst,5.56
+BCA,7.58,0,5,FinTech_Co_38,0,0,0,0,1,1,1,3,AI/ML Analyst,11.74
+B.Com,5.56,3,5,FinTech_Co_19,1,0,1,1,0,0,0,2,Data Analyst,11.08
+B.Com,7.26,12,2,FinTech_Co_27,1,1,1,0,0,0,0,2,Financial Analyst,9.17
+B.Com,8.29,0,3,FinTech_Co_25,0,0,1,0,0,0,1,2,Operations / KYC Associate,6.02
+BCA,5.57,0,4,FinTech_Co_40,1,0,0,1,1,0,0,3,Software Developer,9.98
+BCA,6.71,6,3,FinTech_Co_38,0,0,0,0,0,1,0,3,Operations / KYC Associate,5.12
+B.Com,6.39,0,0,FinTech_Co_23,0,1,1,0,0,0,0,2,Financial Analyst,5.95
+B.Com,5.68,2,4,FinTech_Co_29,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.16
+BCA,7.56,3,2,FinTech_Co_15,0,0,0,0,0,1,0,2,Operations / KYC Associate,5.84
+B.Com,6.28,0,0,FinTech_Co_03,0,0,0,0,1,0,0,1,Operations / KYC Associate,4.02
+B.Com,8.7,0,4,FinTech_Co_10,1,1,1,0,0,0,0,1,Risk & Compliance Analyst,10.9
+BCA,9.15,6,4,FinTech_Co_15,0,0,0,0,0,0,0,2,Data Analyst,10.04
+B.Com,7.85,3,3,FinTech_Co_16,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.9
+BCA,9.72,12,0,FinTech_Co_17,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.39
+B.Com,7.44,2,2,FinTech_Co_19,1,0,0,0,0,1,0,2,Risk & Compliance Analyst,6.86
+BCA,7.71,0,2,FinTech_Co_11,0,0,0,0,1,0,0,2,Software Developer,8.48
+B.Com,9.75,3,0,FinTech_Co_48,0,1,0,0,0,0,0,3,Financial Analyst,5.32
+B.Com,6.5,2,0,FinTech_Co_05,0,1,0,0,0,0,0,1,Financial Analyst,6.45
+BCA,9.55,0,5,FinTech_Co_05,0,1,0,1,0,1,1,1,Software Developer,20.57
+B.Com,5.68,6,1,FinTech_Co_14,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.06
+BCA,7.42,0,3,FinTech_Co_50,0,0,0,0,1,0,0,3,Software Developer,8.07
+B.Com,5.8,0,0,FinTech_Co_26,0,1,0,0,0,0,0,2,Financial Analyst,4.89
+BCA,8.64,0,0,FinTech_Co_08,0,1,0,1,0,1,1,1,Software Developer,8.55
+BCA,8.12,2,1,FinTech_Co_05,0,0,0,1,0,1,1,1,Software Developer,8.91
+BCA,8.54,2,1,FinTech_Co_07,0,0,0,1,1,0,0,1,Software Developer,11.89
+BCA,7.11,2,4,FinTech_Co_16,0,0,0,0,0,0,1,2,Software Developer,9.84
+B.Com,7.09,3,2,FinTech_Co_14,0,0,0,0,0,0,1,2,Operations / KYC Associate,4.57
+B.Com,5.69,12,3,FinTech_Co_37,1,1,1,0,0,0,0,3,Financial Analyst,7.14
+BCA,7.0,0,4,FinTech_Co_41,0,0,1,1,0,0,1,3,Software Developer,9.46
+BCA,9.5,0,0,FinTech_Co_04,1,0,1,0,0,0,1,1,Software Developer,10.35
+BCA,7.13,0,1,FinTech_Co_36,0,0,0,1,0,1,1,3,Software Developer,7.42
+B.Com,9.07,0,5,FinTech_Co_48,1,1,1,0,0,0,0,3,Financial Analyst,10.88
+B.Com,9.12,3,2,FinTech_Co_17,0,1,1,0,0,0,0,2,Financial Analyst,7.73
+B.Com,7.1,3,4,FinTech_Co_47,0,0,1,0,0,0,0,3,Operations / KYC Associate,5.32
+B.Com,8.22,6,5,FinTech_Co_36,0,1,0,0,0,0,0,3,Financial Analyst,8.5
+BCA,5.91,0,2,FinTech_Co_06,0,0,0,1,0,1,0,1,Operations / KYC Associate,5.39
+BCA,5.95,2,5,FinTech_Co_16,1,0,0,1,1,1,1,2,Financial Analyst,10.14
+BCA,5.71,2,1,FinTech_Co_29,1,0,0,1,1,0,0,2,Software Developer,6.44
+B.Com,8.0,0,4,FinTech_Co_36,0,1,0,0,0,0,1,3,Financial Analyst,7.7
+B.Com,7.33,3,4,FinTech_Co_38,0,0,0,0,0,0,1,3,Operations / KYC Associate,4.66
+B.Com,7.86,12,2,FinTech_Co_37,0,1,1,0,1,0,0,3,Financial Analyst,7.64
+BCA,7.74,2,5,FinTech_Co_48,0,1,0,0,0,0,1,3,Software Developer,10.01
+BCA,7.01,6,1,FinTech_Co_48,0,0,0,0,1,1,0,3,AI/ML Analyst,7.65
+B.Com,8.41,2,0,FinTech_Co_10,1,1,1,0,0,0,0,1,Financial Analyst,8.98
+BCA,8.76,0,4,FinTech_Co_41,0,0,0,0,1,1,1,3,AI/ML Analyst,10.0
+B.Com,5.56,3,0,FinTech_Co_36,1,1,0,0,0,0,0,3,Financial Analyst,4.02
+B.Com,6.39,0,1,FinTech_Co_29,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,5.11
+BCA,8.57,0,4,FinTech_Co_14,0,0,0,1,1,0,0,2,Software Developer,11.8
+B.Com,7.16,3,4,FinTech_Co_04,1,1,1,1,0,0,0,1,Data Analyst,14.81
+BCA,8.35,6,5,FinTech_Co_44,0,1,0,0,1,1,0,3,AI/ML Analyst,13.86
+B.Com,6.99,2,0,FinTech_Co_42,1,0,1,0,0,0,1,3,Risk & Compliance Analyst,4.53
+BCA,7.18,2,5,FinTech_Co_36,0,0,0,0,0,0,0,3,Operations / KYC Associate,5.14
+BCA,6.18,6,3,FinTech_Co_50,0,1,0,0,1,0,1,3,Operations / KYC Associate,5.08
+BCA,6.61,6,0,FinTech_Co_45,0,0,0,0,1,1,1,3,AI/ML Analyst,6.01
+B.Com,8.1,3,0,FinTech_Co_13,0,1,1,0,0,1,0,2,Financial Analyst,6.45
+B.Com,7.36,0,3,FinTech_Co_46,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.71
+BCA,8.83,12,1,FinTech_Co_18,0,0,0,1,1,0,1,2,Software Developer,9.76
+BCA,9.17,0,1,FinTech_Co_33,0,0,0,0,0,1,1,3,Software Developer,6.4
+B.Com,7.83,3,4,FinTech_Co_21,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.35
+B.Com,8.76,0,2,FinTech_Co_16,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,7.06
+B.Com,6.82,3,5,FinTech_Co_15,1,1,1,0,0,0,1,2,Financial Analyst,12.98
+BCA,7.28,0,2,FinTech_Co_05,1,0,1,1,0,1,0,1,Data Analyst,9.97
+B.Com,8.56,2,4,FinTech_Co_06,0,0,0,0,0,0,0,1,Risk & Compliance Analyst,10.8
+B.Com,7.16,2,2,FinTech_Co_38,1,1,1,0,0,1,0,3,Financial Analyst,7.45
+BCA,8.03,0,0,FinTech_Co_03,0,0,0,0,0,1,0,1,Operations / KYC Associate,4.96
+B.Com,6.3,3,0,FinTech_Co_48,0,1,1,0,0,0,0,3,Financial Analyst,4.26
+B.Com,8.08,6,3,FinTech_Co_12,0,1,0,0,0,0,0,2,Financial Analyst,8.81
+B.Com,9.2,12,3,FinTech_Co_36,0,1,0,0,0,0,0,3,Financial Analyst,7.92
+BCA,9.24,0,4,FinTech_Co_33,1,0,0,0,1,1,1,3,AI/ML Analyst,11.19
+BCA,8.61,3,4,FinTech_Co_36,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.98
+BCA,8.71,3,4,FinTech_Co_33,0,0,0,0,0,0,0,3,Operations / KYC Associate,5.5
+BCA,7.9,2,0,FinTech_Co_31,0,0,0,1,1,0,0,3,Software Developer,6.3
+BCA,8.01,0,2,FinTech_Co_21,0,0,0,1,0,1,0,2,Operations / KYC Associate,5.31
+BCA,6.07,3,5,FinTech_Co_27,1,0,0,0,1,1,0,2,AI/ML Analyst,13.93
+BCA,7.41,12,4,FinTech_Co_27,0,0,0,0,1,0,0,2,Software Developer,11.93
+B.Com,7.44,3,4,FinTech_Co_08,0,1,1,0,0,0,0,1,Financial Analyst,11.32
+B.Com,9.62,2,0,FinTech_Co_37,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.79
+BCA,7.35,2,5,FinTech_Co_32,0,0,0,0,0,1,0,3,Operations / KYC Associate,5.25
+B.Com,7.86,0,0,FinTech_Co_26,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,4.75
+B.Com,7.79,6,5,FinTech_Co_02,1,1,0,0,0,0,1,1,Financial Analyst,17.25
+BCA,8.24,3,0,FinTech_Co_12,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.88
+B.Com,8.72,0,2,FinTech_Co_22,0,1,0,0,0,0,1,2,Financial Analyst,8.73
+B.Com,6.47,6,4,FinTech_Co_17,0,0,0,0,0,0,0,2,Operations / KYC Associate,6.12
+B.Com,7.77,0,1,FinTech_Co_07,1,1,0,0,0,0,0,1,Financial Analyst,8.0
+B.Com,9.05,12,1,FinTech_Co_43,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,6.14
+B.Com,7.49,2,4,FinTech_Co_04,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,9.79
+BCA,6.7,0,4,FinTech_Co_37,0,0,0,1,1,0,1,3,Risk & Compliance Analyst,5.91
+BCA,8.32,2,4,FinTech_Co_38,0,0,0,1,0,1,0,3,Operations / KYC Associate,5.16
+BCA,9.04,2,4,FinTech_Co_32,0,0,1,0,1,0,0,3,Software Developer,9.83
+B.Com,5.77,0,5,FinTech_Co_11,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.37
+BCA,8.84,3,2,FinTech_Co_01,0,0,0,0,1,1,0,1,AI/ML Analyst,15.39
+B.Com,9.03,3,1,FinTech_Co_25,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.67
+B.Com,7.48,3,3,FinTech_Co_42,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,6.75
+B.Com,9.73,0,1,FinTech_Co_24,1,1,0,1,0,1,0,2,Financial Analyst,7.89
+B.Com,8.88,2,1,FinTech_Co_43,1,0,0,0,0,1,0,3,Risk & Compliance Analyst,6.23
+BCA,8.83,0,0,FinTech_Co_17,0,1,0,0,0,1,1,2,Software Developer,8.06
+BCA,8.72,3,4,FinTech_Co_08,0,0,0,0,1,0,1,1,Software Developer,15.21
+B.Com,6.15,0,4,FinTech_Co_45,1,1,0,0,0,0,0,3,Financial Analyst,6.52
+BCA,6.43,12,4,FinTech_Co_27,1,1,0,1,0,0,0,2,Operations / KYC Associate,7.79
+B.Com,7.5,3,0,FinTech_Co_18,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.15
+BCA,6.64,2,2,FinTech_Co_27,0,0,0,0,1,0,0,2,Software Developer,7.87
+BCA,7.29,2,2,FinTech_Co_22,0,0,0,1,0,0,1,2,Software Developer,8.46
+B.Com,9.32,0,3,FinTech_Co_16,1,0,0,0,0,0,1,2,Risk & Compliance Analyst,8.2
+BCA,9.04,0,2,FinTech_Co_02,0,0,0,0,1,1,1,1,AI/ML Analyst,15.52
+B.Com,8.21,6,2,FinTech_Co_05,1,1,0,0,0,0,0,1,Financial Analyst,10.54
+BCA,9.19,12,4,FinTech_Co_18,1,0,0,0,1,1,1,2,AI/ML Analyst,17.51
+B.Com,8.87,0,5,FinTech_Co_03,0,0,0,0,0,0,0,1,Operations / KYC Associate,8.91
+B.Com,7.34,3,1,FinTech_Co_27,1,1,1,0,0,0,0,2,Financial Analyst,7.01
+BCA,6.36,3,2,FinTech_Co_17,1,0,0,0,0,0,0,2,Operations / KYC Associate,4.6
+BCA,7.71,3,2,FinTech_Co_16,0,0,0,0,1,0,1,2,Software Developer,9.73
+B.Com,8.67,0,0,FinTech_Co_06,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,6.46
+BCA,7.38,0,3,FinTech_Co_07,0,0,0,1,0,0,1,1,Software Developer,13.12
+BCA,8.37,0,5,FinTech_Co_50,0,0,1,0,1,1,0,3,AI/ML Analyst,12.86
+B.Com,5.91,6,0,FinTech_Co_14,0,0,1,0,0,1,0,2,Operations / KYC Associate,3.13
+B.Com,8.72,2,4,FinTech_Co_38,1,0,0,0,0,0,0,3,Data Analyst,9.1
+BCA,8.99,2,1,FinTech_Co_40,0,0,0,1,0,0,0,3,Operations / KYC Associate,3.71
+B.Com,8.54,12,3,FinTech_Co_15,1,0,0,0,1,1,1,2,Risk & Compliance Analyst,10.47
+B.Com,9.66,3,0,FinTech_Co_47,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,5.48
+B.Com,9.05,6,2,FinTech_Co_47,0,1,0,0,0,0,0,3,Financial Analyst,6.74
+BCA,9.38,2,2,FinTech_Co_48,0,1,0,0,0,1,1,3,Software Developer,8.64
+BCA,9.51,0,3,FinTech_Co_33,0,0,1,0,0,1,1,3,Software Developer,10.01
+B.Com,8.95,12,2,FinTech_Co_43,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.97
+BCA,8.4,2,0,FinTech_Co_27,0,0,0,0,1,0,1,2,Software Developer,7.83
+B.Com,5.52,0,0,FinTech_Co_29,1,1,1,0,0,0,0,2,Financial Analyst,5.87
+BCA,7.5,2,2,FinTech_Co_37,0,0,0,1,0,1,1,3,Software Developer,8.6
+B.Com,7.96,0,2,FinTech_Co_05,1,0,1,1,0,0,0,1,Data Analyst,9.63
+B.Com,6.81,2,4,FinTech_Co_29,1,1,0,0,0,0,0,2,Financial Analyst,9.18
+BCA,6.87,6,1,FinTech_Co_32,0,0,0,0,1,0,0,3,Software Developer,5.63
+B.Com,9.63,12,3,FinTech_Co_06,0,1,1,0,1,1,0,1,Financial Analyst,12.59
+BCA,9.33,12,0,FinTech_Co_02,0,1,0,0,1,0,1,1,Software Developer,10.85
+BCA,9.15,0,3,FinTech_Co_06,0,0,0,1,1,0,1,1,Software Developer,13.65
+B.Com,7.25,2,4,FinTech_Co_46,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.93
+B.Com,5.56,0,0,FinTech_Co_43,0,1,1,0,1,0,0,3,Financial Analyst,4.28
+BCA,5.84,6,4,FinTech_Co_04,0,0,0,0,0,0,0,1,Operations / KYC Associate,6.08
+B.Com,6.84,2,4,FinTech_Co_29,1,1,0,1,0,0,0,2,Data Analyst,10.46
+B.Com,5.57,3,5,FinTech_Co_25,0,1,1,0,0,0,0,2,Financial Analyst,8.57
+B.Com,5.57,3,2,FinTech_Co_09,1,1,0,1,0,0,0,1,Financial Analyst,8.06
+B.Com,9.44,2,5,FinTech_Co_03,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,13.62
+B.Com,8.54,2,3,FinTech_Co_26,1,1,1,0,0,0,0,2,Financial Analyst,8.92
+BCA,6.83,12,3,FinTech_Co_48,1,0,0,1,1,0,0,3,Software Developer,9.61
+BCA,6.07,12,2,FinTech_Co_43,0,1,0,0,1,1,0,3,AI/ML Analyst,9.09
+B.Com,7.7,0,5,FinTech_Co_27,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.51
+B.Com,5.52,2,3,FinTech_Co_36,1,0,1,0,0,1,0,3,Risk & Compliance Analyst,5.91
+B.Com,9.54,12,5,FinTech_Co_32,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,9.57
+BCA,7.28,0,2,FinTech_Co_01,0,1,0,1,0,1,1,1,Software Developer,11.9
+B.Com,7.23,2,0,FinTech_Co_16,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.2
+BCA,7.18,0,4,FinTech_Co_48,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.01
+BCA,5.8,2,4,FinTech_Co_11,0,0,0,0,0,1,1,2,Software Developer,11.08
+BCA,8.24,0,5,FinTech_Co_26,0,0,0,1,1,0,1,2,Software Developer,13.14
+B.Com,8.65,2,3,FinTech_Co_40,0,1,1,1,0,0,0,3,Data Analyst,7.73
+BCA,8.41,0,5,FinTech_Co_01,0,0,0,1,0,0,0,1,Operations / KYC Associate,9.36
+B.Com,6.1,2,5,FinTech_Co_26,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.45
+BCA,7.99,12,1,FinTech_Co_28,1,0,0,0,0,1,1,2,Software Developer,8.36
+B.Com,7.95,6,4,FinTech_Co_09,0,0,1,0,0,0,0,1,Operations / KYC Associate,8.1
+BCA,9.23,6,2,FinTech_Co_44,0,0,0,1,1,0,1,3,Software Developer,8.0
+B.Com,7.13,3,5,FinTech_Co_22,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.74
+BCA,7.1,0,1,FinTech_Co_08,0,0,0,0,1,1,0,1,AI/ML Analyst,11.48
+B.Com,8.16,0,1,FinTech_Co_49,1,0,0,0,0,0,0,3,Financial Analyst,5.2
+B.Com,8.22,12,4,FinTech_Co_42,1,1,1,0,0,0,0,3,Financial Analyst,10.01
+B.Com,7.52,2,4,FinTech_Co_27,0,0,0,0,0,1,1,2,Operations / KYC Associate,6.26
+B.Com,7.41,0,4,FinTech_Co_39,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.42
+BCA,7.62,3,2,FinTech_Co_19,0,0,0,0,0,1,1,2,Software Developer,9.03
+BCA,9.2,0,1,FinTech_Co_25,0,0,0,1,1,0,1,2,Software Developer,10.15
+B.Com,7.48,0,3,FinTech_Co_38,0,0,1,0,0,0,1,3,Operations / KYC Associate,4.97
+BCA,9.54,12,2,FinTech_Co_21,0,0,0,0,0,1,0,2,Data Analyst,11.78
+B.Com,7.67,6,0,FinTech_Co_24,0,1,0,0,0,0,0,2,Financial Analyst,6.02
+B.Com,9.58,2,5,FinTech_Co_24,0,0,1,0,0,0,0,2,Operations / KYC Associate,8.5
+BCA,9.08,12,4,FinTech_Co_19,0,0,0,0,0,1,1,2,Software Developer,10.64
+B.Com,7.06,3,1,FinTech_Co_50,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.62
+B.Com,9.21,3,5,FinTech_Co_47,0,1,0,0,1,0,0,3,Financial Analyst,9.68
+BCA,5.97,0,2,FinTech_Co_02,0,0,0,0,1,0,1,1,Software Developer,9.4
+B.Com,9.48,0,0,FinTech_Co_14,1,0,1,1,0,0,0,2,Data Analyst,7.36
+B.Com,8.22,3,2,FinTech_Co_32,0,1,1,0,0,0,0,3,Financial Analyst,6.37
+B.Com,5.73,6,2,FinTech_Co_42,1,1,0,0,0,0,0,3,Financial Analyst,5.51
+B.Com,8.27,3,3,FinTech_Co_32,1,1,1,0,1,0,0,3,Financial Analyst,9.29
+BCA,9.69,0,5,FinTech_Co_28,0,0,1,0,0,1,1,2,Operations / KYC Associate,9.11
+BCA,5.8,0,3,FinTech_Co_48,1,0,0,0,0,1,0,3,Operations / KYC Associate,4.08
+BCA,7.89,6,2,FinTech_Co_39,0,0,0,1,1,1,0,3,AI/ML Analyst,8.75
+B.Com,8.72,0,0,FinTech_Co_40,0,1,0,0,0,0,0,3,Financial Analyst,5.17
+B.Com,8.98,2,1,FinTech_Co_42,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,5.51
+BCA,7.28,0,1,FinTech_Co_47,0,0,0,1,0,0,0,3,Operations / KYC Associate,3.35
+B.Com,6.38,0,5,FinTech_Co_40,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.14
+B.Com,5.68,3,4,FinTech_Co_13,0,0,0,0,0,0,0,2,AI/ML Analyst,10.92
+B.Com,7.99,3,4,FinTech_Co_12,0,1,1,0,0,0,0,2,Financial Analyst,9.45
+B.Com,7.45,2,1,FinTech_Co_08,0,1,1,0,0,0,1,1,Financial Analyst,8.51
+BCA,9.58,0,2,FinTech_Co_15,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.25
+BCA,5.76,6,2,FinTech_Co_26,1,0,0,1,1,0,0,2,Software Developer,9.64
+BCA,8.45,0,3,FinTech_Co_12,0,0,0,0,1,0,0,2,Software Developer,10.42
+B.Com,5.61,2,5,FinTech_Co_43,0,1,0,0,0,0,0,3,Financial Analyst,7.8
+BCA,6.24,12,3,FinTech_Co_46,1,1,0,0,0,1,1,3,Software Developer,9.71
+BCA,7.45,0,4,FinTech_Co_27,0,0,0,0,0,0,1,2,Data Analyst,9.89
+B.Com,7.46,12,1,FinTech_Co_18,0,0,1,0,1,0,0,2,Operations / KYC Associate,4.88
+B.Com,8.45,0,2,FinTech_Co_45,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.93
+BCA,9.41,3,1,FinTech_Co_36,0,0,0,1,0,1,1,3,Software Developer,6.9
+BCA,8.25,2,0,FinTech_Co_49,0,0,0,1,0,0,0,3,Operations / KYC Associate,3.38
+BCA,9.6,12,1,FinTech_Co_27,0,0,0,1,0,0,1,2,Software Developer,9.91
+BCA,9.29,0,0,FinTech_Co_09,0,0,0,1,1,0,1,1,Software Developer,10.31
+B.Com,8.01,2,3,FinTech_Co_39,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.57
+BCA,9.09,12,3,FinTech_Co_01,0,1,0,1,0,0,1,1,AI/ML Analyst,16.03
+BCA,8.26,2,4,FinTech_Co_07,0,0,0,0,1,1,0,1,AI/ML Analyst,15.44
+B.Com,5.84,2,1,FinTech_Co_26,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.99
+BCA,8.68,0,1,FinTech_Co_07,0,0,1,1,1,1,1,1,AI/ML Analyst,12.94
+B.Com,5.91,3,0,FinTech_Co_07,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,5.42
+B.Com,8.05,0,3,FinTech_Co_08,0,0,0,0,1,0,0,1,Operations / KYC Associate,6.56
+B.Com,8.52,0,0,FinTech_Co_16,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,5.76
+BCA,5.79,3,3,FinTech_Co_03,1,0,1,1,0,0,1,1,Software Developer,12.38
+BCA,6.49,2,0,FinTech_Co_45,0,0,0,1,0,0,0,3,Operations / KYC Associate,2.9
+B.Com,9.44,12,3,FinTech_Co_10,1,1,0,0,0,0,0,1,Financial Analyst,12.81
+BCA,8.15,12,0,FinTech_Co_50,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.42
+BCA,6.56,3,3,FinTech_Co_07,0,0,0,0,0,1,1,1,Software Developer,11.01
+B.Com,8.47,6,5,FinTech_Co_21,0,1,0,0,0,0,0,2,AI/ML Analyst,14.81
+B.Com,8.07,3,0,FinTech_Co_37,0,1,1,0,0,1,0,3,Financial Analyst,5.06
+BCA,7.66,0,1,FinTech_Co_31,0,0,0,0,0,0,0,3,Financial Analyst,4.88
+B.Com,9.7,6,4,FinTech_Co_23,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,9.66
+BCA,8.44,0,5,FinTech_Co_27,0,0,0,1,0,1,1,2,Software Developer,12.82
+BCA,7.11,2,5,FinTech_Co_22,0,0,0,0,0,1,0,2,Operations / KYC Associate,5.89
+BCA,8.94,6,0,FinTech_Co_39,0,0,0,0,0,0,1,3,Risk & Compliance Analyst,4.79
+BCA,9.3,2,4,FinTech_Co_27,0,0,0,0,1,1,1,2,AI/ML Analyst,14.87
+B.Com,6.04,6,1,FinTech_Co_49,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,4.94
+B.Com,6.36,0,5,FinTech_Co_04,0,1,0,0,1,0,0,1,Financial Analyst,12.04
+B.Com,6.43,3,1,FinTech_Co_24,0,1,1,0,0,0,1,2,Financial Analyst,6.35
+B.Com,8.47,0,3,FinTech_Co_23,0,1,1,0,0,0,0,2,Financial Analyst,7.73
+BCA,8.09,3,4,FinTech_Co_48,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.9
+BCA,8.16,6,2,FinTech_Co_19,0,1,0,0,1,1,1,2,AI/ML Analyst,10.4
+B.Com,9.55,3,3,FinTech_Co_42,0,1,1,1,1,0,0,3,Data Analyst,10.53
+BCA,8.84,0,4,FinTech_Co_03,1,0,0,0,0,1,0,1,Operations / KYC Associate,9.22
+BCA,6.05,0,0,FinTech_Co_27,0,0,1,0,0,0,1,2,Software Developer,6.05
+BCA,6.99,0,0,FinTech_Co_03,0,0,0,1,0,0,0,1,AI/ML Analyst,8.47
+B.Com,7.37,3,1,FinTech_Co_28,0,1,0,0,0,0,0,2,Financial Analyst,5.83
+B.Com,7.2,12,5,FinTech_Co_17,1,1,0,0,0,1,0,2,Financial Analyst,11.19
+B.Com,8.38,0,2,FinTech_Co_31,1,1,1,0,0,0,0,3,Financial Analyst,7.34
+BCA,9.34,3,0,FinTech_Co_10,0,0,0,1,0,1,0,1,Operations / KYC Associate,6.15
+B.Com,6.82,6,4,FinTech_Co_49,0,1,0,0,0,0,1,3,Financial Analyst,6.68
+B.Com,7.87,2,5,FinTech_Co_22,0,0,0,0,0,0,0,2,Operations / KYC Associate,7.82
+B.Com,8.89,3,5,FinTech_Co_30,0,0,0,0,0,0,0,2,Operations / KYC Associate,6.71
+B.Com,7.29,6,4,FinTech_Co_49,1,0,1,0,0,0,0,3,Risk & Compliance Analyst,6.75
+B.Com,6.22,0,5,FinTech_Co_21,0,0,1,0,1,0,0,2,Operations / KYC Associate,7.13
+B.Com,7.54,0,0,FinTech_Co_36,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.97
+BCA,5.74,0,4,FinTech_Co_23,0,0,0,1,1,1,0,2,AI/ML Analyst,11.59
+BCA,9.55,12,4,FinTech_Co_38,0,0,0,1,0,1,1,3,Operations / KYC Associate,6.88
+B.Com,5.82,12,1,FinTech_Co_12,0,0,0,0,0,0,0,2,Financial Analyst,5.33
+B.Com,7.39,6,2,FinTech_Co_25,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,6.06
+BCA,7.78,0,1,FinTech_Co_20,0,0,0,0,0,0,1,2,Software Developer,7.49
+BCA,9.74,2,2,FinTech_Co_49,0,1,0,0,1,1,0,3,AI/ML Analyst,9.7
+B.Com,6.21,0,4,FinTech_Co_49,1,0,1,1,0,0,0,3,Data Analyst,7.87
+B.Com,5.99,0,5,FinTech_Co_42,1,0,0,0,0,0,0,3,Software Developer,8.61
+B.Com,5.54,3,2,FinTech_Co_07,0,0,0,0,0,0,0,1,Operations / KYC Associate,4.09
+B.Com,6.17,12,4,FinTech_Co_29,0,1,0,1,1,0,0,2,Financial Analyst,10.11
+BCA,6.39,12,4,FinTech_Co_48,1,0,0,0,1,0,0,3,Software Developer,10.13
+B.Com,8.21,3,1,FinTech_Co_29,1,0,1,0,0,0,1,2,Risk & Compliance Analyst,6.66
+B.Com,6.44,0,1,FinTech_Co_13,0,0,0,1,0,0,0,2,Operations / KYC Associate,3.77
+B.Com,5.59,0,5,FinTech_Co_03,0,1,0,0,0,0,0,1,Financial Analyst,10.31
+B.Com,9.05,2,3,FinTech_Co_02,1,0,0,1,0,1,0,1,Risk & Compliance Analyst,11.81
+BCA,7.07,6,0,FinTech_Co_16,0,0,0,0,0,1,1,2,Software Developer,6.56
+BCA,7.02,6,3,FinTech_Co_30,1,1,1,1,1,1,1,2,AI/ML Analyst,15.36
+BCA,6.8,2,3,FinTech_Co_38,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.35
+B.Com,9.69,2,5,FinTech_Co_06,1,1,0,0,0,1,1,1,Financial Analyst,16.08
+B.Com,6.23,0,2,FinTech_Co_45,0,0,1,0,0,1,0,3,AI/ML Analyst,8.46
+BCA,9.36,0,5,FinTech_Co_07,0,0,0,1,0,1,1,1,Software Developer,15.57
+B.Com,8.84,2,5,FinTech_Co_05,0,0,1,0,0,0,0,1,Operations / KYC Associate,10.02
+B.Com,5.83,0,4,FinTech_Co_07,0,0,0,0,1,0,0,1,Operations / KYC Associate,6.35
+BCA,9.74,2,4,FinTech_Co_34,0,0,0,0,1,0,0,3,Software Developer,8.99
+BCA,6.67,6,4,FinTech_Co_32,0,0,0,1,0,1,0,3,Operations / KYC Associate,5.56
+BCA,5.92,3,0,FinTech_Co_49,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.55
+BCA,9.07,0,2,FinTech_Co_13,0,0,0,0,1,1,0,2,AI/ML Analyst,10.64
+B.Com,8.54,0,2,FinTech_Co_30,0,0,1,0,0,0,0,2,Operations / KYC Associate,5.66
+B.Com,8.15,2,4,FinTech_Co_25,0,1,1,1,0,1,0,2,Data Analyst,11.07
+BCA,6.17,2,3,FinTech_Co_21,0,0,0,1,0,0,0,2,Operations / KYC Associate,4.91
+B.Com,7.56,2,0,FinTech_Co_21,1,0,0,0,0,1,1,2,Risk & Compliance Analyst,5.66
+BCA,8.86,2,3,FinTech_Co_28,0,0,1,1,1,0,0,2,Software Developer,10.51
+BCA,6.81,3,1,FinTech_Co_48,0,0,0,1,0,1,0,3,Operations / KYC Associate,3.86
+B.Com,6.84,6,2,FinTech_Co_20,1,0,1,0,0,1,0,2,Risk & Compliance Analyst,6.98
+BCA,5.51,2,2,FinTech_Co_34,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.57
+B.Com,6.25,6,3,FinTech_Co_05,1,0,1,0,0,1,0,1,Risk & Compliance Analyst,8.02
+B.Com,9.26,2,0,FinTech_Co_18,0,0,0,0,1,0,0,2,Operations / KYC Associate,4.9
+B.Com,7.4,0,2,FinTech_Co_39,1,0,1,0,0,0,1,3,Risk & Compliance Analyst,5.13
+B.Com,9.73,3,3,FinTech_Co_43,0,1,0,0,0,0,1,3,Financial Analyst,8.02
+BCA,7.2,3,5,FinTech_Co_11,0,0,0,1,0,1,1,2,AI/ML Analyst,14.84
+B.Com,8.58,12,5,FinTech_Co_17,0,0,0,0,0,0,1,2,Operations / KYC Associate,8.38
+BCA,6.71,3,0,FinTech_Co_48,0,0,0,0,1,0,1,3,Software Developer,6.4
+BCA,7.06,12,3,FinTech_Co_45,0,0,0,0,1,1,0,3,AI/ML Analyst,9.9
+BCA,6.32,12,5,FinTech_Co_22,0,1,0,1,0,1,1,2,Software Developer,14.52
+BCA,6.99,3,0,FinTech_Co_37,0,1,0,0,0,1,0,3,Operations / KYC Associate,3.45
+B.Com,7.85,2,4,FinTech_Co_20,0,0,1,0,0,0,0,2,Operations / KYC Associate,6.28
+B.Com,9.76,3,0,FinTech_Co_48,1,1,0,0,0,0,0,3,Financial Analyst,5.59
+BCA,8.36,12,1,FinTech_Co_48,0,0,1,0,0,0,0,3,Risk & Compliance Analyst,6.05
+BCA,6.36,6,4,FinTech_Co_48,0,0,0,0,1,0,1,3,Software Developer,9.51
+B.Com,5.69,0,3,FinTech_Co_46,1,1,1,0,0,0,1,3,Financial Analyst,7.66
+BCA,6.04,6,4,FinTech_Co_06,0,1,1,1,1,1,0,1,AI/ML Analyst,17.22
+B.Com,7.92,0,4,FinTech_Co_34,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.77
+BCA,8.79,2,3,FinTech_Co_14,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.56
+B.Com,9.54,0,3,FinTech_Co_48,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.45
+BCA,5.57,3,5,FinTech_Co_23,0,0,0,1,1,0,1,2,Software Developer,12.45
+BCA,7.75,6,1,FinTech_Co_20,0,0,0,1,0,1,1,2,Software Developer,8.18
+B.Com,7.52,0,3,FinTech_Co_13,0,1,0,0,0,0,0,2,Financial Analyst,5.82
+BCA,8.32,0,2,FinTech_Co_47,0,0,0,1,1,1,1,3,AI/ML Analyst,11.03
+BCA,7.91,0,2,FinTech_Co_44,0,0,1,0,1,1,0,3,AI/ML Analyst,8.32
+B.Com,8.45,3,1,FinTech_Co_41,0,1,0,0,0,0,0,3,Data Analyst,5.73
+BCA,8.33,2,0,FinTech_Co_32,0,0,1,1,1,1,1,3,Financial Analyst,6.7
+B.Com,6.0,0,0,FinTech_Co_26,0,0,1,0,0,0,0,2,Operations / KYC Associate,2.93
+B.Com,8.94,0,2,FinTech_Co_50,0,1,0,1,0,0,0,3,Financial Analyst,7.12
+BCA,6.03,2,3,FinTech_Co_14,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.07
+BCA,8.5,0,1,FinTech_Co_36,1,0,0,1,1,0,1,3,Software Developer,6.51
+BCA,7.29,3,0,FinTech_Co_08,0,0,0,0,0,1,0,1,Software Developer,9.28
+BCA,7.71,0,0,FinTech_Co_40,0,1,0,1,0,0,1,3,Software Developer,6.43
+BCA,9.38,3,4,FinTech_Co_22,0,0,0,1,0,0,0,2,Operations / KYC Associate,7.96
+BCA,9.33,0,2,FinTech_Co_22,0,0,0,0,1,0,1,2,Software Developer,9.82
+BCA,9.02,2,3,FinTech_Co_16,1,0,0,1,0,1,1,2,Financial Analyst,10.54
+B.Com,7.69,0,1,FinTech_Co_27,1,1,0,0,0,1,0,2,Financial Analyst,6.27
+BCA,8.67,3,0,FinTech_Co_10,0,0,0,0,0,1,1,1,Software Developer,9.31
+B.Com,7.71,12,4,FinTech_Co_25,1,0,0,0,1,0,0,2,Risk & Compliance Analyst,8.73
+BCA,9.24,12,2,FinTech_Co_31,0,0,0,1,0,0,1,3,Data Analyst,7.01
+BCA,7.23,3,2,FinTech_Co_21,1,0,0,0,0,1,0,2,Operations / KYC Associate,5.46
+B.Com,9.67,2,1,FinTech_Co_27,0,0,1,1,1,1,0,2,Data Analyst,9.74
+BCA,9.51,6,0,FinTech_Co_17,0,0,0,0,1,1,0,2,AI/ML Analyst,8.83
+BCA,8.69,3,1,FinTech_Co_33,0,0,0,0,0,0,0,3,Operations / KYC Associate,3.71
+B.Com,6.7,0,1,FinTech_Co_31,1,1,0,0,0,1,0,3,Financial Analyst,4.85
+BCA,6.07,6,5,FinTech_Co_50,0,0,0,1,1,1,0,3,AI/ML Analyst,11.7
+BCA,9.18,2,4,FinTech_Co_42,0,0,0,0,0,1,1,3,Software Developer,10.46
+BCA,6.21,0,2,FinTech_Co_26,0,0,0,0,1,0,0,2,Software Developer,8.1
+B.Com,9.17,0,5,FinTech_Co_21,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,10.24
+BCA,7.61,0,3,FinTech_Co_36,1,1,0,0,0,0,0,3,Operations / KYC Associate,4.58
+BCA,7.25,2,2,FinTech_Co_01,0,0,0,0,1,1,1,1,AI/ML Analyst,12.18
+BCA,9.38,0,2,FinTech_Co_04,0,1,0,0,0,1,0,1,Operations / KYC Associate,7.98
+BCA,8.1,0,4,FinTech_Co_04,0,1,0,1,1,1,1,1,AI/ML Analyst,18.97
+B.Com,7.98,0,3,FinTech_Co_26,0,0,0,1,0,0,0,2,Financial Analyst,7.84
+B.Com,7.9,3,0,FinTech_Co_04,0,0,0,0,0,0,1,1,Operations / KYC Associate,4.91
+BCA,7.1,3,3,FinTech_Co_49,0,0,0,1,1,0,0,3,Software Developer,8.69
+BCA,8.88,2,0,FinTech_Co_09,0,0,0,0,0,0,0,1,Operations / KYC Associate,4.93
+B.Com,6.59,0,3,FinTech_Co_30,0,1,1,0,0,1,0,2,Financial Analyst,8.61
+B.Com,9.54,0,1,FinTech_Co_45,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.18
+BCA,9.34,12,3,FinTech_Co_04,1,0,0,1,1,1,0,1,AI/ML Analyst,15.85
+B.Com,6.95,2,5,FinTech_Co_05,1,1,0,0,0,0,0,1,Financial Analyst,13.92
+BCA,8.64,2,5,FinTech_Co_45,0,0,0,0,0,0,0,3,Operations / KYC Associate,5.88
+B.Com,7.96,0,4,FinTech_Co_23,0,1,0,0,0,0,0,2,Financial Analyst,8.38
+B.Com,6.95,3,0,FinTech_Co_16,0,1,0,0,0,1,0,2,Financial Analyst,5.12
+B.Com,9.75,2,2,FinTech_Co_22,1,1,1,0,0,0,0,2,Financial Analyst,8.0
+B.Com,5.61,0,4,FinTech_Co_37,1,0,0,0,0,0,1,3,Risk & Compliance Analyst,5.65
+BCA,6.59,0,5,FinTech_Co_08,0,0,0,1,0,0,1,1,Software Developer,16.35
+B.Com,7.74,2,5,FinTech_Co_48,0,0,1,0,0,0,0,3,Operations / KYC Associate,5.53
+B.Com,7.74,6,0,FinTech_Co_33,0,1,0,1,0,0,0,3,Financial Analyst,5.68
+BCA,8.03,6,5,FinTech_Co_38,0,0,1,1,1,1,0,3,AI/ML Analyst,13.12
+B.Com,8.73,3,5,FinTech_Co_43,0,1,0,1,0,0,0,3,Financial Analyst,8.41
+B.Com,8.18,3,0,FinTech_Co_16,1,1,1,1,1,1,0,2,Data Analyst,7.79
+BCA,8.08,0,5,FinTech_Co_05,1,0,1,0,0,0,0,1,Operations / KYC Associate,8.49
+B.Com,5.73,3,2,FinTech_Co_16,1,1,0,0,1,1,0,2,Financial Analyst,6.95
+BCA,7.12,3,1,FinTech_Co_07,0,0,0,0,0,1,0,1,Operations / KYC Associate,4.91
+BCA,6.5,0,4,FinTech_Co_01,0,0,0,0,0,1,1,1,Software Developer,10.67
+BCA,6.64,6,2,FinTech_Co_09,0,0,0,0,0,1,0,1,Operations / KYC Associate,6.59
+BCA,7.88,0,2,FinTech_Co_18,0,1,0,0,0,1,1,2,Software Developer,9.41
+B.Com,6.36,2,1,FinTech_Co_45,1,1,0,1,0,0,0,3,Financial Analyst,5.03
+BCA,6.76,3,4,FinTech_Co_47,0,0,0,1,1,1,0,3,AI/ML Analyst,10.76
+B.Com,6.52,3,2,FinTech_Co_03,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,6.77
+B.Com,9.58,3,5,FinTech_Co_24,0,1,0,0,0,1,0,2,Financial Analyst,9.38
+B.Com,9.56,0,1,FinTech_Co_28,0,1,0,0,0,0,1,2,Financial Analyst,9.13
+B.Com,8.12,6,4,FinTech_Co_10,1,1,0,0,1,0,0,1,Financial Analyst,13.14
+B.Com,9.48,2,3,FinTech_Co_09,0,0,1,0,0,0,0,1,Operations / KYC Associate,7.71
+B.Com,8.88,2,0,FinTech_Co_13,0,1,1,0,0,1,0,2,Financial Analyst,5.73
+B.Com,8.04,12,5,FinTech_Co_48,0,0,1,0,0,0,0,3,Operations / KYC Associate,5.95
+B.Com,5.53,3,1,FinTech_Co_35,0,1,1,0,0,1,0,3,Financial Analyst,5.75
+B.Com,8.82,0,0,FinTech_Co_23,0,0,1,0,0,0,0,2,Operations / KYC Associate,4.85
+B.Com,8.52,6,3,FinTech_Co_47,0,1,0,0,0,0,0,3,Financial Analyst,7.55
+BCA,8.15,0,2,FinTech_Co_17,0,0,0,1,0,0,1,2,Software Developer,8.17
+BCA,8.77,0,2,FinTech_Co_46,0,1,0,1,0,0,0,3,Operations / KYC Associate,5.34
+BCA,7.71,2,4,FinTech_Co_07,0,0,0,1,1,0,1,1,Software Developer,14.85
+B.Com,8.53,12,1,FinTech_Co_16,0,1,1,0,0,0,0,2,Financial Analyst,8.08
+BCA,9.52,0,1,FinTech_Co_40,0,0,0,1,0,1,0,3,Operations / KYC Associate,4.68
+BCA,7.12,3,4,FinTech_Co_36,0,0,0,1,0,0,1,3,Financial Analyst,6.59
+BCA,8.54,0,0,FinTech_Co_20,0,0,1,1,1,1,0,2,AI/ML Analyst,8.19
+B.Com,7.55,3,2,FinTech_Co_24,1,0,0,0,0,0,0,2,Operations / KYC Associate,4.82
+B.Com,8.4,2,2,FinTech_Co_47,1,1,1,0,0,0,0,3,Financial Analyst,7.11
+B.Com,8.78,3,1,FinTech_Co_05,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,6.82
+B.Com,5.7,0,1,FinTech_Co_45,0,0,1,0,0,0,1,3,Operations / KYC Associate,3.13
+BCA,8.28,3,4,FinTech_Co_06,0,0,0,1,1,1,0,1,AI/ML Analyst,16.75
+BCA,6.47,12,3,FinTech_Co_28,0,0,0,1,1,1,0,2,AI/ML Analyst,12.84
+BCA,8.38,3,0,FinTech_Co_05,1,0,0,0,1,0,0,1,Software Developer,9.58
+BCA,7.51,2,5,FinTech_Co_49,0,0,0,0,1,0,1,3,Software Developer,9.3
+B.Com,8.83,12,3,FinTech_Co_39,1,1,0,0,0,1,0,3,Operations / KYC Associate,7.25
+B.Com,6.03,0,3,FinTech_Co_38,1,1,0,0,0,0,0,3,Financial Analyst,5.46
+B.Com,8.19,3,1,FinTech_Co_02,0,0,0,0,1,0,0,1,Data Analyst,9.65
+BCA,6.7,6,1,FinTech_Co_43,1,0,0,0,1,0,0,3,Software Developer,6.07
+B.Com,9.17,0,1,FinTech_Co_39,1,1,0,1,0,0,0,3,Financial Analyst,6.29
+B.Com,9.49,2,3,FinTech_Co_21,0,0,0,0,0,0,0,2,Operations / KYC Associate,6.25
+BCA,9.78,0,0,FinTech_Co_40,0,0,0,0,1,0,0,3,Software Developer,6.19
+BCA,8.92,3,1,FinTech_Co_37,0,0,0,0,0,0,0,3,Software Developer,6.72
+B.Com,8.74,3,2,FinTech_Co_18,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,7.2
+B.Com,6.43,2,0,FinTech_Co_48,0,0,0,0,0,0,1,3,Operations / KYC Associate,3.06
+B.Com,6.94,2,2,FinTech_Co_46,1,1,1,1,0,0,1,3,Data Analyst,7.7
+B.Com,7.5,0,0,FinTech_Co_12,1,0,0,0,0,1,0,2,Risk & Compliance Analyst,4.72
+B.Com,8.83,2,1,FinTech_Co_17,1,1,0,0,0,0,0,2,Financial Analyst,7.35
+B.Com,9.43,0,5,FinTech_Co_37,1,1,0,0,0,0,0,3,Financial Analyst,9.01
+BCA,6.31,6,4,FinTech_Co_46,0,0,0,0,1,0,0,3,Software Developer,7.56
+BCA,9.47,0,1,FinTech_Co_38,0,0,0,0,0,1,0,3,Operations / KYC Associate,4.1
+BCA,8.49,6,3,FinTech_Co_15,0,0,0,0,1,0,1,2,Software Developer,10.85
+B.Com,8.13,3,5,FinTech_Co_07,0,0,0,0,0,0,0,1,Operations / KYC Associate,8.6
+BCA,6.36,2,3,FinTech_Co_14,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.82
+B.Com,5.74,3,0,FinTech_Co_50,0,0,0,0,0,0,0,3,Operations / KYC Associate,2.69
+B.Com,7.94,2,3,FinTech_Co_01,1,1,0,0,1,0,0,1,Financial Analyst,11.35
+BCA,8.3,2,5,FinTech_Co_38,0,0,0,0,1,0,0,3,Software Developer,10.5
+B.Com,6.41,0,5,FinTech_Co_03,0,0,1,0,0,0,0,1,Operations / KYC Associate,7.42
+B.Com,7.89,2,1,FinTech_Co_37,0,1,1,0,1,0,1,3,Financial Analyst,6.54
+BCA,9.18,0,2,FinTech_Co_44,0,0,0,1,1,1,0,3,AI/ML Analyst,9.57
+BCA,9.09,0,1,FinTech_Co_31,0,0,0,1,1,0,0,3,Software Developer,6.86
+BCA,9.49,2,0,FinTech_Co_43,0,0,1,0,1,1,0,3,AI/ML Analyst,8.83
+B.Com,7.07,0,3,FinTech_Co_13,1,1,0,0,0,1,0,2,Financial Analyst,8.02
+BCA,6.87,0,2,FinTech_Co_48,1,0,0,0,1,1,1,3,AI/ML Analyst,9.65
+BCA,8.72,0,4,FinTech_Co_18,0,1,0,0,1,0,0,2,Software Developer,10.34
+B.Com,7.35,0,5,FinTech_Co_17,0,1,1,0,0,0,0,2,Financial Analyst,10.78
+BCA,5.88,0,2,FinTech_Co_17,0,0,0,1,0,0,0,2,Software Developer,8.32
+BCA,6.72,12,2,FinTech_Co_11,0,0,0,0,0,0,1,2,Software Developer,7.37
+BCA,7.3,0,1,FinTech_Co_20,1,0,0,0,0,1,0,2,Operations / KYC Associate,4.62
+B.Com,6.76,3,4,FinTech_Co_10,0,1,1,0,0,0,0,1,Financial Analyst,11.6
+B.Com,6.93,0,5,FinTech_Co_29,1,0,0,1,0,0,0,2,Software Developer,12.02
+B.Com,6.76,12,0,FinTech_Co_48,1,0,0,0,0,1,0,3,Risk & Compliance Analyst,4.74
+B.Com,5.68,0,0,FinTech_Co_34,0,0,1,0,0,0,0,3,Operations / KYC Associate,2.58
+BCA,8.24,12,2,FinTech_Co_17,0,0,0,0,0,0,0,2,Operations / KYC Associate,5.08
+B.Com,8.07,3,2,FinTech_Co_42,1,1,1,1,0,0,0,3,Data Analyst,9.03
+B.Com,8.31,0,3,FinTech_Co_13,1,1,0,0,0,0,1,2,Financial Analyst,8.69
+BCA,6.33,6,4,FinTech_Co_44,1,0,0,0,0,0,1,3,Software Developer,9.03
+BCA,6.77,2,5,FinTech_Co_47,0,0,0,1,0,0,0,3,Operations / KYC Associate,4.99
+BCA,8.16,0,2,FinTech_Co_39,0,0,1,0,0,0,0,3,Operations / KYC Associate,3.42
+B.Com,8.08,6,3,FinTech_Co_27,0,1,1,0,0,0,0,2,Financial Analyst,8.27
+B.Com,7.68,12,4,FinTech_Co_26,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,8.32
+B.Com,7.01,2,5,FinTech_Co_28,1,1,0,0,0,1,0,2,Financial Analyst,11.6
+BCA,9.43,2,0,FinTech_Co_13,0,0,0,1,1,0,0,2,Software Developer,7.38
+BCA,6.96,6,3,FinTech_Co_12,0,0,0,0,0,0,0,2,Operations / KYC Associate,4.87
+B.Com,7.46,3,4,FinTech_Co_44,0,0,1,0,0,0,0,3,Operations / KYC Associate,4.68
+BCA,8.42,6,3,FinTech_Co_28,1,0,0,0,0,1,0,2,Operations / KYC Associate,6.85
+BCA,7.83,3,2,FinTech_Co_02,0,0,0,0,0,0,1,1,Software Developer,9.96
+BCA,6.99,0,1,FinTech_Co_37,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.59
+B.Com,7.37,12,0,FinTech_Co_34,0,1,0,0,1,0,0,3,Financial Analyst,5.37
+BCA,8.92,0,2,FinTech_Co_23,0,1,0,1,0,0,0,2,Operations / KYC Associate,5.63
+BCA,6.7,0,2,FinTech_Co_45,1,0,1,0,0,0,1,3,Software Developer,7.59
+B.Com,6.11,2,4,FinTech_Co_29,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,7.6
+B.Com,6.85,3,3,FinTech_Co_35,1,0,0,0,0,0,0,3,Risk & Compliance Analyst,5.57
+BCA,9.15,0,0,FinTech_Co_11,0,0,0,1,0,0,1,2,Risk & Compliance Analyst,5.2
+BCA,5.88,6,2,FinTech_Co_48,0,1,0,0,0,1,1,3,Financial Analyst,5.96
+B.Com,9.76,2,4,FinTech_Co_33,0,0,1,0,0,0,0,3,Operations / KYC Associate,6.34
+B.Com,7.83,2,0,FinTech_Co_11,1,1,0,1,0,0,0,2,Financial Analyst,7.05
+BCA,9.73,6,3,FinTech_Co_09,0,0,0,1,1,0,1,1,Software Developer,13.65
+BCA,9.54,2,2,FinTech_Co_14,0,0,1,1,1,0,0,2,Software Developer,12.05
+BCA,7.45,0,5,FinTech_Co_09,0,1,0,1,1,1,0,1,AI/ML Analyst,19.53
+BCA,6.35,0,2,FinTech_Co_39,0,0,0,1,0,0,0,3,Operations / KYC Associate,3.05
+B.Com,6.21,12,2,FinTech_Co_48,1,0,0,1,0,0,0,3,Risk & Compliance Analyst,5.18
+BCA,6.53,0,0,FinTech_Co_03,0,0,0,0,1,0,1,1,Software Developer,8.92
+BCA,8.55,2,0,FinTech_Co_29,0,0,0,0,0,1,1,2,Software Developer,8.15
+B.Com,6.67,2,0,FinTech_Co_19,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.29
+BCA,6.97,2,0,FinTech_Co_36,0,0,0,0,0,1,0,3,Operations / KYC Associate,3.09
+B.Com,7.43,0,4,FinTech_Co_32,1,1,1,0,0,0,0,3,Financial Analyst,7.13
+BCA,9.43,2,1,FinTech_Co_07,0,0,0,1,1,1,0,1,AI/ML Analyst,13.96
+BCA,6.31,2,4,FinTech_Co_28,0,0,0,1,0,0,0,2,Operations / KYC Associate,5.03
+B.Com,5.52,12,2,FinTech_Co_44,0,1,1,0,0,0,0,3,AI/ML Analyst,8.66
+B.Com,5.76,0,4,FinTech_Co_18,1,0,1,0,0,0,0,2,Risk & Compliance Analyst,7.99
+BCA,9.39,2,3,FinTech_Co_05,0,0,1,1,1,0,0,1,Software Developer,13.97
+BCA,8.28,2,5,FinTech_Co_23,0,0,0,0,1,1,1,2,AI/ML Analyst,16.6
+BCA,6.67,2,0,FinTech_Co_22,1,0,0,0,0,0,0,2,Operations / KYC Associate,4.15
+B.Com,6.26,3,3,FinTech_Co_26,1,0,0,0,0,0,0,2,Software Developer,8.98
+BCA,6.77,0,5,FinTech_Co_42,0,0,0,0,1,1,0,3,AI/ML Analyst,10.98
+B.Com,5.99,0,3,FinTech_Co_12,1,0,0,0,0,0,0,2,Risk & Compliance Analyst,6.07
+B.Com,9.55,3,2,FinTech_Co_40,0,1,0,1,0,0,1,3,Financial Analyst,6.84
+BCA,8.87,2,0,FinTech_Co_19,1,1,0,1,0,1,1,2,Software Developer,8.01
+B.Com,7.49,2,3,FinTech_Co_47,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.28
+BCA,9.22,0,2,FinTech_Co_01,0,0,0,0,0,0,1,1,Software Developer,10.99
+BCA,6.57,0,0,FinTech_Co_03,1,0,1,0,0,1,0,1,Operations / KYC Associate,5.19
+BCA,8.58,0,1,FinTech_Co_27,0,0,0,1,0,0,1,2,Software Developer,7.22
+BCA,9.18,0,2,FinTech_Co_18,0,0,0,1,1,0,0,2,Software Developer,9.4
+BCA,7.03,3,4,FinTech_Co_50,0,0,0,1,0,1,1,3,Software Developer,10.06
+B.Com,8.76,6,0,FinTech_Co_30,1,1,0,0,0,0,0,2,Financial Analyst,6.03
+B.Com,6.77,0,3,FinTech_Co_02,1,0,0,1,1,0,0,1,Risk & Compliance Analyst,9.15
+BCA,6.79,2,5,FinTech_Co_05,0,0,0,1,0,0,0,1,Operations / KYC Associate,6.74
+BCA,5.96,0,3,FinTech_Co_29,0,0,0,0,0,0,0,2,Operations / KYC Associate,3.65
+B.Com,7.39,2,4,FinTech_Co_33,0,0,0,1,0,0,0,3,Operations / KYC Associate,5.33
+B.Com,8.64,0,4,FinTech_Co_42,1,0,1,1,1,0,0,3,Data Analyst,9.36
+B.Com,9.54,12,3,FinTech_Co_20,0,1,0,0,0,0,0,2,Financial Analyst,11.14
+B.Com,8.1,3,5,FinTech_Co_30,0,0,1,1,0,0,0,2,Data Analyst,12.3
+BCA,9.21,12,0,FinTech_Co_42,0,0,1,1,1,0,1,3,Software Developer,7.57
+BCA,9.04,6,2,FinTech_Co_05,0,0,0,1,0,0,1,1,Software Developer,11.01
+B.Com,6.25,2,4,FinTech_Co_50,1,1,1,0,0,0,1,3,Financial Analyst,7.6
+BCA,7.59,2,4,FinTech_Co_21,1,0,0,0,1,0,1,2,Software Developer,10.93
+B.Com,6.0,0,4,FinTech_Co_15,0,0,1,1,0,0,0,2,Data Analyst,8.31
+BCA,8.43,2,5,FinTech_Co_20,0,0,0,0,1,1,1,2,AI/ML Analyst,16.33
+B.Com,9.58,12,1,FinTech_Co_08,0,0,0,0,0,0,0,1,Operations / KYC Associate,7.28
+BCA,6.09,0,5,FinTech_Co_49,0,0,0,0,1,1,0,3,AI/ML Analyst,11.1
+B.Com,8.66,6,0,FinTech_Co_31,0,0,1,1,0,0,0,3,Data Analyst,5.45
+B.Com,8.22,2,0,FinTech_Co_12,1,1,0,0,0,0,0,2,Financial Analyst,6.35
+BCA,8.01,6,0,FinTech_Co_21,0,0,1,0,1,0,0,2,Software Developer,6.29
+B.Com,7.18,12,0,FinTech_Co_30,1,1,0,0,0,0,0,2,Financial Analyst,7.01
+BCA,7.03,3,0,FinTech_Co_27,1,0,0,0,1,0,0,2,Software Developer,6.17
+BCA,5.69,3,3,FinTech_Co_44,0,0,1,1,0,0,1,3,Software Developer,7.01
+B.Com,6.44,2,4,FinTech_Co_26,1,0,0,0,0,1,1,2,Risk & Compliance Analyst,8.39
+BCA,5.57,6,5,FinTech_Co_33,0,0,0,0,1,0,0,3,Software Developer,9.03
+BCA,8.0,12,3,FinTech_Co_26,1,0,1,0,1,0,1,2,Software Developer,11.75
+BCA,5.96,6,5,FinTech_Co_26,0,0,0,0,1,0,1,2,Software Developer,10.66
+BCA,9.25,3,1,FinTech_Co_36,1,0,1,1,0,0,0,3,Data Analyst,7.52
+BCA,7.75,3,2,FinTech_Co_40,0,0,0,1,0,1,0,3,Operations / KYC Associate,3.92
+B.Com,8.51,6,4,FinTech_Co_01,1,0,0,0,0,0,0,1,Risk & Compliance Analyst,9.6
+BCA,7.27,2,1,FinTech_Co_15,0,0,0,0,1,1,0,2,AI/ML Analyst,8.91
+BCA,7.91,6,3,FinTech_Co_50,0,0,0,0,0,0,0,3,Operations / KYC Associate,4.11
+BCA,9.55,2,2,FinTech_Co_01,0,0,1,0,0,1,0,1,Operations / KYC Associate,8.54
+BCA,5.86,0,1,FinTech_Co_11,1,0,1,1,1,0,1,2,Software Developer,7.37
+BCA,6.59,2,5,FinTech_Co_02,0,0,1,0,0,1,0,1,Operations / KYC Associate,9.52

@@ -1,0 +1,20 @@
+[project]
+name = "ml-class-project"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.15"
+dependencies = [
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "openai>=1.40",
+    "pandas>=2.0",
+    "scikit-learn>=1.3",
+    "streamlit>=1.35",
+]
+
+[project.scripts]
+ml-class-project = "ml_class_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"

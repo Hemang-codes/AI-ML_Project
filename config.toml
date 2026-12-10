@@ -1,0 +1,13 @@
+# Both themes are defined, so the Light / Dark / System choice in the
+# app's Settings menu works. Needs Streamlit 1.46 or newer.
+[theme.light]
+primaryColor = "#7A8450"
+backgroundColor = "#EFEBDF"
+secondaryBackgroundColor = "#E4DFD0"
+textColor = "#23272B"
+
+[theme.dark]
+primaryColor = "#8A9A5B"
+backgroundColor = "#1E2225"
+secondaryBackgroundColor = "#252A2D"
+textColor = "#E9E5D8"
