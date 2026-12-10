@@ -1,8 +1,20 @@
 import json
 import os
+import time
+import uuid
+from pathlib import Path
+
 import streamlit as st
 
 st.set_page_config(page_title="FinTech Career Agent", page_icon="💼", layout="centered")
+
+LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+<rect width="120" height="120" rx="28" fill="#23272B"/>
+<rect x="24" y="64" width="16" height="32" rx="4" fill="#7A8450"/>
+<rect x="52" y="46" width="16" height="50" rx="4" fill="#E0963A"/>
+<rect x="80" y="26" width="16" height="70" rx="4" fill="#C8503A"/>
+</svg>"""
+st.logo(LOGO_SVG, icon_image=LOGO_SVG, size="large")
 
 # Load LLM settings from Streamlit secrets (default: Groq free API)
 for key, default in [("LLM_BASE_URL", "https://api.groq.com/openai/v1"),
@@ -63,7 +75,7 @@ html, body, .stMarkdown, .stMarkdown p, .stButton button, input, textarea,
 [data-testid="stAppDeployButton"] {{ display: none; }}
 [data-testid="stToolbar"] button, [data-testid="stToolbar"] svg {{ color: {C["text"]}; }}
 
-.block-container {{ max-width: 760px; padding-top: 5rem; }}
+.block-container {{ max-width: 760px; padding-top: 5rem; padding-bottom: 6rem; }}
 
 /* Header */
 .pill {{
@@ -133,10 +145,60 @@ html, body, .stMarkdown, .stMarkdown p, .stButton button, input, textarea,
 /* Sidebar */
 [data-testid="stSidebar"] {{ background: {C["sidebar"]}; }}
 [data-testid="stSidebar"] h3 {{ font-weight: 800; color: {C["text"]}; }}
+
+/* Floating chat input */
+[data-testid="stBottom"],
+[data-testid="stBottom"] > div,
+[data-testid="stBottomBlockContainer"] {{
+    background: transparent !important;
+}}
+[data-testid="stBottomBlockContainer"] {{
+    max-width: 760px;
+    padding: 0 1rem .5rem !important;
+}}
+
+/* Outer wrapper: invisible */
+[data-testid="stChatInput"] {{
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+}}
+
+/* Inner container: this is the one visible pill */
+[data-testid="stChatInput"] > div {{
+    background: {C["card"]} !important;
+    border: 1px solid {C["border"]} !important;
+    border-radius: 999px !important;
+    box-shadow: 0 6px 24px rgba(0,0,0,.18);
+}}
+[data-testid="stChatInput"] > div:focus-within {{
+    border-color: {C["olive"]} !important;
+}}
+
+/* Textarea and its wrappers: no extra boxes */
+[data-testid="stChatInput"] div[data-baseweb],
+[data-testid="stChatInput"] textarea {{
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: {C["text"]};
+    font-family: 'Mukta', system-ui, sans-serif;
+}}
+
+/* Send button */
+[data-testid="stChatInput"] button {{
+    background: {C["btn_bg"]} !important;
+    color: {C["btn_text"]} !important;
+    border-radius: 50%;
+}}
 </style>
 """, unsafe_allow_html=True)
 
 
+# ---------------------------------------------------------------------------
+# Agent
+# ---------------------------------------------------------------------------
 @st.cache_resource(show_spinner="Training ML models...")
 def load_agent_module():
     import agent  # trains the models once and shares them across users
@@ -154,6 +216,53 @@ class WebAgent(agent_mod.CareerAgent):
         return result
 
 
+# ---------------------------------------------------------------------------
+# Chat history storage (a JSON file next to app.py)
+# ---------------------------------------------------------------------------
+CHAT_FILE = Path("chat_history.json")
+
+
+def load_chats():
+    try:
+        return json.loads(CHAT_FILE.read_text(encoding="utf-8"))
+    except (FileNotFoundError, ValueError):
+        return {}
+
+
+def save_chat():
+    chats = load_chats()
+    first_user = next((t for r, t, _ in st.session_state.history if r == "user"), "New chat")
+    chats[st.session_state.chat_id] = {
+        "title": first_user[:40],
+        "updated": time.time(),
+        "history": st.session_state.history,
+        "messages": st.session_state.agent.messages,   # the agent's memory
+    }
+    CHAT_FILE.write_text(json.dumps(chats, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def open_chat(chat_id):
+    data = load_chats()[chat_id]
+    agent = WebAgent()
+    agent.messages = data["messages"]
+    st.session_state.agent = agent
+    st.session_state.history = [tuple(h) for h in data["history"]]
+    st.session_state.chat_id = chat_id
+
+
+def delete_chat(chat_id):
+    chats = load_chats()
+    chats.pop(chat_id, None)
+    CHAT_FILE.write_text(json.dumps(chats, ensure_ascii=False, indent=1), encoding="utf-8")
+    # If the deleted chat is the one on screen, start a fresh conversation
+    if st.session_state.get("chat_id") == chat_id:
+        for k in ("agent", "history", "chat_id"):
+            st.session_state.pop(k, None)
+
+
+# ---------------------------------------------------------------------------
+# Rendering helpers
+# ---------------------------------------------------------------------------
 def render_route(result_json):
     """Draw the career_path tool result as a local-train route."""
     try:
@@ -178,7 +287,7 @@ def render_answer(text, tools):
         if name == "career_path":
             render_route(result)
     st.markdown(text)
-    if tools:
+    if tools and st.session_state.get("show_details"):
         with st.expander(f"How the agent worked it out ({len(tools)} model calls)"):
             for name, args, _ in tools:
                 st.code(f"{name}({args})", language="python")
@@ -193,9 +302,26 @@ with st.sidebar:
                 "- Career path at 3 and 5 years\n- Which certification to get next\n"
                 "- FinTech companies in Mumbai")
     st.caption("Figures are estimates from an ML model trained on simulated data.")
+
+    st.toggle("Show technical details", key="show_details", value=False)
+
     if st.button("Start a new conversation", use_container_width=True):
-        st.session_state.clear()
+        for k in ("agent", "history", "chat_id"):
+            st.session_state.pop(k, None)
         st.rerun()
+
+    st.markdown("### Past chats")
+    chats = load_chats()
+    for cid, c in sorted(chats.items(), key=lambda kv: -kv[1]["updated"]):
+        col_open, col_del = st.columns([5, 1], vertical_alignment="center")
+        if col_open.button(c["title"], key=f"chat_{cid}", use_container_width=True):
+            open_chat(cid)
+            st.rerun()
+        if col_del.button("✖", key=f"del_{cid}", help="Delete this chat"):
+            delete_chat(cid)
+            st.rerun()
+    if not chats:
+        st.caption("Your conversations will appear here.")
 
 if not os.environ.get("LLM_API_KEY"):
     st.error("No API key found. Add LLM_API_KEY to .streamlit/secrets.toml, then restart the app.")
@@ -215,6 +341,7 @@ st.markdown("""
 if "agent" not in st.session_state:
     st.session_state.agent = WebAgent()
     st.session_state.history = []  # (role, text, tool_log)
+    st.session_state.chat_id = uuid.uuid4().hex
 
 EXAMPLES = [
     "I'm B.Com, 7.5 CGPA, have NISM. What should I do?",
@@ -232,7 +359,10 @@ if not st.session_state.history and not prompt:
 
 for role, text, tools in st.session_state.history:
     with st.chat_message(role):
-        render_answer(text, tools) if role == "assistant" else st.markdown(text)
+        if role == "assistant":
+            render_answer(text, tools)
+        else:
+            st.markdown(text)
 
 if prompt:
     st.session_state.history.append(("user", prompt, []))
@@ -248,4 +378,5 @@ if prompt:
                 answer = f"The language model could not be reached: {e}"
         render_answer(answer, agent.tool_log)
     st.session_state.history.append(("assistant", answer, agent.tool_log))
+    save_chat()
     st.rerun()
