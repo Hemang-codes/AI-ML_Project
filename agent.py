@@ -60,11 +60,11 @@ def career_path(degree, cgpa, internship_months=0, certifications=None, company_
     p = PREDICTOR.make_profile(degree, cgpa, internship_months, certifications)
     return PREDICTOR.career_path(p, company_tier)
 
-
 def recommend_certifications(degree, cgpa, internship_months=0, certifications=None, company_tier=2):
     p = PREDICTOR.make_profile(degree, cgpa, internship_months, certifications)
-    return PREDICTOR.recommend_certifications(p, company_tier)
-
+    recs = PREDICTOR.recommend_certifications(p, company_tier)
+    min_gain = PREDICTOR.metrics["package_mae_lpa"]
+    return [r for r in recs if r["package_gain_lpa"] >= min_gain]
 
 def list_companies(domain=None, tier=None, limit=10):
     c = fcp.COMPANIES[~fcp.COMPANIES.note.str.contains("consider removing", case=False)]
@@ -165,6 +165,9 @@ Rules against making things up:
   says "Check official site", say the student should check the official site.
 - If you are unsure of a fact, say so. If a question is not about FinTech careers,
   politely say what you can help with.
+- Use exam names exactly as get_certification_info returns them.
+- Never say or imply that following the plan guarantees a role or salary.
+- Describe listed companies as ones to research, not as ones that are hiring.
 
 Style: packages are in LPA (lakhs per annum). Write "about" or "≈" for approximate
 values, never the tilde character. Mention once that predictions are model estimates
