@@ -14,7 +14,6 @@ LOGO_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
 <rect x="52" y="46" width="16" height="50" rx="4" fill="#E0963A"/>
 <rect x="80" y="26" width="16" height="70" rx="4" fill="#C8503A"/>
 </svg>"""
-st.logo(LOGO_SVG, icon_image=LOGO_SVG, size="large")
 
 # Load LLM settings from Streamlit secrets (default: Groq free API)
 for key, default in [("LLM_BASE_URL", "https://api.groq.com/openai/v1"),
@@ -54,6 +53,13 @@ def current_theme():
 
 
 C = DARK if current_theme() == "dark" else LIGHT
+
+# Logo with the project name beside it (text colour follows the theme)
+BRAND_SVG = LOGO_SVG.replace('viewBox="0 0 120 120"', 'viewBox="0 0 600 120"').replace(
+    "</svg>",
+    f'<text x="144" y="82" font-family="sans-serif" font-size="64" '
+    f'font-weight="800" fill="{C["text"]}">ML_Project</text></svg>')
+st.logo(BRAND_SVG, icon_image=BRAND_SVG, size="large")
 
 st.markdown(f"""
 <style>
