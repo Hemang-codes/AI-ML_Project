@@ -217,16 +217,36 @@ class WebAgent(agent_mod.CareerAgent):
 
 
 # ---------------------------------------------------------------------------
-# Chat history storage (a JSON file next to app.py)
+# Chat history storage
+# By default chats live in st.session_state: private to each visitor, and
+# gone when they close the tab. On your own laptop you can also keep them in
+# a file by adding  SAVE_CHATS = true  to .streamlit/secrets.toml.
+# NEVER turn SAVE_CHATS on for the online version: every visitor would share
+# one file and could read each other's chats.
 # ---------------------------------------------------------------------------
 CHAT_FILE = Path("chat_history.json")
+try:
+    SAVE_TO_DISK = bool(st.secrets.get("SAVE_CHATS", False))
+except Exception:
+    SAVE_TO_DISK = False
 
 
 def load_chats():
-    try:
-        return json.loads(CHAT_FILE.read_text(encoding="utf-8"))
-    except (FileNotFoundError, ValueError):
-        return {}
+    if "chats" not in st.session_state:
+        chats = {}
+        if SAVE_TO_DISK:
+            try:
+                chats = json.loads(CHAT_FILE.read_text(encoding="utf-8"))
+            except (FileNotFoundError, ValueError):
+                pass
+        st.session_state.chats = chats
+    return st.session_state.chats
+
+
+def write_chats(chats):
+    st.session_state.chats = chats
+    if SAVE_TO_DISK:
+        CHAT_FILE.write_text(json.dumps(chats, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
 def save_chat():
@@ -238,7 +258,15 @@ def save_chat():
         "history": st.session_state.history,
         "messages": st.session_state.agent.messages,   # the agent's memory
     }
-    CHAT_FILE.write_text(json.dumps(chats, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_chats(chats)
+
+
+def chat_as_markdown():
+    """The current conversation as a text file people can download."""
+    lines = ["# FinTech Career Agent conversation", ""]
+    for role, text, _ in st.session_state.get("history", []):
+        lines += [f"**{'You' if role == 'user' else 'Agent'}:**", "", text, ""]
+    return "\n".join(lines)
 
 
 def open_chat(chat_id):
@@ -253,7 +281,7 @@ def open_chat(chat_id):
 def delete_chat(chat_id):
     chats = load_chats()
     chats.pop(chat_id, None)
-    CHAT_FILE.write_text(json.dumps(chats, ensure_ascii=False, indent=1), encoding="utf-8")
+    write_chats(chats)
     # If the deleted chat is the one on screen, start a fresh conversation
     if st.session_state.get("chat_id") == chat_id:
         for k in ("agent", "history", "chat_id"):
@@ -322,6 +350,13 @@ with st.sidebar:
             st.rerun()
     if not chats:
         st.caption("Your conversations will appear here.")
+    if not SAVE_TO_DISK:
+        st.caption("Chats are private to you and are cleared when you close this tab.")
+
+    if st.session_state.get("history"):
+        st.download_button("Download this chat", data=chat_as_markdown(),
+                           file_name="fintech_career_chat.md", mime="text/markdown",
+                           use_container_width=True)
 
 if not os.environ.get("LLM_API_KEY"):
     st.error("No API key found. Add LLM_API_KEY to .streamlit/secrets.toml, then restart the app.")
